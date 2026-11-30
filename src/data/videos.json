@@ -5855,5 +5855,22 @@
     "portada": "Pechuga dorada cubierta de salsa cremosa, servida con arroz blanco.",
     "estado": "publicado",
     "guardado": "2026-11-29"
+  },
+  {
+    "titulo": "Modelo de IA que lee un PDF en medio segundo usando solo la CPU",
+    "autor": "100xEngineers",
+    "usuario": "@100xengineers",
+    "url": "https://facebook.com/reel/2417661851973499/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "OCRia-nano-1, de LlamaIndex, convierte facturas e informes en Markdown o JSON limpio en menos de medio segundo por página, sin GPU y sin que los documentos salgan de tu máquina.",
+    "herramientas": [
+      "OCRia-nano-1",
+      "LlamaIndex"
+    ],
+    "portada": "Pantalla mostrando un documento PDF convertido a texto por un modelo de IA.",
+    "estado": "publicado",
+    "guardado": "2026-11-30"
   }
 ]
