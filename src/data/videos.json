@@ -5902,5 +5902,27 @@
   "portada": "La carretera sobre el mar turquesa entre los cayos de Florida.",
   "estado": "publicado",
   "guardado": "2026-12-01"
+ },
+ {
+  "titulo": "7 repos de IA en GitHub que están explotando ahora mismo (todos gratis)",
+  "autor": "Simon Hoiberg",
+  "usuario": "",
+  "url": "https://www.youtube.com/watch?v=byR1sFpVlAI",
+  "plataforma": "YouTube",
+  "formato": "Video",
+  "categoria": "ai",
+  "descripcion": "Simon Hoiberg prueba siete repositorios gratuitos de IA que están creciendo rápido en GitHub: Hallmark, la auditoría de seguridad de Cloudflare, Claude SEO, last30days, Mika, magpie y claude-mem, y se queda con tres de ellos.",
+  "herramientas": [
+   "Hallmark",
+   "Cloudflare security audit",
+   "Claude SEO",
+   "last30days",
+   "Mika",
+   "magpie",
+   "claude-mem"
+  ],
+  "portada": "Presentador frente a una lista de siete repositorios de IA con sus estrellas de GitHub.",
+  "estado": "publicado",
+  "guardado": "2026-12-02"
  }
 ]
