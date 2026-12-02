@@ -5924,5 +5924,25 @@
   "portada": "Presentador frente a una lista de siete repositorios de IA con sus estrellas de GitHub.",
   "estado": "publicado",
   "guardado": "2026-12-02"
+ },
+ {
+  "titulo": "5 plugins de Claude Code para que el diseño deje de verse genérico",
+  "autor": "",
+  "usuario": "",
+  "url": "https://www.youtube.com/shorts/N2gM3h-w5D0",
+  "plataforma": "YouTube",
+  "formato": "Video",
+  "categoria": "ai",
+  "descripcion": "Claude Code hace interfaces que funcionan pero rara vez se ven bien. Estos cinco plugins lo arreglan en orden: taste-skill para el gusto de diseño, las guías de Vercel, awesome-design-skills, screenshot-to-code y Playwright CLI para que Claude revise su propio trabajo en un navegador real.",
+  "herramientas": [
+   "taste-skill",
+   "web-design-guidelines",
+   "awesome-design-skills",
+   "screenshot-to-code",
+   "Playwright CLI"
+  ],
+  "portada": "Lista de cinco plugins de Claude Code para mejorar el diseño de interfaces.",
+  "estado": "publicado",
+  "guardado": "2026-12-02"
  }
 ]
