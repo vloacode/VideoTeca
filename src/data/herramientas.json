@@ -253,5 +253,18 @@
     "instalacion": "pip install opendaemon-comfyui-mcp\nclaude mcp add comfyui --env COMFYUI_DIR=C:/ComfyUI_windows_portable/ComfyUI -- opendaemon-comfyui-mcp",
     "ejemplo_uso": "Make 3 short clips of the cat in C:/pics/cat.jpg and join them into one video.",
     "agregado": "2026-12-03"
+  },
+  {
+    "id": "awesome-claude-video-skills",
+    "nombre": "Awesome Claude Video Skills",
+    "tipo": "skill",
+    "autor": "zhuyansen",
+    "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+    "descripcion": "Catálogo curado de 598 skills y toolkits open-source para que Claude Code, Codex y otros agentes creen video — frameworks, promos, explainers, edición, shorts, animación y más — cada repo leído y con grado de seguridad, con pruebas reales de render y página en vivo con filtros.",
+    "estrellas": 3321,
+    "relacionada_con": [],
+    "instalacion": "git clone https://github.com/zhuyansen/awesome-claude-video-skills",
+    "ejemplo_uso": "Abre la página en vivo con filtros en https://agentskillshub.top/best/claude-video-skills/ y escoge por tipo de video (frameworks, explainers, edición, shorts).",
+    "agregado": "2026-12-03"
   }
 ]
