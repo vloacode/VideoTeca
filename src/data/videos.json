@@ -5962,23 +5962,6 @@
     "guardado": "2026-12-02"
   },
   {
-    "titulo": "Convierte una historia en un anime completo con un plugin de Claude Code",
-    "autor": "Nadeem Khan",
-    "usuario": "@hexnadeem",
-    "url": "https://www.facebook.com/reel/29517659044526912/",
-    "plataforma": "Facebook",
-    "formato": "Reel",
-    "categoria": "ai",
-    "descripcion": "Plugin de código abierto para Claude Code que convierte una historia escrita en un anime terminado — diseño de personajes, escenas, voces y efectos — con un solo comando en la terminal.",
-    "herramientas": [
-      "Claude Code",
-      "claude-make-an-anime"
-    ],
-    "portada": "Grabación de pantalla del repositorio en GitHub con el README del plugin y ejemplos de anime generados.",
-    "estado": "publicado",
-    "guardado": "2026-12-03"
-  },
-  {
     "titulo": "Aceite de oliva en el café",
     "autor": "El Rincón Natural",
     "usuario": "",
