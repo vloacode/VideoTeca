@@ -414,3 +414,18 @@ button{font-family:inherit}
 .vt-tool-ejemplo{margin:0;font-size:.86rem;line-height:1.5;color:var(--ink-2)}
 .vt-tool-links{margin:0;font-size:.82rem;color:var(--ink-2)}
 .vt-tool-link{align-self:flex-start}
+
+/* ---------- Certificación MCP ---------- */
+.vt-cert-h{margin:0;font-size:1rem;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.vt-cert-points{margin:0;padding-left:18px;font-size:.88rem;line-height:1.55;color:var(--ink-2)}
+.vt-cert-points li{margin:2px 0}
+.vt-cert-links{display:flex;flex-wrap:wrap;gap:10px}
+.vt-cert-note{margin:0;font-size:.92rem;line-height:1.6;color:var(--ink-2)}
+.vt-alert{
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow-card);
+}
+.vt-alert > b{font-size:.95rem;color:var(--ink)}
+.vt-alert p{margin:0;font-size:.9rem;line-height:1.55;color:var(--ink-2)}
+.vt-alert .vt-dl{margin:4px 0 0}
+.vt-dl dd small{font-weight:400;color:var(--ink-3);font-size:.8rem}
