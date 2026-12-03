@@ -266,5 +266,18 @@
     "instalacion": "git clone https://github.com/zhuyansen/awesome-claude-video-skills",
     "ejemplo_uso": "Abre la página en vivo con filtros en https://agentskillshub.top/best/claude-video-skills/ y escoge por tipo de video (frameworks, explainers, edición, shorts).",
     "agregado": "2026-12-03"
+  },
+  {
+    "id": "multica",
+    "nombre": "Multica",
+    "tipo": "skill",
+    "autor": "multica-ai",
+    "url": "https://github.com/multica-ai/multica",
+    "descripcion": "Tablero de tareas donde agentes de IA como Claude Code, Codex o Cursor trabajan como compañeros de equipo: les asignas issues, trabajan en tus máquinas, reportan progreso y bloqueos, y te entregan el diff para revisión. Autoalojable con Docker.",
+    "estrellas": 59015,
+    "relacionada_con": [],
+    "instalacion": "curl -fsSL https://raw.githubusercontent.com/multica-ai/multica/main/scripts/install.sh | bash -s -- --with-server\nmultica setup self-host",
+    "ejemplo_uso": "Crea un agente en Team, asígnale un issue y él lo toma, trabaja en tu máquina y lo mueve a revisión cuando termina.",
+    "agregado": "2026-12-03"
   }
 ]
