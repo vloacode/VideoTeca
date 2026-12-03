@@ -17,6 +17,14 @@ const plataformaActiva = ref('todas')
 const busqueda = ref('')
 const detalle = ref(null)
 
+// Sección visible: videos (por defecto), herramientas o certificación.
+const seccionActiva = ref('videos')
+
+function setSeccion(id) {
+  seccionActiva.value = id
+  document.getElementById('vt-secciones')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+
 const catById = Object.fromEntries(categorias.map((c) => [c.id, c]))
 const total = videos.length
 const fechaActualizacion = formatearFecha(videos.map((v) => v.guardado).sort().at(-1))
@@ -147,6 +155,15 @@ function setPlataforma(nombre) {
         </div>
       </header>
 
+      <nav id="vt-secciones" class="vt-secciones" aria-label="Secciones de la videoteca">
+        <div class="vt-tabs" role="tablist" aria-label="Elegir sección">
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'videos' ? 'true' : 'false'" @click="setSeccion('videos')">Videos <small>{{ total }}</small></button>
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'herramientas' ? 'true' : 'false'" @click="setSeccion('herramientas')">Skills y plugins <small>{{ herramientas.length }}</small></button>
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'certificacion' ? 'true' : 'false'" @click="setSeccion('certificacion')">Certificación MCP</button>
+        </div>
+      </nav>
+
+      <div v-show="seccionActiva === 'videos'">
       <section id="categorias" class="vt-section" aria-labelledby="cats-title">
         <div class="vt-sec-head">
           <h2 id="cats-title" class="vt-sec-title">Categorías</h2>
@@ -198,8 +215,9 @@ function setPlataforma(nombre) {
           </div>
         </div>
       </section>
+      </div>
 
-      <section id="herramientas" class="vt-section" aria-labelledby="tools-title">
+      <section v-show="seccionActiva === 'herramientas'" id="herramientas" class="vt-section" aria-labelledby="tools-title">
         <div class="vt-sec-head">
           <div>
             <h2 id="tools-title" class="vt-sec-title">Skills y plugins de Claude Code</h2>
@@ -231,7 +249,7 @@ function setPlataforma(nombre) {
         </div>
       </section>
 
-      <section id="certificacion-mcp" class="vt-section" aria-labelledby="cert-title">
+      <section v-show="seccionActiva === 'certificacion'" id="certificacion-mcp" class="vt-section" aria-labelledby="cert-title">
         <div class="vt-sec-head">
           <div>
             <h2 id="cert-title" class="vt-sec-title">{{ certificacionMcp.titulo }}</h2>
