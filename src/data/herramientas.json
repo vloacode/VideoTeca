@@ -232,9 +232,26 @@
     "url": "https://github.com/makevoid/claude-make-an-anime",
     "descripcion": "Plugin de Claude Code que convierte una historia escrita en un anime terminado — personajes, escenas, voces, música, subtítulos y efectos — con un solo comando, desde una escena de 12 segundos hasta un episodio completo.",
     "estrellas": 316,
-    "relacionada_con": [],
+    "relacionada_con": [
+      "opendaemon-comfyui-mcp"
+    ],
     "instalacion": "/plugin marketplace add makevoid/claude-make-an-anime\n/plugin install make-an-anime@make-an-anime",
     "ejemplo_uso": "/make-an-anime Make a 2-minute pilot from story.md, with characters based on the photos in ./refs",
+    "agregado": "2026-12-03"
+  },
+  {
+    "id": "opendaemon-comfyui-mcp",
+    "nombre": "OpenDaemon ComfyUI MCP",
+    "tipo": "mcp",
+    "autor": "open-daemon",
+    "url": "https://github.com/open-daemon/opendaemon-comfyui-mcp",
+    "descripcion": "Servidor MCP que deja que Claude Code maneje ComfyUI en tu propia tarjeta gráfica: genera clips de video e imagen, revisa y corrige lo que salió mal, edita y exporta, todo local y sin costo.",
+    "estrellas": 0,
+    "relacionada_con": [
+      "claude-make-an-anime"
+    ],
+    "instalacion": "pip install opendaemon-comfyui-mcp\nclaude mcp add comfyui --env COMFYUI_DIR=C:/ComfyUI_windows_portable/ComfyUI -- opendaemon-comfyui-mcp",
+    "ejemplo_uso": "Make 3 short clips of the cat in C:/pics/cat.jpg and join them into one video.",
     "agregado": "2026-12-03"
   }
 ]
