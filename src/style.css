@@ -429,3 +429,11 @@ button{font-family:inherit}
 .vt-alert p{margin:0;font-size:.9rem;line-height:1.55;color:var(--ink-2)}
 .vt-alert .vt-dl{margin:4px 0 0}
 .vt-dl dd small{font-weight:400;color:var(--ink-3);font-size:.8rem}
+
+/* ---------- Selector de sección ---------- */
+.vt-secciones{padding-top:18px;display:flex;scroll-margin-top:84px}
+.vt-secciones .vt-tabs{max-width:100%;overflow-x:auto;scrollbar-width:none}
+.vt-secciones .vt-tabs::-webkit-scrollbar{display:none}
+.vt-tab{white-space:nowrap}
+.vt-tab small{font-size:.74rem;font-weight:700;opacity:.7}
+.vt-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
