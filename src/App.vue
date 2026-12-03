@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import categorias from './data/categories.json'
 import estados from './data/estados.json'
 import videos from './data/videos.json'
+import herramientas from './data/herramientas.json'
 import AppSidebar from './components/AppSidebar.vue'
 import Carrusel from './components/Carrusel.vue'
 import CalendarPanel from './components/CalendarPanel.vue'
@@ -47,6 +48,18 @@ const columnas = computed(() =>
     .map((c) => ({ ...c, items: filtrados.value.filter((v) => v.categoria === c.id) }))
     .filter((g) => g.items.length > 0),
 )
+
+// Herramientas de Claude Code: separadas por tipo (skills, plugins, MCP).
+const herramientaById = Object.fromEntries(herramientas.map((h) => [h.id, h]))
+const gruposHerramientas = computed(() =>
+  [
+    { id: 'skill', nombre: 'Skills', items: herramientas.filter((h) => h.tipo === 'skill') },
+    { id: 'plugin', nombre: 'Plugins', items: herramientas.filter((h) => h.tipo === 'plugin') },
+    { id: 'mcp', nombre: 'Servidores MCP', items: herramientas.filter((h) => h.tipo === 'mcp') },
+  ].filter((g) => g.items.length > 0),
+)
+const nombreHerramienta = (id) => herramientaById[id]?.nombre ?? id
+const tipoHerramienta = (tipo) => (tipo === 'skill' ? 'Skill' : tipo === 'plugin' ? 'Plugin' : 'MCP')
 
 const publicados = computed(() => videos.filter((v) => v.estado === 'publicado').length)
 const pendientes = total - publicados.value
@@ -181,6 +194,38 @@ function setPlataforma(nombre) {
               <span class="vt-col-count">{{ col.items.length }}</span>
             </div>
             <PipelineCard v-for="v in col.items" :key="v.url" :video="v" :categoria="catById[v.categoria]" :estado="estadoDe(v)" @abrir="abrirDetalle" />
+          </div>
+        </div>
+      </section>
+
+      <section id="herramientas" class="vt-section" aria-labelledby="tools-title">
+        <div class="vt-sec-head">
+          <div>
+            <h2 id="tools-title" class="vt-sec-title">Skills y plugins de Claude Code</h2>
+            <p class="vt-result-line">Herramientas descubiertas en GitHub, separadas por tipo. Si una está ligada a otra, lo ves debajo de su tarjeta.</p>
+          </div>
+        </div>
+        <div class="vt-groups">
+          <div v-for="grupo in gruposHerramientas" :key="grupo.id" class="vt-group">
+            <div class="vt-col-head">
+              <b>{{ grupo.nombre }}</b>
+              <span class="vt-col-count">{{ grupo.items.length }}</span>
+            </div>
+            <article v-for="h in grupo.items" :key="h.id" class="vt-tool">
+              <div class="vt-tool-top">
+                <b>{{ h.nombre }}</b>
+                <span class="vt-tool-badge" :class="'vt-tool-badge--' + h.tipo">{{ tipoHerramienta(h.tipo) }}</span>
+                <span class="vt-tool-stars">★ {{ h.estrellas.toLocaleString('en-US') }}</span>
+              </div>
+              <p class="vt-tool-desc">{{ h.descripcion }}</p>
+              <p class="vt-tool-meta">por {{ h.autor }} · agregada {{ h.agregado }}</p>
+              <pre class="vt-tool-code"><code>{{ h.instalacion }}</code></pre>
+              <p class="vt-tool-ejemplo"><b>Para usarla:</b> {{ h.ejemplo_uso }}</p>
+              <p v-if="h.relacionada_con && h.relacionada_con.length" class="vt-tool-links">
+                <b>Ligada a:</b> {{ h.relacionada_con.map(nombreHerramienta).join(', ') }}
+              </p>
+              <a class="vt-btn vt-btn-line vt-tool-link" :href="h.url" target="_blank" rel="noopener">Ver en GitHub <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+            </article>
           </div>
         </div>
       </section>
