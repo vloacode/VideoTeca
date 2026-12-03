@@ -223,5 +223,18 @@
     "relacionada_con": [],
     "tipo": "skill",
     "url": "https://github.com/mjmirza/app-store-compliance"
+  },
+  {
+    "id": "claude-make-an-anime",
+    "nombre": "Make an Anime",
+    "tipo": "plugin",
+    "autor": "makevoid",
+    "url": "https://github.com/makevoid/claude-make-an-anime",
+    "descripcion": "Plugin de Claude Code que convierte una historia escrita en un anime terminado — personajes, escenas, voces, música, subtítulos y efectos — con un solo comando, desde una escena de 12 segundos hasta un episodio completo.",
+    "estrellas": 316,
+    "relacionada_con": [],
+    "instalacion": "/plugin marketplace add makevoid/claude-make-an-anime\n/plugin install make-an-anime@make-an-anime",
+    "ejemplo_uso": "/make-an-anime Make a 2-minute pilot from story.md, with characters based on the photos in ./refs",
+    "agregado": "2026-12-03"
   }
 ]
