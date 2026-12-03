@@ -387,3 +387,30 @@ button{font-family:inherit}
   .vt-dialog-body{padding:18px 16px 22px}
   .vt-dialog-title{font-size:1.25rem}
 }
+
+/* ---------- Herramientas de Claude Code ---------- */
+.vt-tool{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow-card);
+}
+.vt-tool-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.vt-tool-top b{font-size:.98rem}
+.vt-tool-badge{
+  font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  padding:2px 8px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);
+  border:1px solid var(--line);display:inline-flex;align-items:center;gap:5px;
+}
+.vt-tool-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.vt-tool-badge--plugin::before{background:var(--ok-ink)}
+.vt-tool-badge--mcp::before{background:#8b5cf6}
+.vt-tool-stars{margin-left:auto;font-size:.8rem;font-weight:600;color:var(--ink-2)}
+.vt-tool-desc{margin:0;font-size:.9rem;line-height:1.5;color:var(--ink-2)}
+.vt-tool-meta{margin:0;font-size:.78rem;color:var(--ink-3)}
+.vt-tool-code{
+  margin:0;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;
+  padding:8px 10px;font-size:.8rem;overflow-x:auto;white-space:pre-wrap;word-break:break-all;
+}
+.vt-tool-code code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.vt-tool-ejemplo{margin:0;font-size:.86rem;line-height:1.5;color:var(--ink-2)}
+.vt-tool-links{margin:0;font-size:.82rem;color:var(--ink-2)}
+.vt-tool-link{align-self:flex-start}
