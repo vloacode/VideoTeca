@@ -4,6 +4,7 @@ import categorias from './data/categories.json'
 import estados from './data/estados.json'
 import videos from './data/videos.json'
 import herramientas from './data/herramientas.json'
+import certificacionMcp from './data/certificacion-mcp.json'
 import AppSidebar from './components/AppSidebar.vue'
 import Carrusel from './components/Carrusel.vue'
 import CalendarPanel from './components/CalendarPanel.vue'
@@ -228,6 +229,107 @@ function setPlataforma(nombre) {
             </article>
           </div>
         </div>
+      </section>
+
+      <section id="certificacion-mcp" class="vt-section" aria-labelledby="cert-title">
+        <div class="vt-sec-head">
+          <div>
+            <h2 id="cert-title" class="vt-sec-title">{{ certificacionMcp.titulo }}</h2>
+            <p class="vt-result-line">{{ certificacionMcp.subtitulo }}</p>
+          </div>
+        </div>
+
+        <div class="vt-sec-head">
+          <h3 class="vt-cert-h">{{ certificacionMcp.ruta.titulo }}</h3>
+        </div>
+        <ol class="vt-steps">
+          <li v-for="(paso, i) in certificacionMcp.ruta.pasos" :key="i">
+            <span class="n">{{ i + 1 }}</span>
+            <div><b>{{ paso.titulo }}</b><span>{{ paso.texto }}</span></div>
+          </li>
+        </ol>
+
+        <div class="vt-groups">
+          <div class="vt-group">
+            <div class="vt-col-head">
+              <b>Credenciales</b>
+              <span class="vt-col-count">{{ certificacionMcp.credenciales.length }}</span>
+            </div>
+            <article v-for="c in certificacionMcp.credenciales" :key="c.id" class="vt-tool">
+              <div class="vt-tool-top">
+                <b>{{ c.nombre }}</b>
+                <span class="vt-tool-badge">{{ c.badge }}</span>
+              </div>
+              <p class="vt-tool-desc">{{ c.subtitulo }}</p>
+              <p class="vt-tool-desc">{{ c.descripcion }}</p>
+              <p v-if="c.datos && c.datos.length" class="vt-tool-meta">{{ c.datos.join(' · ') }}</p>
+              <ul v-if="c.puntos && c.puntos.length" class="vt-cert-points">
+                <li v-for="p in c.puntos" :key="p">{{ p }}</li>
+              </ul>
+              <p v-if="c.nota" class="vt-tool-ejemplo"><b>Nota:</b> {{ c.nota }}</p>
+              <a v-if="c.url" class="vt-btn vt-btn-line vt-tool-link" :href="c.url" target="_blank" rel="noopener">{{ c.enlace_texto }} <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+            </article>
+          </div>
+        </div>
+
+        <div class="vt-alert">
+          <b>{{ certificacionMcp.alerta_temario.titulo }}</b>
+          <p>{{ certificacionMcp.alerta_temario.texto }}</p>
+          <dl class="vt-dl">
+            <div v-for="peso in certificacionMcp.alerta_temario.pesos" :key="peso.dominio">
+              <dt>{{ peso.dominio }}</dt>
+              <dd>{{ peso.nuevo }} <small>(antes {{ peso.anterior }})</small></dd>
+            </div>
+          </dl>
+          <p><b>Se eliminan:</b> {{ certificacionMcp.alerta_temario.eliminados.join(', ') }}</p>
+          <p><b>Se agregan:</b> {{ certificacionMcp.alerta_temario.agregados.join(', ') }}</p>
+          <p>{{ certificacionMcp.alerta_temario.nota }}</p>
+        </div>
+
+        <div class="vt-groups">
+          <div class="vt-group">
+            <div class="vt-col-head">
+              <b>{{ certificacionMcp.crear_server.titulo }}</b>
+            </div>
+            <article class="vt-tool">
+              <p class="vt-tool-desc">{{ certificacionMcp.crear_server.texto }}</p>
+              <pre class="vt-tool-code"><code>{{ certificacionMcp.crear_server.comando }}</code></pre>
+              <ul class="vt-cert-points">
+                <li v-for="p in certificacionMcp.crear_server.puntos" :key="p">{{ p }}</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="vt-alert">
+          <b>{{ certificacionMcp.advertencia.titulo }}</b>
+          <p>{{ certificacionMcp.advertencia.texto }}</p>
+          <ul class="vt-cert-points">
+            <li v-for="p in certificacionMcp.advertencia.puntos" :key="p">{{ p }}</li>
+          </ul>
+        </div>
+
+        <div class="vt-sec-head">
+          <h3 class="vt-cert-h">{{ certificacionMcp.material.titulo }}</h3>
+        </div>
+        <div class="vt-cert-links">
+          <a v-for="e in certificacionMcp.material.enlaces" :key="e.url" class="vt-btn vt-btn-line" :href="e.url" target="_blank" rel="noopener">{{ e.nombre }} <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="vt-sec-head">
+          <h3 class="vt-cert-h">{{ certificacionMcp.negocio.titulo }}</h3>
+        </div>
+        <p class="vt-cert-note">{{ certificacionMcp.negocio.texto }}</p>
+
+        <div class="vt-sec-head">
+          <h3 class="vt-cert-h">{{ certificacionMcp.arranque.titulo }}</h3>
+        </div>
+        <ol class="vt-steps vt-flow">
+          <li v-for="(paso, i) in certificacionMcp.arranque.pasos" :key="i">
+            <span class="n">{{ i + 1 }}</span>
+            <div><b>{{ paso.titulo }}</b><span>{{ paso.texto }}</span></div>
+          </li>
+        </ol>
       </section>
 
       <section id="como-crece" class="vt-section" aria-labelledby="how-title">
