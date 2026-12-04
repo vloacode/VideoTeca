@@ -262,7 +262,11 @@
     "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
     "descripcion": "Catálogo curado de 598 skills y toolkits open-source para que Claude Code, Codex y otros agentes creen video — frameworks, promos, explainers, edición, shorts, animación y más — cada repo leído y con grado de seguridad, con pruebas reales de render y página en vivo con filtros.",
     "estrellas": 3321,
-    "relacionada_con": [],
+    "relacionada_con": [
+      "explainroo",
+      "onetake",
+      "remotion-skills"
+    ],
     "instalacion": "git clone https://github.com/zhuyansen/awesome-claude-video-skills",
     "ejemplo_uso": "Abre la página en vivo con filtros en https://agentskillshub.top/best/claude-video-skills/ y escoge por tipo de video (frameworks, explainers, edición, shorts).",
     "agregado": "2026-12-03"
@@ -279,5 +283,56 @@
     "instalacion": "curl -fsSL https://raw.githubusercontent.com/multica-ai/multica/main/scripts/install.sh | bash -s -- --with-server\nmultica setup self-host",
     "ejemplo_uso": "Crea un agente en Team, asígnale un issue y él lo toma, trabaja en tu máquina y lo mueve a revisión cuando termina.",
     "agregado": "2026-12-03"
+  },
+  {
+    "id": "explainroo",
+    "nombre": "explainroo",
+    "tipo": "skill",
+    "autor": "vincentsch",
+    "url": "https://github.com/vincentsch/explainroo",
+    "descripcion": "Videos explicativos y demos de producto que hace tu agente: voz local (Kokoro), tiempos con Whisper y render en tu máquina, sin cuenta ni llave. La más rápida en la prueba del catálogo: de idea a película con sonido en 2 minutos.",
+    "estrellas": 1580,
+    "relacionada_con": [
+      "awesome-claude-video-skills",
+      "onetake",
+      "remotion-skills"
+    ],
+    "instalacion": "npx --yes explainroo docs",
+    "ejemplo_uso": "Pídele a tu agente: 'Hazme un video explicativo corto sobre [tu tema]. Usa explainroo: corre npx --yes explainroo docs y sigue lo que imprime.'",
+    "agregado": "2026-12-04"
+  },
+  {
+    "id": "onetake",
+    "nombre": "onetake",
+    "tipo": "skill",
+    "autor": "feitangyuan",
+    "url": "https://github.com/feitangyuan/onetake",
+    "descripcion": "Películas de lanzamiento en una sola toma continua: cada escena crece de la anterior, sin cortes, con la continuidad medida automáticamente. Gratis para uso no comercial; el uso comercial necesita onetake Pro ($79 una vez).",
+    "estrellas": 4805,
+    "relacionada_con": [
+      "awesome-claude-video-skills",
+      "explainroo",
+      "remotion-skills"
+    ],
+    "instalacion": "git clone https://github.com/feitangyuan/onetake.git ~/.claude/skills/onetake",
+    "ejemplo_uso": "'Haz un video de lanzamiento de 15 segundos para mi app' — o un UI reel o demo reconstruidos desde capturas, sin grabar pantalla.",
+    "agregado": "2026-12-04"
+  },
+  {
+    "id": "remotion-skills",
+    "nombre": "Remotion Skills",
+    "tipo": "skill",
+    "autor": "remotion-dev",
+    "url": "https://github.com/remotion-dev/skills",
+    "descripcion": "Los skills oficiales de Remotion: enseñan a Claude Code y Codex a construir video con código React. Render confiable en 4.5 minutos en la prueba del catálogo.",
+    "estrellas": 8700,
+    "relacionada_con": [
+      "awesome-claude-video-skills",
+      "explainroo",
+      "onetake"
+    ],
+    "instalacion": "npx skills add remotion-dev/skills",
+    "ejemplo_uso": "Pídele a tu agente que construya un video con Remotion desde tu propio diseño en React.",
+    "agregado": "2026-12-04"
   }
 ]
