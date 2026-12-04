@@ -534,5 +534,18 @@
     "instalacion": "Pídele a tu agente: Help me install this skill: https://github.com/kaomei/stickman-video-director",
     "ejemplo_uso": "Use Model Engine (A) to turn the following topic into a stickman video: [tu tema o guion]. Primero dame el guion y el storyboard; después de aprobarlos, genera los prompts de cada escena.",
     "agregado": "2026-12-04"
+  },
+  {
+    "id": "cinematic-skill",
+    "nombre": "Cinematic Skill",
+    "tipo": "skill",
+    "autor": "Moh4696",
+    "url": "https://github.com/Moh4696/cinematic-skill",
+    "descripcion": "Skill de agente que crea películas narradas estilo documental hechas 100% con código: el agente escribe el guion, graba la voz, busca fotos de dominio público y dibuja cada fotograma con Skia en Python — cero video generado por IA, render determinista y repetible.",
+    "estrellas": 1407,
+    "relacionada_con": [],
+    "instalacion": "npx skills add Moh4696/cinematic-skill",
+    "ejemplo_uso": "Make a 90 second documentary about the Wright brothers",
+    "agregado": "2026-12-04"
   }
 ]
