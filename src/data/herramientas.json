@@ -521,5 +521,18 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/EveryInc/compound-engineering-plugin"
+  },
+  {
+    "id": "stickman-video-director",
+    "nombre": "Stickman Video Director",
+    "tipo": "skill",
+    "autor": "kaomei",
+    "url": "https://github.com/kaomei/stickman-video-director",
+    "descripcion": "Skill de agente para Claude Code y Codex que convierte cualquier guion en videos animados de stickman para YouTube sin rostro, Shorts y TikTok: guion, voz, subtítulos y efectos de sonido, con más de 20 estilos y dos modos — Model Engine con modelos de video, o Code Engine que anima y renderiza en local sin gastar créditos de video.",
+    "estrellas": 9916,
+    "relacionada_con": [],
+    "instalacion": "Pídele a tu agente: Help me install this skill: https://github.com/kaomei/stickman-video-director",
+    "ejemplo_uso": "Use Model Engine (A) to turn the following topic into a stickman video: [tu tema o guion]. Primero dame el guion y el storyboard; después de aprobarlos, genera los prompts de cada escena.",
+    "agregado": "2026-12-04"
   }
 ]
