@@ -8,7 +8,11 @@
     "id": "superpowers",
     "instalacion": "/plugin install superpowers@claude-plugins-official",
     "nombre": "Superpowers",
-    "relacionada_con": [],
+    "relacionada_con": [
+      "ecc",
+      "karpathy-skills",
+      "compound-engineering"
+    ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
   },
@@ -42,7 +46,9 @@
       "vercel-agent-skills",
       "diagram-design",
       "stitch-skills",
-      "playwright-mcp"
+      "playwright-mcp",
+      "impeccable",
+      "hallmark"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -61,7 +67,9 @@
       "vercel-agent-skills",
       "diagram-design",
       "stitch-skills",
-      "playwright-mcp"
+      "playwright-mcp",
+      "impeccable",
+      "hallmark"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill"
@@ -75,7 +83,10 @@
     "id": "claude-mem",
     "instalacion": "/plugin marketplace add thedotmack/claude-mem\n/plugin install claude-mem",
     "nombre": "Claude-Mem",
-    "relacionada_con": [],
+    "relacionada_con": [
+      "graphify",
+      "compound-engineering"
+    ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem"
   },
@@ -93,7 +104,9 @@
       "ui-ux-pro-max",
       "diagram-design",
       "stitch-skills",
-      "playwright-mcp"
+      "playwright-mcp",
+      "impeccable",
+      "hallmark"
     ],
     "tipo": "skill",
     "url": "https://github.com/vercel-labs/agent-skills"
@@ -112,7 +125,10 @@
       "ui-ux-pro-max",
       "vercel-agent-skills",
       "diagram-design",
-      "stitch-skills"
+      "stitch-skills",
+      "impeccable",
+      "hallmark",
+      "chrome-devtools-mcp"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -161,7 +177,9 @@
       "taste-skill",
       "vercel-agent-skills",
       "stitch-skills",
-      "playwright-mcp"
+      "playwright-mcp",
+      "impeccable",
+      "hallmark"
     ],
     "tipo": "skill",
     "url": "https://github.com/cathrynlavery/diagram-design"
@@ -206,7 +224,9 @@
       "taste-skill",
       "vercel-agent-skills",
       "diagram-design",
-      "playwright-mcp"
+      "playwright-mcp",
+      "impeccable",
+      "hallmark"
     ],
     "tipo": "skill",
     "url": "https://github.com/google-labs-code/stitch-skills"
@@ -279,7 +299,9 @@
     "url": "https://github.com/multica-ai/multica",
     "descripcion": "Tablero de tareas donde agentes de IA como Claude Code, Codex o Cursor trabajan como compañeros de equipo: les asignas issues, trabajan en tus máquinas, reportan progreso y bloqueos, y te entregan el diff para revisión. Autoalojable con Docker.",
     "estrellas": 59015,
-    "relacionada_con": [],
+    "relacionada_con": [
+      "ruflo"
+    ],
     "instalacion": "curl -fsSL https://raw.githubusercontent.com/multica-ai/multica/main/scripts/install.sh | bash -s -- --with-server\nmultica setup self-host",
     "ejemplo_uso": "Crea un agente en Team, asígnale un issue y él lo toma, trabaja en tu máquina y lo mueve a revisión cuando termina.",
     "agregado": "2026-12-03"
@@ -334,5 +356,170 @@
     "instalacion": "npx skills add remotion-dev/skills",
     "ejemplo_uso": "Pídele a tu agente que construya un video con Remotion desde tu propio diseño en React.",
     "agregado": "2026-12-04"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "affaan-m",
+    "descripcion": "Sistema completo para Claude Code: skills, memoria, seguridad y desarrollo research-first que lo convierte en un equipo de desarrollo con método.",
+    "ejemplo_uso": "Pídele planificar una funcionalidad nueva: investiga primero, escribe el plan y revisa la seguridad antes de tocar código.",
+    "estrellas": 316278,
+    "id": "ecc",
+    "instalacion": "/plugin marketplace add https://github.com/affaan-m/ECC\n/plugin install ecc@ecc",
+    "nombre": "ECC",
+    "relacionada_con": [
+      "superpowers",
+      "compound-engineering"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/affaan-m/ECC"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "multica-ai",
+    "descripcion": "Las reglas de Andrej Karpathy para programar con IA en un solo archivo: pensar antes de programar, simplicidad ante todo, cambios quirúrgicos y ejecución guiada por objetivos.",
+    "ejemplo_uso": "Instálala y pide un cambio en tu app: Claude expondrá sus suposiciones y pedirá aclarar antes de escribir código.",
+    "estrellas": 238448,
+    "id": "karpathy-skills",
+    "instalacion": "/plugin marketplace add forrestchang/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@karpathy-skills",
+    "nombre": "Karpathy Skills",
+    "relacionada_con": [
+      "superpowers"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "Graphify-Labs",
+    "descripcion": "Convierte tu código, su documentación, esquemas SQL y PDFs en un grafo de conocimiento consultable: Claude responde desde el mapa real del proyecto, no de memoria.",
+    "ejemplo_uso": "Escribe /graphify . en tu repo y pregúntale dónde se valida un dato antes de cambiarlo.",
+    "estrellas": 156916,
+    "id": "graphify",
+    "instalacion": "uv tool install graphifyy\ngraphify install",
+    "nombre": "Graphify",
+    "relacionada_con": [
+      "claude-mem"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/Graphify-Labs/graphify"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "pbakaus",
+    "descripcion": "Vocabulario de diseño para tu agente: pule con polish y bolder, revisa con critique y audit, y caza el aspecto genérico de IA antes de publicar.",
+    "ejemplo_uso": "Tras generar una pantalla, pide /impeccable bolder las tarjetas de precios para que las rehaga con criterio de diseño real.",
+    "estrellas": 121852,
+    "id": "impeccable",
+    "instalacion": "npx impeccable login\n/impeccable init",
+    "nombre": "Impeccable",
+    "relacionada_con": [
+      "ui-ux-pro-max",
+      "taste-skill",
+      "vercel-agent-skills",
+      "diagram-design",
+      "stitch-skills",
+      "playwright-mcp",
+      "hallmark"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/pbakaus/impeccable"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "ruvnet",
+    "descripcion": "Meta-harness de agentes para Claude Code: despliega enjambres de agentes que trabajan en paralelo, coordinan flujos y te devuelven el trabajo para revisión.",
+    "ejemplo_uso": "Instala ruflo-core y pídele que reparta una funcionalidad grande entre varios agentes que trabajen a la vez.",
+    "estrellas": 82847,
+    "id": "ruflo",
+    "instalacion": "/plugin marketplace add ruvnet/ruflo\n/plugin install ruflo-core@ruflo",
+    "nombre": "Ruflo",
+    "relacionada_con": [
+      "multica"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/ruvnet/ruflo"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "nutlope",
+    "descripcion": "Skill de diseño que se niega a que tu página parezca hecha por IA: 50 temas con materiales propios, revisión en navegador real y auditoría de los detalles que delatan a un modelo.",
+    "ejemplo_uso": "Corre /hallmark audit sobre la página de tu app para que te diga qué cambiar para que no se note que la hizo una IA.",
+    "estrellas": 66677,
+    "id": "hallmark",
+    "instalacion": "npx skills add nutlope/hallmark -g",
+    "nombre": "Hallmark",
+    "relacionada_con": [
+      "ui-ux-pro-max",
+      "taste-skill",
+      "vercel-agent-skills",
+      "diagram-design",
+      "stitch-skills",
+      "playwright-mcp",
+      "impeccable"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/nutlope/hallmark"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "ChromeDevTools",
+    "descripcion": "Chrome DevTools oficial para agentes: tu agente controla e inspecciona un Chrome real para depurar, analizar red y consola, y medir rendimiento.",
+    "ejemplo_uso": "Pídele que abra tu app en Chrome, reproduzca un error y te diga en qué línea de la consola aparece.",
+    "estrellas": 60462,
+    "id": "chrome-devtools-mcp",
+    "instalacion": "/plugin marketplace add ChromeDevTools/chrome-devtools-mcp\n/plugin install chrome-devtools-mcp@chrome-devtools-plugins",
+    "nombre": "Chrome DevTools MCP",
+    "relacionada_con": [
+      "playwright-mcp"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "mksglu",
+    "descripcion": "Plugin gratis y local que mantiene la salida de las herramientas fuera de tu ventana de contexto: sesiones largas sin quemar tokens, sin telemetría.",
+    "ejemplo_uso": "Instálalo y corre una sesión larga de depuración: los resultados enormes ya no se comen tu contexto.",
+    "estrellas": 34785,
+    "id": "context-mode",
+    "instalacion": "/plugin marketplace add mksglu/context-mode\n/plugin install context-mode@context-mode",
+    "nombre": "Context Mode",
+    "relacionada_con": [
+      "claude-hud"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "jarrodwatts",
+    "descripcion": "Un HUD bajo tu entrada en Claude Code: uso de contexto, límites de uso, herramientas activas, agentes en curso y progreso de tareas, siempre visible.",
+    "ejemplo_uso": "Activa /hud y verás el % de contexto y el tiempo para el reset de tu límite sin tener que preguntar.",
+    "estrellas": 29353,
+    "id": "claude-hud",
+    "instalacion": "/plugin marketplace add jarrodwatts/claude-hud\n/plugin install claude-hud\n/hud",
+    "nombre": "Claude HUD",
+    "relacionada_con": [
+      "context-mode"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/jarrodwatts/claude-hud"
+  },
+  {
+    "agregado": "2026-12-04",
+    "autor": "EveryInc",
+    "descripcion": "39 skills que estructuran el trabajo en un ciclo — idear, planificar, construir, revisar y capturar lo aprendido — para que cada cambio haga más fácil el siguiente.",
+    "ejemplo_uso": "Usa ce-explain para entender por qué existe un comportamiento antes de cambiarlo; lo aprendido queda guardado para el próximo cambio.",
+    "estrellas": 26332,
+    "id": "compound-engineering",
+    "instalacion": "/plugin marketplace add EveryInc/compound-engineering-plugin\n/plugin install compound-engineering",
+    "nombre": "Compound Engineering",
+    "relacionada_con": [
+      "claude-mem",
+      "superpowers",
+      "ecc"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/EveryInc/compound-engineering-plugin"
   }
 ]
