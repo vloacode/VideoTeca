@@ -11,7 +11,9 @@
     "relacionada_con": [
       "ecc",
       "karpathy-skills",
-      "compound-engineering"
+      "compound-engineering",
+      "ponytail",
+      "addyosmani-agent-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
@@ -179,7 +181,8 @@
       "stitch-skills",
       "playwright-mcp",
       "impeccable",
-      "hallmark"
+      "hallmark",
+      "anatomy"
     ],
     "tipo": "skill",
     "url": "https://github.com/cathrynlavery/diagram-design"
@@ -193,7 +196,9 @@
     "id": "claude-bughunter",
     "instalacion": "/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
     "nombre": "Claude-BugHunter",
-    "relacionada_con": [],
+    "relacionada_con": [
+      "rea"
+    ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter"
   },
@@ -285,7 +290,8 @@
     "relacionada_con": [
       "explainroo",
       "onetake",
-      "remotion-skills"
+      "remotion-skills",
+      "lemo-opuscar"
     ],
     "instalacion": "git clone https://github.com/zhuyansen/awesome-claude-video-skills",
     "ejemplo_uso": "Abre la página en vivo con filtros en https://agentskillshub.top/best/claude-video-skills/ y escoge por tipo de video (frameworks, explainers, edición, shorts).",
@@ -383,7 +389,8 @@
     "instalacion": "/plugin marketplace add forrestchang/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@karpathy-skills",
     "nombre": "Karpathy Skills",
     "relacionada_con": [
-      "superpowers"
+      "superpowers",
+      "ponytail"
     ],
     "tipo": "plugin",
     "url": "https://github.com/multica-ai/andrej-karpathy-skills"
@@ -485,7 +492,8 @@
     "instalacion": "/plugin marketplace add mksglu/context-mode\n/plugin install context-mode@context-mode",
     "nombre": "Context Mode",
     "relacionada_con": [
-      "claude-hud"
+      "claude-hud",
+      "i-have-adhd"
     ],
     "tipo": "plugin",
     "url": "https://github.com/mksglu/context-mode"
@@ -517,7 +525,8 @@
     "relacionada_con": [
       "claude-mem",
       "superpowers",
-      "ecc"
+      "ecc",
+      "addyosmani-agent-skills"
     ],
     "tipo": "plugin",
     "url": "https://github.com/EveryInc/compound-engineering-plugin"
@@ -530,7 +539,9 @@
     "url": "https://github.com/kaomei/stickman-video-director",
     "descripcion": "Skill de agente para Claude Code y Codex que convierte cualquier guion en videos animados de stickman para YouTube sin rostro, Shorts y TikTok: guion, voz, subtítulos y efectos de sonido, con más de 20 estilos y dos modos — Model Engine con modelos de video, o Code Engine que anima y renderiza en local sin gastar créditos de video.",
     "estrellas": 9916,
-    "relacionada_con": [],
+    "relacionada_con": [
+      "lemo-opuscar"
+    ],
     "instalacion": "Pídele a tu agente: Help me install this skill: https://github.com/kaomei/stickman-video-director",
     "ejemplo_uso": "Use Model Engine (A) to turn the following topic into a stickman video: [tu tema o guion]. Primero dame el guion y el storyboard; después de aprobarlos, genera los prompts de cada escena.",
     "agregado": "2026-12-04"
@@ -543,9 +554,118 @@
     "url": "https://github.com/Moh4696/cinematic-skill",
     "descripcion": "Skill de agente que crea películas narradas estilo documental hechas 100% con código: el agente escribe el guion, graba la voz, busca fotos de dominio público y dibuja cada fotograma con Skia en Python — cero video generado por IA, render determinista y repetible.",
     "estrellas": 1407,
-    "relacionada_con": [],
+    "relacionada_con": [
+      "lemo-opuscar"
+    ],
     "instalacion": "npx skills add Moh4696/cinematic-skill",
     "ejemplo_uso": "Make a 90 second documentary about the Wright brothers",
     "agregado": "2026-12-04"
+  },
+  {
+    "id": "ponytail",
+    "nombre": "Ponytail",
+    "tipo": "plugin",
+    "autor": "DietrichGebert",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "descripcion": "Plugin que hace que el agente programe como un senior perezoso: antes de escribir código busca si ya existe, si lo resuelve la librería estándar o una función nativa, y solo entonces escribe el mínimo que funciona. Incluye /ponytail-review y /ponytail-audit para cazar sobreingeniería.",
+    "estrellas": 205157,
+    "relacionada_con": [
+      "karpathy-skills",
+      "superpowers"
+    ],
+    "instalacion": "/plugin marketplace add DietrichGebert/ponytail y luego /plugin install ponytail@ponytail",
+    "ejemplo_uso": "/ponytail-review",
+    "agregado": "2026-12-05"
+  },
+  {
+    "id": "rea",
+    "nombre": "REA — Reverse Engineer Anything",
+    "tipo": "mcp",
+    "autor": "morluto",
+    "url": "https://github.com/morluto/rea",
+    "descripcion": "Servidor MCP local y CLI de ingeniería inversa: deja que el agente inspeccione apps, binarios nativos, apps Electron/JS, ensamblados .NET y sitios web sin el código fuente, explique cómo funciona una función con la evidencia detrás y construya una versión para tu proyecto.",
+    "estrellas": 490072,
+    "relacionada_con": [
+      "claude-bughunter"
+    ],
+    "instalacion": "npx rea-agents setup (elige tu agente y aprueba el plan; requiere Node.js)",
+    "ejemplo_uso": "Investiga con REA cómo funciona esta función de la app y muéstrame la evidencia",
+    "agregado": "2026-12-05"
+  },
+  {
+    "id": "anatomy",
+    "nombre": "Anatomy",
+    "tipo": "skill",
+    "autor": "wheresryan22",
+    "url": "https://github.com/wheresryan22/anatomy",
+    "descripcion": "Skill que explica una idea construyéndola como un objeto real y funcional: ilustraciones isométricas interactivas en SVG (con WebGL y 3D opcional) donde las piezas se separan por capas y los indicadores cambian al funcionar. Sin API keys; solo Node.",
+    "estrellas": 30482,
+    "relacionada_con": [
+      "diagram-design"
+    ],
+    "instalacion": "npx skills add wheresryan22/anatomy -g",
+    "ejemplo_uso": "/anatomy explain how a token bucket rate limiter works, interactive",
+    "agregado": "2026-12-05"
+  },
+  {
+    "id": "lemo-opuscar",
+    "nombre": "Lemo OpusCar",
+    "tipo": "plugin",
+    "autor": "lemomo-ai",
+    "url": "https://github.com/lemomo-ai/lemo-opuscar",
+    "descripcion": "Caja de herramientas de estilos de cine hechos con código para Claude Code: 99 estilos listos (cada uno con su prompt de estilo y una película demo hecha 100% en código, sin modelo de video) y la opción de crear los tuyos. Requiere Node 20+, ffmpeg 7+ y Python 3.11+.",
+    "estrellas": 25740,
+    "relacionada_con": [
+      "cinematic-skill",
+      "stickman-video-director",
+      "awesome-claude-video-skills"
+    ],
+    "instalacion": "claude plugin marketplace add lemomo-ai/lemo-opuscar y luego claude plugin install lemo-opuscar@lemolab",
+    "ejemplo_uso": "/lemo-opuscar:lemo-opuscar",
+    "agregado": "2026-12-05"
+  },
+  {
+    "id": "humanizer",
+    "nombre": "Humanizer",
+    "tipo": "plugin",
+    "autor": "blader",
+    "url": "https://github.com/blader/humanizer",
+    "descripcion": "Skill/plugin que reescribe texto con pinta de IA para que suene humano, detectando 25 patrones típicos de escritura generada sin cambiar el significado.",
+    "estrellas": 77228,
+    "relacionada_con": [],
+    "instalacion": "/plugin marketplace add blader/humanizer y luego /plugin install humanizer@humanizer",
+    "ejemplo_uso": "/humanizer",
+    "agregado": "2026-12-05"
+  },
+  {
+    "id": "i-have-adhd",
+    "nombre": "i-have-adhd",
+    "tipo": "plugin",
+    "autor": "ayghri",
+    "url": "https://github.com/ayghri/i-have-adhd",
+    "descripcion": "Skill/plugin que impide que el agente entierre la respuesta en explicaciones largas: salida directa, numerada y concreta, pensada para no perder el hilo.",
+    "estrellas": 64513,
+    "relacionada_con": [
+      "context-mode"
+    ],
+    "instalacion": "claude plugin marketplace add ayghri/i-have-adhd y luego claude plugin install i-have-adhd@i-have-adhd",
+    "ejemplo_uso": "Activa i-have-adhd y dime los pasos sin rodeos",
+    "agregado": "2026-12-05"
+  },
+  {
+    "id": "addyosmani-agent-skills",
+    "nombre": "Agent Skills (Addy Osmani)",
+    "tipo": "skill",
+    "autor": "addyosmani",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "descripcion": "26 skills de ingeniería de nivel producción para agentes de código: revisión de código en cinco ejes, TDD forzado, interrogatorio de requisitos pregunta a pregunta, accesibilidad y más.",
+    "estrellas": 122793,
+    "relacionada_con": [
+      "superpowers",
+      "compound-engineering"
+    ],
+    "instalacion": "npx skills add addyosmani/agent-skills",
+    "ejemplo_uso": "npx skills add addyosmani/agent-skills --skill code-review-and-quality",
+    "agregado": "2026-12-05"
   }
 ]
