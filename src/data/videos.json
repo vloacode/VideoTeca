@@ -6032,5 +6032,27 @@
     "portada": "Mapa mental del pipeline de la fábrica con el presentador construyéndola en su proyecto",
     "estado": "publicado",
     "guardado": "2026-12-04"
+  },
+  {
+    "titulo": "No puedo creer que estas herramientas de IA son gratis y locales #1",
+    "autor": "Mick Mumpitz",
+    "usuario": "",
+    "url": "https://www.youtube.com/watch?v=VQX7zeW2gVU",
+    "plataforma": "YouTube",
+    "formato": "Video",
+    "categoria": "ai",
+    "descripcion": "Primer episodio del noticiero de IA gratis y local de Mick Mumpitz: un modelo de imagen de 33B que genera y edita, una app que convierte una foto en personaje 3D animado, un TTS diminuto que clona tu voz y una herramienta para pintar VFX sobre tu footage, todo corriendo en tu propia computadora.",
+    "herramientas": [
+      "MiniMax-H3-Image",
+      "TRELLIS Studio",
+      "RGBMocap",
+      "ZONOS3-Mini",
+      "PAN 2",
+      "4DAnyone",
+      "Paint a Plate"
+    ],
+    "portada": "Portada del primer episodio de Free & Local con las herramientas de IA del video.",
+    "estado": "publicado",
+    "guardado": "2026-12-06"
   }
 ]
