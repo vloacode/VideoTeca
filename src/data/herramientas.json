@@ -383,7 +383,7 @@
     "autor": "affaan-m",
     "descripcion": "Sistema completo para Claude Code: skills, memoria, seguridad y desarrollo research-first que lo convierte en un equipo de desarrollo con método.",
     "ejemplo_uso": "Pídele planificar una funcionalidad nueva: investiga primero, escribe el plan y revisa la seguridad antes de tocar código.",
-    "estrellas": 316278,
+    "estrellas": 319464,
     "id": "ecc",
     "instalacion": "/plugin marketplace add https://github.com/affaan-m/ECC\n/plugin install ecc@ecc",
     "nombre": "ECC",
