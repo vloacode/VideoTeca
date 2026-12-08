@@ -14,7 +14,8 @@
       "compound-engineering",
       "ponytail",
       "addyosmani-agent-skills",
-      "icm-architect"
+      "icm-architect",
+      "claudest"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
@@ -91,7 +92,8 @@
     "relacionada_con": [
       "graphify",
       "compound-engineering",
-      "icm-architect"
+      "icm-architect",
+      "claudest"
     ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem"
@@ -785,5 +787,34 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/meta/astryx"
+  },
+  {
+    "agregado": "2026-12-08",
+    "autor": "PriorLabs",
+    "descripcion": "Agente de ciencia de datos para Claude Code: toma un CSV, fija la validación contigo y corre experimentos con TabPFN-4 para predecir churn, demanda, precios o conversión, un cambio a la vez, y mezcla los mejores en un ensemble. Ojo: requiere cuenta en Prior Labs y usa su API de TabPFN-4 (no es local); versión 0.1, aún con bordes ásperos.",
+    "ejemplo_uso": "Abre una carpeta con un CSV y pídele: «Run Autofit on churn.csv and predict churn». El agente corre los experimentos en segundo plano, con una barra lateral con el puntaje de cada uno, y puedes aprobar cada experimento antes de que se ejecute.",
+    "estrellas": 236,
+    "id": "autofit",
+    "instalacion": "/plugin marketplace add PriorLabs/autofit\n/plugin install autofit@priorlabs",
+    "nombre": "Autofit",
+    "relacionada_con": [],
+    "tipo": "plugin",
+    "url": "https://github.com/PriorLabs/autofit"
+  },
+  {
+    "agregado": "2026-12-08",
+    "autor": "gupsammy",
+    "descripcion": "Marketplace curado con 8 plugins para Claude Code: memoria de conversaciones con búsqueda (claude-memory), investigación en Reddit, X y YouTube (claude-research), flujo de commits y PRs (claude-coding), herramientas para crear y reparar skills (claude-skills), deliberación con varios agentes (claude-thinking) y contenido con ffmpeg y Gemini (claude-content).",
+    "ejemplo_uso": "Instala claude-memory y Claude Code recordará tus sesiones anteriores con búsqueda de texto completo; o instala claude-skills para crear y auditar tus propias skills con entrevistas guiadas.",
+    "estrellas": 276,
+    "id": "claudest",
+    "instalacion": "/plugin marketplace add gupsammy/claudest\n/plugin install claude-memory@claudest",
+    "nombre": "Claudest",
+    "relacionada_con": [
+      "claude-mem",
+      "superpowers"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/gupsammy/Claudest"
   }
 ]
