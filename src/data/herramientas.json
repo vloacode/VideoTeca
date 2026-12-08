@@ -209,7 +209,8 @@
     "nombre": "Claude-BugHunter",
     "relacionada_con": [
       "rea",
-      "skillspector"
+      "skillspector",
+      "security-audit-skill"
     ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter"
@@ -745,7 +746,8 @@
     "instalacion": "uv tool install --python 3.13 'skillspector[mcp] @ git+https://github.com/NVIDIA/skillspector.git'\nLuego úsalo como servidor MCP (skillspector mcp) o directo en terminal.",
     "nombre": "SkillSpector",
     "relacionada_con": [
-      "claude-bughunter"
+      "claude-bughunter",
+      "security-audit-skill"
     ],
     "tipo": "mcp",
     "url": "https://github.com/NVIDIA/SkillSpector"
@@ -816,5 +818,21 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/gupsammy/Claudest"
+  },
+  {
+    "id": "security-audit-skill",
+    "nombre": "Security Audit Skill",
+    "tipo": "skill",
+    "autor": "cloudflare",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "descripcion": "Skill oficial de Cloudflare que convierte a tu agente en un auditor de seguridad: audita un codebase en seis fases (reconocimiento, caza de vulnerabilidades, validación con agentes independientes y reporte) con hallazgos en formato legible por máquina.",
+    "estrellas": 83333,
+    "relacionada_con": [
+      "skillspector",
+      "claude-bughunter"
+    ],
+    "instalacion": "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
+    "ejemplo_uso": "security audit this codebase",
+    "agregado": "2026-12-08"
   }
 ]
