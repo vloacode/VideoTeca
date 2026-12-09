@@ -15,7 +15,9 @@
       "ponytail",
       "addyosmani-agent-skills",
       "icm-architect",
-      "claudest"
+      "claudest",
+      "planning-with-files",
+      "elephant-goldfish-model"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
@@ -53,7 +55,8 @@
       "playwright-mcp",
       "impeccable",
       "hallmark",
-      "astryx"
+      "astryx",
+      "modern-web-guidance"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -93,7 +96,9 @@
       "graphify",
       "compound-engineering",
       "icm-architect",
-      "claudest"
+      "claudest",
+      "hindsight",
+      "planning-with-files"
     ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem"
@@ -115,7 +120,8 @@
       "playwright-mcp",
       "impeccable",
       "hallmark",
-      "astryx"
+      "astryx",
+      "modern-web-guidance"
     ],
     "tipo": "skill",
     "url": "https://github.com/vercel-labs/agent-skills"
@@ -307,7 +313,10 @@
       "explainroo",
       "onetake",
       "remotion-skills",
-      "lemo-opuscar"
+      "lemo-opuscar",
+      "hyperframes",
+      "ffmpeg-skill",
+      "claude-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
@@ -356,7 +365,10 @@
     "relacionada_con": [
       "awesome-claude-video-skills",
       "explainroo",
-      "remotion-skills"
+      "remotion-skills",
+      "hyperframes",
+      "ffmpeg-skill",
+      "claude-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/feitangyuan/onetake"
@@ -373,7 +385,10 @@
     "relacionada_con": [
       "awesome-claude-video-skills",
       "explainroo",
-      "onetake"
+      "onetake",
+      "hyperframes",
+      "ffmpeg-skill",
+      "claude-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/remotion-dev/skills"
@@ -495,7 +510,8 @@
     "nombre": "Chrome DevTools MCP",
     "relacionada_con": [
       "playwright-mcp",
-      "opencli"
+      "opencli",
+      "modern-web-guidance"
     ],
     "tipo": "mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
@@ -714,7 +730,8 @@
     "nombre": "ICM Architect",
     "relacionada_con": [
       "superpowers",
-      "claude-mem"
+      "claude-mem",
+      "planning-with-files"
     ],
     "tipo": "skill",
     "url": "https://github.com/RinDig/icm-architect"
@@ -834,5 +851,128 @@
     "instalacion": "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
     "ejemplo_uso": "security audit this codebase",
     "agregado": "2026-12-08"
+  },
+  {
+    "agregado": "2026-12-09",
+    "autor": "hindsightai",
+    "descripcion": "Memoria de agente que aprende: guarda hechos, experiencias y modelos mentales en bancos por proyecto y los inyecta en Claude Code al arrancar, con servidor MCP (retain/recall/reflect). Requiere levantar su servidor (Docker) y una llave de LLM; también hay nube de pago por uso.",
+    "ejemplo_uso": "Instálalo en tu proyecto y Claude Code arranca cada sesión con la memoria del repo: qué se decidió, qué está en curso y las convenciones del proyecto.",
+    "estrellas": 66971,
+    "id": "hindsight",
+    "instalacion": "npx @vectorize-io/hindsight-coding-agents install claude-code",
+    "nombre": "Hindsight",
+    "relacionada_con": [
+      "claude-mem",
+      "planning-with-files"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/hindsightai/hindsight"
+  },
+  {
+    "agregado": "2026-12-09",
+    "autor": "OthmanAdi",
+    "descripcion": "Planificación persistente en archivos: el agente guarda el plan, los hallazgos y el progreso en tres Markdown (task_plan.md, findings.md, progress.md) y retoma el trabajo tras /clear, compactación o un crash, sin perder el hilo.",
+    "ejemplo_uso": "Pídele una tarea larga y el agente escribe el plan en archivos; tras un /clear, retoma desde la fase donde quedó.",
+    "estrellas": 28451,
+    "id": "planning-with-files",
+    "instalacion": "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g",
+    "nombre": "Planning with Files",
+    "relacionada_con": [
+      "superpowers",
+      "claude-mem",
+      "icm-architect",
+      "hindsight",
+      "elephant-goldfish-model"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/OthmanAdi/planning-with-files"
+  },
+  {
+    "agregado": "2026-12-09",
+    "autor": "heygen-com",
+    "descripcion": "Editor de video con IA y código abierto de HeyGen: escribe HTML y renderiza MP4, edita tu propio metraje o rehace cualquier video con Claude Code. El render local con FFmpeg es gratis; los modelos top de video, imagen y voz son de pago (Pro, $25/mes).",
+    "ejemplo_uso": "Con /hyperframes, crea un intro de 10 segundos con título en fade-in, video de fondo y música suave.",
+    "estrellas": 97794,
+    "id": "hyperframes",
+    "instalacion": "npx skills add heygen-com/hyperframes",
+    "nombre": "HyperFrames",
+    "relacionada_con": [
+      "remotion-skills",
+      "ffmpeg-skill",
+      "onetake",
+      "awesome-claude-video-skills"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+    "agregado": "2026-12-09",
+    "autor": "kajisho5",
+    "descripcion": "Editor de video local para agentes: 41 herramientas FFmpeg con contrato legible por máquina y servidor MCP. Corta, une, pone subtítulos y karaoke, reencuadra a vertical, normaliza el volumen y verifica su propio resultado. Sin nube ni llaves de API.",
+    "ejemplo_uso": "Toma esta entrevista, quédate con estas dos partes y déjala en exactamente sesenta segundos para Reels.",
+    "estrellas": 15352,
+    "id": "ffmpeg-skill",
+    "instalacion": "npx ffmpeg-skill setup",
+    "nombre": "FFmpeg Skill",
+    "relacionada_con": [
+      "remotion-skills",
+      "hyperframes",
+      "claude-video",
+      "onetake",
+      "awesome-claude-video-skills"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/kajisho5/ffmpeg-skill"
+  },
+  {
+    "agregado": "2026-12-09",
+    "autor": "bradautomates",
+    "descripcion": "Le da a Claude la capacidad de 'ver' videos: con /watch descarga el video, extrae fotogramas con marcas de tiempo y transcribe el audio. No funciona en Claude Chat ni Cowork; el motor Gemini envía el video a Google (llave gratis) o usa el motor local con FFmpeg y yt-dlp.",
+    "ejemplo_uso": "/watch https://www.youtube.com/watch?v=... y resume lo que se ve con marcas de tiempo.",
+    "estrellas": 23162,
+    "id": "claude-video",
+    "instalacion": "/plugin marketplace add bradautomates/claude-video\n/plugin install watch@claude-video",
+    "nombre": "Claude Video (/watch)",
+    "relacionada_con": [
+      "ffmpeg-skill",
+      "hyperframes",
+      "onetake",
+      "awesome-claude-video-skills"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/bradautomates/claude-video"
+  },
+  {
+    "agregado": "2026-12-09",
+    "autor": "GoogleChrome",
+    "descripcion": "Skills del equipo de Chrome (con Edge, Firefox y MDN) que mantienen a tu agente al día con la web moderna: 280 guías de CSS, HTML, JS, accesibilidad y rendimiento, más un escaneo de patrones viejos (legacy-scan) para modernizar un proyecto.",
+    "ejemplo_uso": "Corre «npx modern-web-guidance@latest legacy-scan .» y moderniza los patrones viejos que encuentre.",
+    "estrellas": 29861,
+    "id": "modern-web-guidance",
+    "instalacion": "npx modern-web-guidance@latest install",
+    "nombre": "Modern Web Guidance",
+    "relacionada_con": [
+      "ui-ux-pro-max",
+      "vercel-agent-skills",
+      "chrome-devtools-mcp"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/GoogleChrome/modern-web-guidance"
+  },
+  {
+    "agregado": "2026-12-09",
+    "autor": "google",
+    "descripcion": "Plugin de Google para diseñar y revisar software con agentes: el elefante guarda el contexto y escribe la especificación, y los goldfish (agentes frescos, sin memoria de la charla) la revisan para cazar supuestos no dichos y puntos ciegos. No sustituye tests ni revisión humana; las revisiones usan varios subagentes.",
+    "ejemplo_uso": "/egm:egm-review docs/designs/webhooks.md — revisores frescos chequean el diseño contra el código y escriben un informe.",
+    "estrellas": 26322,
+    "id": "elephant-goldfish-model",
+    "instalacion": "claude plugin marketplace add google/elephant-goldfish-model\nclaude plugin install egm@egm",
+    "nombre": "Elephant-Goldfish Model",
+    "relacionada_con": [
+      "superpowers",
+      "planning-with-files"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/google/elephant-goldfish-model"
   }
 ]
