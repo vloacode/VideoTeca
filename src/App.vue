@@ -5,6 +5,7 @@ import estados from './data/estados.json'
 import videos from './data/videos.json'
 import herramientas from './data/herramientas.json'
 import certificacionMcp from './data/certificacion-mcp.json'
+import cursosAi from './data/cursos-ai.json'
 import AppSidebar from './components/AppSidebar.vue'
 import Carrusel from './components/Carrusel.vue'
 import CalendarPanel from './components/CalendarPanel.vue'
@@ -17,7 +18,7 @@ const plataformaActiva = ref('todas')
 const busqueda = ref('')
 const detalle = ref(null)
 
-// Sección visible: videos (por defecto), herramientas o certificación.
+// Sección visible: videos (por defecto), herramientas, certificación o cursos.
 const seccionActiva = ref('videos')
 
 function setSeccion(id) {
@@ -160,6 +161,7 @@ function setPlataforma(nombre) {
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'videos' ? 'true' : 'false'" @click="setSeccion('videos')">Videos <small>{{ total }}</small></button>
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'herramientas' ? 'true' : 'false'" @click="setSeccion('herramientas')">Skills y plugins <small>{{ herramientas.length }}</small></button>
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'certificacion' ? 'true' : 'false'" @click="setSeccion('certificacion')">Certificación MCP</button>
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'cursos' ? 'true' : 'false'" @click="setSeccion('cursos')">Cursos de AI <small>{{ cursosAi.length }}</small></button>
         </div>
       </nav>
 
@@ -348,6 +350,35 @@ function setPlataforma(nombre) {
             <div><b>{{ paso.titulo }}</b><span>{{ paso.texto }}</span></div>
           </li>
         </ol>
+      </section>
+
+      <section v-show="seccionActiva === 'cursos'" id="cursos-ai" class="vt-section" aria-labelledby="cursos-title">
+        <div class="vt-sec-head">
+          <div>
+            <h2 id="cursos-title" class="vt-sec-title">Cursos de AI</h2>
+            <p class="vt-result-line">Cursos gratis de GitHub para aprender ingeniería de IA construyendo, no solo leyendo.</p>
+          </div>
+        </div>
+        <div class="vt-groups">
+          <div class="vt-group">
+            <div class="vt-col-head">
+              <b>Cursos</b>
+              <span class="vt-col-count">{{ cursosAi.length }}</span>
+            </div>
+            <article v-for="c in cursosAi" :key="c.id" class="vt-tool">
+              <div class="vt-tool-top">
+                <b>{{ c.nombre }}</b>
+                <span class="vt-tool-badge">Curso</span>
+                <span class="vt-tool-stars">★ {{ c.estrellas.toLocaleString('en-US') }}</span>
+              </div>
+              <p class="vt-tool-desc">{{ c.descripcion }}</p>
+              <p class="vt-tool-meta">por {{ c.autor }} · {{ c.duracion }} · {{ c.modulos }} · {{ c.idioma }} · agregado {{ c.agregado }}</p>
+              <pre class="vt-tool-code"><code>{{ c.instalacion }}</code></pre>
+              <p class="vt-tool-ejemplo"><b>Para empezar:</b> {{ c.ejemplo_uso }}</p>
+              <a class="vt-btn vt-btn-line vt-tool-link" :href="c.url" target="_blank" rel="noopener">Ver en GitHub <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section id="como-crece" class="vt-section" aria-labelledby="how-title">
