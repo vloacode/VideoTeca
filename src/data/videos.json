@@ -6054,5 +6054,21 @@
     "portada": "Portada del primer episodio de Free & Local con las herramientas de IA del video.",
     "estado": "publicado",
     "guardado": "2026-12-06"
+  },
+  {
+    "titulo": "20 cosas que pedirle a Claude antes de publicar tu web",
+    "autor": "Pedro Martínez",
+    "usuario": "pedrommartinezz_",
+    "url": "https://www.instagram.com/reel/Dgr5G06qgx3/",
+    "plataforma": "instagram",
+    "formato": "reel",
+    "categoria": "ai",
+    "descripcion": "En 29 segundos, Pedro Martínez lista 20 cosas que pedirle a Claude antes de publicar tu web: página de privacidad, términos, sacar los secretos del frontend, forzar HTTPS, aviso de cookies, SEO, imagen para compartir, favicon, sitemap y robots.txt, alt text, comprimir imágenes, velocidad de carga, contraste, que sea móvil, 404 personalizado, arreglar enlaces rotos, validar formularios, anti-spam, analytics y un botón claro.",
+    "herramientas": [
+      "Claude"
+    ],
+    "portada": "Pedro Martínez frente a una pared de madera, con micrófono y un temporizador rojo contando hasta 29 segundos mientras aparece la lista numerada de 20 tareas.",
+    "estado": "publicado",
+    "guardado": "2026-12-08"
   }
 ]
