@@ -333,6 +333,7 @@ button{font-family:inherit}
 .vt-groups{display:flex;flex-direction:column;gap:22px}
 .vt-group{display:flex;flex-direction:column;gap:10px;min-width:0}
 .vt-group .vt-col-head{font-size:.98rem;padding:0 2px}
+.vt-sub-head{display:flex;align-items:center;gap:8px;padding:12px 2px 0;color:var(--ink-2);font-size:.86rem;font-weight:600}
 
 /* Tarjeta horizontal: categoría y plataforma arriba, título y autor en el centro, acciones a la derecha */
 .vt-task{
