@@ -17,6 +17,10 @@
   --track:#eef0f3;
   --ok-bg:#e8f5ee;
   --ok-ink:#15803d;
+  --warn-bg:#fef3c7;
+  --warn-ink:#92400e;
+  --no-bg:#fee2e2;
+  --no-ink:#b91c1c;
   --shadow-window:0 30px 60px rgba(16,24,40,.12);
   --shadow-card:0 1px 2px rgba(16,24,40,.05);
   --accent:#3b82f6;
@@ -35,6 +39,10 @@
   --track:#262931;
   --ok-bg:#16301f;
   --ok-ink:#6ee7a0;
+  --warn-bg:#3a2f0b;
+  --warn-ink:#fbbf24;
+  --no-bg:#3f1518;
+  --no-ink:#f87171;
   --shadow-window:0 30px 60px rgba(0,0,0,.5);
   --shadow-card:0 1px 2px rgba(0,0,0,.4);
 }
@@ -406,6 +414,16 @@ button{font-family:inherit}
 .vt-tool-badge--mcp::before{background:#8b5cf6}
 .vt-tool-stars{margin-left:auto;font-size:.8rem;font-weight:600;color:var(--ink-2)}
 .vt-tool-desc{margin:0;font-size:.9rem;line-height:1.5;color:var(--ink-2)}
+.vt-compat{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.vt-tag{
+  font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;
+  display:inline-flex;align-items:center;gap:5px;
+}
+.vt-tag::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
+.vt-tag--si{background:var(--ok-bg);color:var(--ok-ink)}
+.vt-tag--parcial{background:var(--warn-bg);color:var(--warn-ink)}
+.vt-tag--no{background:var(--no-bg);color:var(--no-ink)}
+.vt-tag--sin-verificar{background:var(--surface-2);color:var(--ink-3)}
 .vt-tool-meta{margin:0;font-size:.78rem;color:var(--ink-3)}
 .vt-tool-code{
   margin:0;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;
