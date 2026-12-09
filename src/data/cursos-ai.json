@@ -1,1 +1,49 @@
-[{"agregado":"2026-12-08","autor":"elrincondeldev","descripcion":"Curso gratis y bilingüe (inglés y español) para aprender cómo funcionan de verdad las aplicaciones con LLM, construyéndolas: desde datos web y tokenizers hasta un chatbot de soporte con RAG, agentes con herramientas y MCP, y un agente de deep research que corre en tu propia laptop.","duracion":"~85 horas","ejemplo_uso":"Empieza por el módulo 01: uv sync, uv run pytest y uv run lab --help. Cada lab corre offline, gratis y en CPU, sin API keys ni GPU.","estrellas":139,"gratis":true,"id":"ai-engineering-fundamentals","idioma":"Inglés y español","instalacion":"git clone https://github.com/elrincondeldev/AI-Engineering-Fundamentals.git","modulos":"10 módulos + capstone","nombre":"AI Engineering Fundamentals","tipo":"curso","url":"https://github.com/elrincondeldev/AI-Engineering-Fundamentals"}]
+[
+  {
+    "agregado": "2026-12-08",
+    "autor": "elrincondeldev",
+    "descripcion": "Curso gratis y bilingüe (inglés y español) para aprender cómo funcionan de verdad las aplicaciones con LLM, construyéndolas: desde datos web y tokenizers hasta un chatbot de soporte con RAG, agentes con herramientas y MCP, y un agente de deep research que corre en tu propia laptop.",
+    "duracion": "~85 horas",
+    "ejemplo_uso": "Empieza por el módulo 01: uv sync, uv run pytest y uv run lab --help. Cada lab corre offline, gratis y en CPU, sin API keys ni GPU.",
+    "estrellas": 139,
+    "gratis": true,
+    "id": "ai-engineering-fundamentals",
+    "idioma": "Inglés y español",
+    "instalacion": "git clone https://github.com/elrincondeldev/AI-Engineering-Fundamentals.git",
+    "modulos": "10 módulos + capstone",
+    "nombre": "AI Engineering Fundamentals",
+    "tipo": "curso",
+    "url": "https://github.com/elrincondeldev/AI-Engineering-Fundamentals"
+  },
+  {
+    "agregado": "2026-12-09",
+    "autor": "DataTalksClub",
+    "descripcion": "Curso gratis para construir aplicaciones con LLM de verdad: RAG agéntico, búsqueda vectorial, agentes, evaluación, monitoreo y un proyecto final que llevas a producción.",
+    "duracion": "10 semanas",
+    "ejemplo_uso": "Empieza por el módulo 1 (Agentic RAG): sigue los materiales en GitHub y construye tu primer pipeline RAG con búsqueda por palabras clave.",
+    "estrellas": 7868,
+    "gratis": true,
+    "id": "llm-zoomcamp",
+    "idioma": "Inglés",
+    "instalacion": "git clone https://github.com/DataTalksClub/llm-zoomcamp.git",
+    "modulos": "7 módulos + capstone",
+    "nombre": "LLM Zoomcamp",
+    "tipo": "curso",
+    "url": "https://github.com/DataTalksClub/llm-zoomcamp"
+  },
+  {
+    "agregado": "2026-12-09",
+    "autor": "Anthropic",
+    "descripcion": "La academia gratis de Anthropic: cursos, tutoriales y casos de uso para aprender a usar Claude y a construir con él, desde Claude 101 y Claude Code 101 hasta la API, MCP y agentes.",
+    "duracion": "Varía por curso (45 min a 9 h)",
+    "ejemplo_uso": "Empieza por Claude 101 y luego Claude Code 101; si vas a construir con la API, sigue con Building with the Claude API.",
+    "gratis": true,
+    "id": "claude-academy",
+    "idioma": "Inglés",
+    "instalacion": "https://academy.claude.com",
+    "modulos": "27 cursos + 124 tutoriales",
+    "nombre": "Claude Academy",
+    "tipo": "curso",
+    "url": "https://academy.claude.com"
+  }
+]
