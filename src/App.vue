@@ -59,14 +59,32 @@ const columnas = computed(() =>
     .filter((g) => g.items.length > 0),
 )
 
-// Herramientas de Claude Code: separadas por tipo (skills, plugins, MCP).
+// Herramientas de Claude Code: separadas por tipo (skills, plugins, MCP) y dentro de cada tipo por lo que hacen.
 const herramientaById = Object.fromEntries(herramientas.map((h) => [h.id, h]))
+const categoriasHerramientas = [
+  { id: 'video', nombre: 'Video' },
+  { id: 'imagenes', nombre: 'Imágenes' },
+  { id: 'diseno', nombre: 'Diseño' },
+  { id: 'programacion', nombre: 'Programación' },
+  { id: 'memoria', nombre: 'Memoria' },
+  { id: 'datos', nombre: 'Datos' },
+  { id: 'seguridad', nombre: 'Seguridad' },
+  { id: 'productividad', nombre: 'Productividad' },
+]
 const gruposHerramientas = computed(() =>
   [
     { id: 'skill', nombre: 'Skills', items: herramientas.filter((h) => h.tipo === 'skill') },
     { id: 'plugin', nombre: 'Plugins', items: herramientas.filter((h) => h.tipo === 'plugin') },
     { id: 'mcp', nombre: 'Servidores MCP', items: herramientas.filter((h) => h.tipo === 'mcp') },
-  ].filter((g) => g.items.length > 0),
+  ]
+    .map((g) => ({
+      ...g,
+      subgrupos: [
+        ...categoriasHerramientas.map((c) => ({ ...c, items: g.items.filter((h) => h.categoria === c.id) })),
+        { id: 'sin-clasificar', nombre: 'Sin clasificar', items: g.items.filter((h) => !h.categoria) },
+      ].filter((s) => s.items.length > 0),
+    }))
+    .filter((g) => g.items.length > 0),
 )
 const nombreHerramienta = (id) => herramientaById[id]?.nombre ?? id
 const tipoHerramienta = (tipo) => (tipo === 'skill' ? 'Skill' : tipo === 'plugin' ? 'Plugin' : 'MCP')
@@ -223,7 +241,7 @@ function setPlataforma(nombre) {
         <div class="vt-sec-head">
           <div>
             <h2 id="tools-title" class="vt-sec-title">Skills y plugins de Claude Code</h2>
-            <p class="vt-result-line">Herramientas descubiertas en GitHub, separadas por tipo. Si una está ligada a otra, lo ves debajo de su tarjeta.</p>
+            <p class="vt-result-line">Herramientas descubiertas en GitHub, separadas por tipo y por lo que hacen: video, imágenes, diseño, programación y más. Si una está ligada a otra, lo ves debajo de su tarjeta.</p>
           </div>
         </div>
         <div class="vt-groups">
@@ -232,7 +250,12 @@ function setPlataforma(nombre) {
               <b>{{ grupo.nombre }}</b>
               <span class="vt-col-count">{{ grupo.items.length }}</span>
             </div>
-            <article v-for="h in grupo.items" :key="h.id" class="vt-tool">
+            <template v-for="sub in grupo.subgrupos" :key="sub.id">
+              <div class="vt-sub-head">
+                <b>{{ sub.nombre }}</b>
+                <span class="vt-col-count">{{ sub.items.length }}</span>
+              </div>
+              <article v-for="h in sub.items" :key="h.id" class="vt-tool">
               <div class="vt-tool-top">
                 <b>{{ h.nombre }}</b>
                 <span class="vt-tool-badge" :class="'vt-tool-badge--' + h.tipo">{{ tipoHerramienta(h.tipo) }}</span>
@@ -247,6 +270,7 @@ function setPlataforma(nombre) {
               </p>
               <a class="vt-btn vt-btn-line vt-tool-link" :href="h.url" target="_blank" rel="noopener">Ver en GitHub <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
             </article>
+            </template>
           </div>
         </div>
       </section>
