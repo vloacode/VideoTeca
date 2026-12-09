@@ -21,7 +21,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -38,7 +43,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/anthropics/skills",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -62,7 +72,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "categoria": "diseno"
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -85,7 +100,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
-    "categoria": "diseno"
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -106,7 +126,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem",
-    "categoria": "memoria"
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "sin-verificar"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -130,7 +155,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/vercel-labs/agent-skills",
-    "categoria": "diseno"
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -155,7 +185,12 @@
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -171,7 +206,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/anthropics/skills",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -187,7 +227,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/anthropics/skills",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -212,7 +257,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/cathrynlavery/diagram-design",
-    "categoria": "diseno"
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -230,7 +280,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
-    "categoria": "seguridad"
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -244,7 +299,12 @@
     "relacionada_con": [],
     "tipo": "skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
-    "categoria": "datos"
+    "categoria": "datos",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -268,7 +328,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/google-labs-code/stitch-skills",
-    "categoria": "diseno"
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -282,7 +347,12 @@
     "relacionada_con": [],
     "tipo": "skill",
     "url": "https://github.com/mjmirza/app-store-compliance",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -298,7 +368,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/makevoid/claude-make-an-anime",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -314,7 +389,12 @@
     ],
     "tipo": "mcp",
     "url": "https://github.com/open-daemon/opendaemon-comfyui-mcp",
-    "categoria": "imagenes"
+    "categoria": "imagenes",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -336,7 +416,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "no",
+      "hermes": "no"
+    }
   },
   {
     "agregado": "2026-12-03",
@@ -352,7 +437,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/multica-ai/multica",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "no",
+      "hermes": "no"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -370,7 +460,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/vincentsch/explainroo",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -391,7 +486,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/feitangyuan/onetake",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -412,7 +512,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/remotion-dev/skills",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -429,7 +534,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/affaan-m/ECC",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -446,7 +556,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/multica-ai/andrej-karpathy-skills",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -462,7 +577,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/Graphify-Labs/graphify",
-    "categoria": "datos"
+    "categoria": "datos",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -485,7 +605,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/pbakaus/impeccable",
-    "categoria": "diseno"
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -501,7 +626,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/ruvnet/ruflo",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -524,7 +654,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/nutlope/hallmark",
-    "categoria": "diseno"
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -542,7 +677,12 @@
     ],
     "tipo": "mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -560,7 +700,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/mksglu/context-mode",
-    "categoria": "memoria"
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -576,7 +721,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/jarrodwatts/claude-hud",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "no",
+      "hermes": "no"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -595,7 +745,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/EveryInc/compound-engineering-plugin",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -611,7 +766,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/kaomei/stickman-video-director",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-04",
@@ -627,7 +787,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/Moh4696/cinematic-skill",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-05",
@@ -644,7 +809,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-05",
@@ -660,7 +830,12 @@
     ],
     "tipo": "mcp",
     "url": "https://github.com/morluto/rea",
-    "categoria": "seguridad"
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-05",
@@ -677,7 +852,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/wheresryan22/anatomy",
-    "categoria": "imagenes"
+    "categoria": "imagenes",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-05",
@@ -695,7 +875,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/lemomo-ai/lemo-opuscar",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-05",
@@ -709,7 +894,12 @@
     "relacionada_con": [],
     "tipo": "plugin",
     "url": "https://github.com/blader/humanizer",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-05",
@@ -725,7 +915,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/ayghri/i-have-adhd",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-05",
@@ -742,7 +937,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/addyosmani/agent-skills",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-06",
@@ -758,7 +958,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/JuliusBrussee/caveman",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-06",
@@ -776,7 +981,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/RinDig/icm-architect",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-07",
@@ -794,7 +1004,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/tt-a1i/archify",
-    "categoria": "diseno"
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-07",
@@ -811,7 +1026,12 @@
     ],
     "tipo": "mcp",
     "url": "https://github.com/NVIDIA/SkillSpector",
-    "categoria": "seguridad"
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
   },
   {
     "agregado": "2026-12-07",
@@ -828,7 +1048,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/jackwener/OpenCLI",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-07",
@@ -851,7 +1076,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/meta/astryx",
-    "categoria": "diseno"
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-08",
@@ -865,7 +1095,12 @@
     "relacionada_con": [],
     "tipo": "plugin",
     "url": "https://github.com/PriorLabs/autofit",
-    "categoria": "datos"
+    "categoria": "datos",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "no",
+      "hermes": "no"
+    }
   },
   {
     "agregado": "2026-12-08",
@@ -882,7 +1117,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/gupsammy/Claudest",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "no",
+      "hermes": "no"
+    }
   },
   {
     "id": "security-audit-skill",
@@ -899,7 +1139,12 @@
     "instalacion": "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
     "ejemplo_uso": "security audit this codebase",
     "agregado": "2026-12-08",
-    "categoria": "seguridad"
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-09",
@@ -916,7 +1161,12 @@
     ],
     "tipo": "mcp",
     "url": "https://github.com/hindsightai/hindsight",
-    "categoria": "memoria"
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-09",
@@ -936,7 +1186,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/OthmanAdi/planning-with-files",
-    "categoria": "productividad"
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-09",
@@ -955,7 +1210,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-09",
@@ -975,7 +1235,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-09",
@@ -994,7 +1259,12 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/bradautomates/claude-video",
-    "categoria": "video"
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "no",
+      "hermes": "no"
+    }
   },
   {
     "agregado": "2026-12-09",
@@ -1012,7 +1282,12 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/GoogleChrome/modern-web-guidance",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   },
   {
     "agregado": "2026-12-09",
@@ -1029,6 +1304,11 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/google/elephant-goldfish-model",
-    "categoria": "programacion"
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "no",
+      "hermes": "no"
+    }
   }
 ]
