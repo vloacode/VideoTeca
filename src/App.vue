@@ -385,7 +385,7 @@ function setPlataforma(nombre) {
         <div class="vt-sec-head">
           <div>
             <h2 id="cursos-title" class="vt-sec-title">Cursos de AI</h2>
-            <p class="vt-result-line">Cursos gratis de GitHub para aprender ingeniería de IA construyendo, no solo leyendo.</p>
+            <p class="vt-result-line">Cursos gratis para aprender ingeniería de AI construyendo, no solo leyendo.</p>
           </div>
         </div>
         <div class="vt-groups">
@@ -398,13 +398,13 @@ function setPlataforma(nombre) {
               <div class="vt-tool-top">
                 <b>{{ c.nombre }}</b>
                 <span class="vt-tool-badge">Curso</span>
-                <span class="vt-tool-stars">★ {{ c.estrellas.toLocaleString('en-US') }}</span>
+                <span v-if="c.estrellas" class="vt-tool-stars">★ {{ c.estrellas.toLocaleString('en-US') }}</span>
               </div>
               <p class="vt-tool-desc">{{ c.descripcion }}</p>
               <p class="vt-tool-meta">por {{ c.autor }} · {{ c.duracion }} · {{ c.modulos }} · {{ c.idioma }} · agregado {{ c.agregado }}</p>
               <pre class="vt-tool-code"><code>{{ c.instalacion }}</code></pre>
               <p class="vt-tool-ejemplo"><b>Para empezar:</b> {{ c.ejemplo_uso }}</p>
-              <a class="vt-btn vt-btn-line vt-tool-link" :href="c.url" target="_blank" rel="noopener">Ver en GitHub <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+              <a class="vt-btn vt-btn-line vt-tool-link" :href="c.url" target="_blank" rel="noopener">Ver el curso <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
             </article>
           </div>
         </div>
