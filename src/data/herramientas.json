@@ -20,7 +20,8 @@
       "elephant-goldfish-model"
     ],
     "tipo": "skill",
-    "url": "https://github.com/obra/superpowers"
+    "url": "https://github.com/obra/superpowers",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-03",
@@ -36,7 +37,8 @@
       "example-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/anthropics/skills"
+    "url": "https://github.com/anthropics/skills",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-03",
@@ -59,7 +61,8 @@
       "modern-web-guidance"
     ],
     "tipo": "skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "categoria": "diseno"
   },
   {
     "agregado": "2026-12-03",
@@ -81,7 +84,8 @@
       "astryx"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Leonxlnx/taste-skill"
+    "url": "https://github.com/Leonxlnx/taste-skill",
+    "categoria": "diseno"
   },
   {
     "agregado": "2026-12-03",
@@ -101,7 +105,8 @@
       "planning-with-files"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/thedotmack/claude-mem"
+    "url": "https://github.com/thedotmack/claude-mem",
+    "categoria": "memoria"
   },
   {
     "agregado": "2026-12-03",
@@ -124,7 +129,8 @@
       "modern-web-guidance"
     ],
     "tipo": "skill",
-    "url": "https://github.com/vercel-labs/agent-skills"
+    "url": "https://github.com/vercel-labs/agent-skills",
+    "categoria": "diseno"
   },
   {
     "agregado": "2026-12-03",
@@ -148,7 +154,8 @@
       "astryx"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/microsoft/playwright-mcp"
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-03",
@@ -163,7 +170,8 @@
       "anthropic-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/anthropics/skills"
+    "url": "https://github.com/anthropics/skills",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-03",
@@ -178,7 +186,8 @@
       "anthropic-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/anthropics/skills"
+    "url": "https://github.com/anthropics/skills",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-03",
@@ -202,7 +211,8 @@
       "astryx"
     ],
     "tipo": "skill",
-    "url": "https://github.com/cathrynlavery/diagram-design"
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "categoria": "diseno"
   },
   {
     "agregado": "2026-12-03",
@@ -219,7 +229,8 @@
       "security-audit-skill"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "categoria": "seguridad"
   },
   {
     "agregado": "2026-12-03",
@@ -232,7 +243,8 @@
     "nombre": "Last30Days",
     "relacionada_con": [],
     "tipo": "skill",
-    "url": "https://github.com/mvanhorn/last30days-skill"
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "categoria": "datos"
   },
   {
     "agregado": "2026-12-03",
@@ -255,7 +267,8 @@
       "astryx"
     ],
     "tipo": "skill",
-    "url": "https://github.com/google-labs-code/stitch-skills"
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "categoria": "diseno"
   },
   {
     "agregado": "2026-12-03",
@@ -268,7 +281,8 @@
     "nombre": "App Store Compliance Playbook",
     "relacionada_con": [],
     "tipo": "skill",
-    "url": "https://github.com/mjmirza/app-store-compliance"
+    "url": "https://github.com/mjmirza/app-store-compliance",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-03",
@@ -283,7 +297,8 @@
       "opendaemon-comfyui-mcp"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/makevoid/claude-make-an-anime"
+    "url": "https://github.com/makevoid/claude-make-an-anime",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-03",
@@ -298,7 +313,8 @@
       "claude-make-an-anime"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/open-daemon/opendaemon-comfyui-mcp"
+    "url": "https://github.com/open-daemon/opendaemon-comfyui-mcp",
+    "categoria": "imagenes"
   },
   {
     "agregado": "2026-12-03",
@@ -319,7 +335,8 @@
       "claude-video"
     ],
     "tipo": "skill",
-    "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
+    "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-03",
@@ -334,7 +351,8 @@
       "ruflo"
     ],
     "tipo": "skill",
-    "url": "https://github.com/multica-ai/multica"
+    "url": "https://github.com/multica-ai/multica",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-04",
@@ -351,7 +369,8 @@
       "remotion-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/vincentsch/explainroo"
+    "url": "https://github.com/vincentsch/explainroo",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-04",
@@ -371,7 +390,8 @@
       "claude-video"
     ],
     "tipo": "skill",
-    "url": "https://github.com/feitangyuan/onetake"
+    "url": "https://github.com/feitangyuan/onetake",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-04",
@@ -391,7 +411,8 @@
       "claude-video"
     ],
     "tipo": "skill",
-    "url": "https://github.com/remotion-dev/skills"
+    "url": "https://github.com/remotion-dev/skills",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-04",
@@ -407,7 +428,8 @@
       "compound-engineering"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/affaan-m/ECC"
+    "url": "https://github.com/affaan-m/ECC",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-04",
@@ -423,7 +445,8 @@
       "ponytail"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/multica-ai/andrej-karpathy-skills"
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-04",
@@ -438,7 +461,8 @@
       "claude-mem"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Graphify-Labs/graphify"
+    "url": "https://github.com/Graphify-Labs/graphify",
+    "categoria": "datos"
   },
   {
     "agregado": "2026-12-04",
@@ -460,7 +484,8 @@
       "astryx"
     ],
     "tipo": "skill",
-    "url": "https://github.com/pbakaus/impeccable"
+    "url": "https://github.com/pbakaus/impeccable",
+    "categoria": "diseno"
   },
   {
     "agregado": "2026-12-04",
@@ -475,7 +500,8 @@
       "multica"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/ruvnet/ruflo"
+    "url": "https://github.com/ruvnet/ruflo",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-04",
@@ -497,7 +523,8 @@
       "astryx"
     ],
     "tipo": "skill",
-    "url": "https://github.com/nutlope/hallmark"
+    "url": "https://github.com/nutlope/hallmark",
+    "categoria": "diseno"
   },
   {
     "agregado": "2026-12-04",
@@ -514,7 +541,8 @@
       "modern-web-guidance"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-04",
@@ -531,7 +559,8 @@
       "caveman"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/mksglu/context-mode"
+    "url": "https://github.com/mksglu/context-mode",
+    "categoria": "memoria"
   },
   {
     "agregado": "2026-12-04",
@@ -546,7 +575,8 @@
       "context-mode"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/jarrodwatts/claude-hud"
+    "url": "https://github.com/jarrodwatts/claude-hud",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-04",
@@ -564,7 +594,8 @@
       "addyosmani-agent-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/EveryInc/compound-engineering-plugin"
+    "url": "https://github.com/EveryInc/compound-engineering-plugin",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-04",
@@ -579,7 +610,8 @@
       "lemo-opuscar"
     ],
     "tipo": "skill",
-    "url": "https://github.com/kaomei/stickman-video-director"
+    "url": "https://github.com/kaomei/stickman-video-director",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-04",
@@ -594,7 +626,8 @@
       "lemo-opuscar"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Moh4696/cinematic-skill"
+    "url": "https://github.com/Moh4696/cinematic-skill",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-05",
@@ -610,7 +643,8 @@
       "superpowers"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/DietrichGebert/ponytail"
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-05",
@@ -625,7 +659,8 @@
       "claude-bughunter"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/morluto/rea"
+    "url": "https://github.com/morluto/rea",
+    "categoria": "seguridad"
   },
   {
     "agregado": "2026-12-05",
@@ -641,7 +676,8 @@
       "archify"
     ],
     "tipo": "skill",
-    "url": "https://github.com/wheresryan22/anatomy"
+    "url": "https://github.com/wheresryan22/anatomy",
+    "categoria": "imagenes"
   },
   {
     "agregado": "2026-12-05",
@@ -658,7 +694,8 @@
       "awesome-claude-video-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/lemomo-ai/lemo-opuscar"
+    "url": "https://github.com/lemomo-ai/lemo-opuscar",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-05",
@@ -671,7 +708,8 @@
     "nombre": "Humanizer",
     "relacionada_con": [],
     "tipo": "plugin",
-    "url": "https://github.com/blader/humanizer"
+    "url": "https://github.com/blader/humanizer",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-05",
@@ -686,7 +724,8 @@
       "context-mode"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/ayghri/i-have-adhd"
+    "url": "https://github.com/ayghri/i-have-adhd",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-05",
@@ -702,7 +741,8 @@
       "compound-engineering"
     ],
     "tipo": "skill",
-    "url": "https://github.com/addyosmani/agent-skills"
+    "url": "https://github.com/addyosmani/agent-skills",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-06",
@@ -717,7 +757,8 @@
       "context-mode"
     ],
     "tipo": "skill",
-    "url": "https://github.com/JuliusBrussee/caveman"
+    "url": "https://github.com/JuliusBrussee/caveman",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-06",
@@ -734,7 +775,8 @@
       "planning-with-files"
     ],
     "tipo": "skill",
-    "url": "https://github.com/RinDig/icm-architect"
+    "url": "https://github.com/RinDig/icm-architect",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-07",
@@ -751,7 +793,8 @@
       "stitch-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/tt-a1i/archify"
+    "url": "https://github.com/tt-a1i/archify",
+    "categoria": "diseno"
   },
   {
     "agregado": "2026-12-07",
@@ -767,7 +810,8 @@
       "security-audit-skill"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/NVIDIA/SkillSpector"
+    "url": "https://github.com/NVIDIA/SkillSpector",
+    "categoria": "seguridad"
   },
   {
     "agregado": "2026-12-07",
@@ -783,7 +827,8 @@
       "playwright-mcp"
     ],
     "tipo": "skill",
-    "url": "https://github.com/jackwener/OpenCLI"
+    "url": "https://github.com/jackwener/OpenCLI",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-07",
@@ -805,7 +850,8 @@
       "playwright-mcp"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/meta/astryx"
+    "url": "https://github.com/meta/astryx",
+    "categoria": "diseno"
   },
   {
     "agregado": "2026-12-08",
@@ -818,7 +864,8 @@
     "nombre": "Autofit",
     "relacionada_con": [],
     "tipo": "plugin",
-    "url": "https://github.com/PriorLabs/autofit"
+    "url": "https://github.com/PriorLabs/autofit",
+    "categoria": "datos"
   },
   {
     "agregado": "2026-12-08",
@@ -834,7 +881,8 @@
       "superpowers"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/gupsammy/Claudest"
+    "url": "https://github.com/gupsammy/Claudest",
+    "categoria": "productividad"
   },
   {
     "id": "security-audit-skill",
@@ -850,7 +898,8 @@
     ],
     "instalacion": "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
     "ejemplo_uso": "security audit this codebase",
-    "agregado": "2026-12-08"
+    "agregado": "2026-12-08",
+    "categoria": "seguridad"
   },
   {
     "agregado": "2026-12-09",
@@ -866,7 +915,8 @@
       "planning-with-files"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/hindsightai/hindsight"
+    "url": "https://github.com/hindsightai/hindsight",
+    "categoria": "memoria"
   },
   {
     "agregado": "2026-12-09",
@@ -885,7 +935,8 @@
       "elephant-goldfish-model"
     ],
     "tipo": "skill",
-    "url": "https://github.com/OthmanAdi/planning-with-files"
+    "url": "https://github.com/OthmanAdi/planning-with-files",
+    "categoria": "productividad"
   },
   {
     "agregado": "2026-12-09",
@@ -903,7 +954,8 @@
       "awesome-claude-video-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/heygen-com/hyperframes"
+    "url": "https://github.com/heygen-com/hyperframes",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-09",
@@ -922,7 +974,8 @@
       "awesome-claude-video-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/kajisho5/ffmpeg-skill"
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-09",
@@ -940,7 +993,8 @@
       "awesome-claude-video-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/bradautomates/claude-video"
+    "url": "https://github.com/bradautomates/claude-video",
+    "categoria": "video"
   },
   {
     "agregado": "2026-12-09",
@@ -957,7 +1011,8 @@
       "chrome-devtools-mcp"
     ],
     "tipo": "skill",
-    "url": "https://github.com/GoogleChrome/modern-web-guidance"
+    "url": "https://github.com/GoogleChrome/modern-web-guidance",
+    "categoria": "programacion"
   },
   {
     "agregado": "2026-12-09",
@@ -973,6 +1028,7 @@
       "planning-with-files"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/google/elephant-goldfish-model"
+    "url": "https://github.com/google/elephant-goldfish-model",
+    "categoria": "programacion"
   }
 ]
