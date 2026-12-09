@@ -241,7 +241,7 @@ function setPlataforma(nombre) {
         <div class="vt-sec-head">
           <div>
             <h2 id="tools-title" class="vt-sec-title">Skills y plugins de Claude Code</h2>
-            <p class="vt-result-line">Herramientas descubiertas en GitHub, separadas por tipo y por lo que hacen: video, imágenes, diseño, programación y más. Si una está ligada a otra, lo ves debajo de su tarjeta.</p>
+            <p class="vt-result-line">Herramientas descubiertas en GitHub, separadas por tipo y por lo que hacen: video, imágenes, diseño, programación y más. Si una está ligada a otra, lo ves debajo de su tarjeta. Los tags de color dicen en qué agente corre cada una: verde corre completo, amarillo parcial, rojo no corre.</p>
           </div>
         </div>
         <div class="vt-groups">
@@ -262,6 +262,11 @@ function setPlataforma(nombre) {
                 <span class="vt-tool-stars">★ {{ h.estrellas.toLocaleString('en-US') }}</span>
               </div>
               <p class="vt-tool-desc">{{ h.descripcion }}</p>
+              <p v-if="h.compatibilidad" class="vt-compat">
+                <span :class="['vt-tag', 'vt-tag--' + h.compatibilidad.claude]">Claude Code</span>
+                <span :class="['vt-tag', 'vt-tag--' + h.compatibilidad.opencode]">OpenCode</span>
+                <span :class="['vt-tag', 'vt-tag--' + h.compatibilidad.hermes]">Hermes</span>
+              </p>
               <p class="vt-tool-meta">por {{ h.autor }} · agregada {{ h.agregado }}</p>
               <pre class="vt-tool-code"><code>{{ h.instalacion }}</code></pre>
               <p class="vt-tool-ejemplo"><b>Para usarla:</b> {{ h.ejemplo_uso }}</p>
