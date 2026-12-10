@@ -6070,5 +6070,21 @@
     "portada": "Pedro Martínez frente a una pared de madera, con micrófono y un temporizador rojo contando hasta 29 segundos mientras aparece la lista numerada de 20 tareas.",
     "estado": "publicado",
     "guardado": "2026-12-08"
+  },
+  {
+    "titulo": "Enjambre de 50 agentes de Claude Code que aprenden solos",
+    "autor": "Engineers of Assam",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1693717505794358/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Un ingeniero senior de Anthropic muestra cómo organizar más de 50 agentes de Claude Code en un solo flujo: un agente jefe con todo el contexto y agentes PM que reparten tareas cortas, para que el equipo aprenda por sí solo sin disparar el gasto de tokens.",
+    "herramientas": [
+      "Claude Code"
+    ],
+    "portada": "Ingeniero de Anthropic en charla con el esquema del enjambre de agentes en pantalla.",
+    "estado": "publicado",
+    "guardado": "2026-12-10"
   }
 ]
