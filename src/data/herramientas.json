@@ -68,7 +68,8 @@
       "impeccable",
       "hallmark",
       "astryx",
-      "modern-web-guidance"
+      "modern-web-guidance",
+      "unslop"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
@@ -96,7 +97,8 @@
       "playwright-mcp",
       "impeccable",
       "hallmark",
-      "astryx"
+      "astryx",
+      "unslop"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
@@ -151,7 +153,8 @@
       "impeccable",
       "hallmark",
       "astryx",
-      "modern-web-guidance"
+      "modern-web-guidance",
+      "unslop"
     ],
     "tipo": "skill",
     "url": "https://github.com/vercel-labs/agent-skills",
@@ -181,7 +184,8 @@
       "hallmark",
       "chrome-devtools-mcp",
       "opencli",
-      "astryx"
+      "astryx",
+      "unslop"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp",
@@ -253,7 +257,8 @@
       "hallmark",
       "anatomy",
       "archify",
-      "astryx"
+      "astryx",
+      "unslop"
     ],
     "tipo": "skill",
     "url": "https://github.com/cathrynlavery/diagram-design",
@@ -276,7 +281,8 @@
     "relacionada_con": [
       "rea",
       "skillspector",
-      "security-audit-skill"
+      "security-audit-skill",
+      "artex-cc"
     ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
@@ -324,7 +330,8 @@
       "impeccable",
       "hallmark",
       "archify",
-      "astryx"
+      "astryx",
+      "unslop"
     ],
     "tipo": "skill",
     "url": "https://github.com/google-labs-code/stitch-skills",
@@ -601,7 +608,8 @@
       "stitch-skills",
       "playwright-mcp",
       "hallmark",
-      "astryx"
+      "astryx",
+      "unslop"
     ],
     "tipo": "skill",
     "url": "https://github.com/pbakaus/impeccable",
@@ -650,7 +658,8 @@
       "stitch-skills",
       "playwright-mcp",
       "impeccable",
-      "astryx"
+      "astryx",
+      "unslop"
     ],
     "tipo": "skill",
     "url": "https://github.com/nutlope/hallmark",
@@ -826,7 +835,8 @@
     "instalacion": "npx rea-agents setup (elige tu agente y aprueba el plan; requiere Node.js)",
     "nombre": "REA — Reverse Engineer Anything",
     "relacionada_con": [
-      "claude-bughunter"
+      "claude-bughunter",
+      "artex-cc"
     ],
     "tipo": "mcp",
     "url": "https://github.com/morluto/rea",
@@ -1022,7 +1032,8 @@
     "nombre": "SkillSpector",
     "relacionada_con": [
       "claude-bughunter",
-      "security-audit-skill"
+      "security-audit-skill",
+      "artex-cc"
     ],
     "tipo": "mcp",
     "url": "https://github.com/NVIDIA/SkillSpector",
@@ -1072,7 +1083,8 @@
       "hallmark",
       "diagram-design",
       "stitch-skills",
-      "playwright-mcp"
+      "playwright-mcp",
+      "unslop"
     ],
     "tipo": "plugin",
     "url": "https://github.com/meta/astryx",
@@ -1134,7 +1146,8 @@
     "estrellas": 83333,
     "relacionada_con": [
       "skillspector",
-      "claude-bughunter"
+      "claude-bughunter",
+      "artex-cc"
     ],
     "instalacion": "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
     "ejemplo_uso": "security audit this codebase",
@@ -1309,6 +1322,78 @@
       "claude": "si",
       "opencode": "no",
       "hermes": "no"
+    }
+  },
+  {
+    "agregado": "2026-12-10",
+    "autor": "heydamir",
+    "descripcion": "Skill que convierte una interfaz con aspecto de IA en una interfaz diseñada: audita los signos de «slop» (gradientes morados, brillos, emojis, copy exagerado), propone una dirección de diseño desde tu producto y la corrige por pasadas (espaciado, color, iconos, tipografía, layout, movimiento). También puede generar un video corto del antes y después. Caveat: si necesita imágenes, usa servicios de pago (fal, Replicate) y pide confirmación antes de gastar.",
+    "ejemplo_uso": "Tras generar una pantalla, pide «/unslop this dashboard» y te propone una dirección antes de tocar nada.",
+    "estrellas": 28503,
+    "id": "unslop",
+    "instalacion": "claude plugin install unslop --marketplace heydamir/unslop",
+    "nombre": "unslop",
+    "relacionada_con": [
+      "ui-ux-pro-max",
+      "taste-skill",
+      "vercel-agent-skills",
+      "diagram-design",
+      "stitch-skills",
+      "impeccable",
+      "hallmark",
+      "astryx",
+      "playwright-mcp"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/heydamir/unslop",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "agregado": "2026-12-10",
+    "autor": "SREsAreHumanToo",
+    "descripcion": "Plataforma de pentesting autónomo para Claude Code: 71 herramientas MCP (grafo de exploración, gestión de hallazgos, cobertura, captura de tráfico y reportes) que dejan que Claude dirija el pentest usando tu suscripción, sin llave de API aparte. Caveat: herramienta ofensiva, solo para uso autorizado (tus sistemas o con permiso escrito); requiere PostgreSQL y Docker (o Homebrew).",
+    "ejemplo_uso": "Pídele «Pentest example.com, empezando por reconocimiento» y Claude usa el grafo de exploración para orientarse en cada ciclo.",
+    "estrellas": 500,
+    "id": "artex-cc",
+    "instalacion": "brew install --cask sresarehumantoo/tap/artex-cc\nLuego agrega el servidor MCP «artex» con: artex-cc serve --stdio --pg postgres://localhost/ccartex",
+    "nombre": "ARTEX-CC",
+    "relacionada_con": [
+      "claude-bughunter",
+      "skillspector",
+      "security-audit-skill",
+      "rea"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/SREsAreHumanToo/ARTEX-CC",
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "agregado": "2026-12-10",
+    "autor": "forcedotcom",
+    "descripcion": "Colección oficial de Salesforce de skills y plugins para construir aplicaciones en su plataforma: Apex, Flow, SOQL, Lightning Web Components, objetos, campos y permisos. Caveat: solo sirve si desarrollas en Salesforce; la librería cambia con frecuencia y las skills pueden renombrarse o eliminarse entre versiones.",
+    "ejemplo_uso": "Pídele que genere una app Lightning a partir de una descripción en lenguaje natural y la despliegue en tu org de Salesforce.",
+    "estrellas": 1248,
+    "id": "sf-skills",
+    "instalacion": "npx skills add forcedotcom/sf-skills",
+    "nombre": "Salesforce Skills",
+    "relacionada_con": [],
+    "tipo": "skill",
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
     }
   }
 ]
