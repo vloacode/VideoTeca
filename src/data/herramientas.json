@@ -2,6 +2,12 @@
   {
     "agregado": "2026-12-03",
     "autor": "obra",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Metodología completa de desarrollo para agentes de código: brainstorming antes de programar, planes por escrito, TDD real y desarrollo dirigido por subagentes con revisión en cada paso.",
     "ejemplo_uso": "Pídele que construya algo y la skill de brainstorming te hará preguntas para afinar la idea antes de escribir código.",
     "estrellas": 331864,
@@ -17,20 +23,21 @@
       "icm-architect",
       "claudest",
       "planning-with-files",
-      "elephant-goldfish-model"
+      "elephant-goldfish-model",
+      "khazix-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/obra/superpowers",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/obra/superpowers"
   },
   {
     "agregado": "2026-12-03",
     "autor": "Anthropic",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Colección oficial de skills de ejemplo de Anthropic: crear documentos (PDF, Word, Excel, PowerPoint), arte, música, probar apps web y generar servidores MCP.",
     "ejemplo_uso": "Instala el plugin document-skills y pídele: «Use the PDF skill to extract the form fields from path/to/file.pdf».",
     "estrellas": 203877,
@@ -42,17 +49,17 @@
       "example-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/anthropics/skills",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/anthropics/skills"
   },
   {
     "agregado": "2026-12-03",
     "autor": "NextLevelBuilder",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Skill de diseño que genera sistemas de diseño completos: paleta, tipografía, patrones y 194 reglas de razonamiento por industria para interfaces profesionales.",
     "ejemplo_uso": "Pídele «Build a landing page for my beauty spa» y genera el sistema de diseño completo para ese negocio.",
     "estrellas": 161227,
@@ -72,17 +79,17 @@
       "unslop"
     ],
     "tipo": "skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
   },
   {
     "agregado": "2026-12-03",
     "autor": "Leonxlnx",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Skill que le da gusto de diseño al agente: dirección de arte, fotos reales, un solo sistema de diseño por página y verificación en un navegador real antes de entregar.",
     "ejemplo_uso": "Pídele que construya o rediseñe la web de una empresa; el agente la verifica en Chrome real antes de entregarla.",
     "estrellas": 127219,
@@ -101,17 +108,17 @@
       "unslop"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Leonxlnx/taste-skill",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/Leonxlnx/taste-skill"
   },
   {
     "agregado": "2026-12-03",
     "autor": "thedotmack",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "sin-verificar",
+      "opencode": "si"
+    },
     "descripcion": "Plugin de memoria persistente: un segundo agente toma notas mientras trabajas y la próxima sesión arranca con el contexto de la anterior, sin empezar de cero.",
     "ejemplo_uso": "Trabaja normal; en tu segunda sesión en el proyecto el agente ya recuerda lo que hicieron en la primera.",
     "estrellas": 121496,
@@ -127,17 +134,17 @@
       "planning-with-files"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/thedotmack/claude-mem",
-    "categoria": "memoria",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "sin-verificar"
-    }
+    "url": "https://github.com/thedotmack/claude-mem"
   },
   {
     "agregado": "2026-12-03",
     "autor": "Vercel",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Colección oficial de skills de Vercel: guías de diseño web con más de 100 reglas, mejores prácticas de React, optimización de proyectos y despliegue a Vercel.",
     "ejemplo_uso": "Pídele «Review my UI» para auditar tu interfaz contra las reglas de Vercel, o «Deploy my app» para publicarla.",
     "estrellas": 35394,
@@ -157,17 +164,17 @@
       "unslop"
     ],
     "tipo": "skill",
-    "url": "https://github.com/vercel-labs/agent-skills",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/vercel-labs/agent-skills"
   },
   {
     "agregado": "2026-12-03",
     "autor": "Microsoft",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Servidor MCP que le da a Claude Code un navegador real: abre la página que construiste, revisa el layout y detecta errores antes de que los veas tú.",
     "ejemplo_uso": "Después de que las skills de diseño construyan la página, pídele que la abra en el navegador y verifique que no haya errores de diseño.",
     "estrellas": 40463,
@@ -188,17 +195,17 @@
       "unslop"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/microsoft/playwright-mcp",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "url": "https://github.com/microsoft/playwright-mcp"
   },
   {
     "agregado": "2026-12-03",
     "autor": "Anthropic",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Plugin oficial con las skills de documentos de Claude: crear y editar PDF, Word, Excel y PowerPoint con las mismas capacidades que usa Claude por dentro.",
     "ejemplo_uso": "«Use the PDF skill to extract the form fields from path/to/file.pdf».",
     "estrellas": 203877,
@@ -209,17 +216,17 @@
       "anthropic-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/anthropics/skills",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/anthropics/skills"
   },
   {
     "agregado": "2026-12-03",
     "autor": "Anthropic",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Plugin oficial con skills de ejemplo de Anthropic: arte, música, desarrollo técnico y flujos empresariales, para aprender el formato y adaptarlas.",
     "ejemplo_uso": "Instálalo y explora las skills de ejemplo para copiar el patrón y crear las tuyas.",
     "estrellas": 203877,
@@ -230,17 +237,17 @@
       "anthropic-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/anthropics/skills",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/anthropics/skills"
   },
   {
     "agregado": "2026-12-03",
     "autor": "cathrynlavery",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Skill que dibuja diagramas editoriales como un solo archivo HTML+SVG con tu marca: 54 tipos de diagramas, desde arquitectura de apps hasta cuadrantes y secuencias, sin Mermaid.",
     "ejemplo_uso": "Pídele «Hazme un diagrama de arquitectura de mi app: frontend, backend, base de datos y caché Redis» y te entrega un HTML listo para abrir.",
     "estrellas": 78319,
@@ -261,17 +268,17 @@
       "unslop"
     ],
     "tipo": "skill",
-    "url": "https://github.com/cathrynlavery/diagram-design",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/cathrynlavery/diagram-design"
   },
   {
     "agregado": "2026-12-03",
     "autor": "elementalsouls",
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Paquete de 85 skills y 16 comandos para cazar bugs y hacer red-team externo: recon, caza de vulnerabilidades web y de APIs, cadenas de CVEs empresariales y reportes listos para HackerOne o Bugcrowd.",
     "ejemplo_uso": "Dile «Estoy probando acme.com, un objetivo dentro de HackerOne: haz recon y clasifica la superficie» y las skills de caza se activan solas.",
     "estrellas": 33913,
@@ -285,17 +292,17 @@
       "artex-cc"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter",
-    "categoria": "seguridad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/elementalsouls/Claude-BugHunter"
   },
   {
     "agregado": "2026-12-03",
     "autor": "mvanhorn",
+    "categoria": "datos",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Motor de búsqueda social para agentes: investiga cualquier tema en Reddit, X, YouTube, TikTok, Hacker News, Polymarket y más de 15 fuentes, y lo resume en un informe con lo que la gente realmente está diciendo.",
     "ejemplo_uso": "Usa /last30days seguido del tema, por ejemplo «/last30days Claude Code skills», y te trae lo más comentado del último mes.",
     "estrellas": 79975,
@@ -304,17 +311,17 @@
     "nombre": "Last30Days",
     "relacionada_con": [],
     "tipo": "skill",
-    "url": "https://github.com/mvanhorn/last30days-skill",
-    "categoria": "datos",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/mvanhorn/last30days-skill"
   },
   {
     "agregado": "2026-12-03",
     "autor": "google-labs-code",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "16 skills de Google para diseñar con Stitch: genera pantallas desde texto o imágenes, edita diseños, extrae tu sistema de diseño del código y lo sube a Stitch. Requiere el servidor MCP de Stitch y una API key.",
     "ejemplo_uso": "Pídele «Genera 3 variantes de la pantalla de inicio con modo oscuro» y crea las pantallas en tu proyecto de Stitch.",
     "estrellas": 15966,
@@ -334,17 +341,17 @@
       "unslop"
     ],
     "tipo": "skill",
-    "url": "https://github.com/google-labs-code/stitch-skills",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/google-labs-code/stitch-skills"
   },
   {
     "agregado": "2026-12-03",
     "autor": "mjmirza",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Playbook y skill que revisa tu app iOS o Android contra 128 patrones de rechazo documentados de App Store y Google Play, con manifiesto de privacidad y revisión de permisos, antes de enviarla.",
     "ejemplo_uso": "Antes de enviar tu app, corre el guard y te dice qué te rechazarían y cómo arreglarlo, con archivo y línea.",
     "estrellas": 10810,
@@ -353,17 +360,17 @@
     "nombre": "App Store Compliance Playbook",
     "relacionada_con": [],
     "tipo": "skill",
-    "url": "https://github.com/mjmirza/app-store-compliance",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/mjmirza/app-store-compliance"
   },
   {
     "agregado": "2026-12-03",
     "autor": "makevoid",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Plugin de Claude Code que convierte una historia escrita en un anime terminado — personajes, escenas, voces, música, subtítulos y efectos — con un solo comando, desde una escena de 12 segundos hasta un episodio completo.",
     "ejemplo_uso": "/make-an-anime Make a 2-minute pilot from story.md, with characters based on the photos in ./refs",
     "estrellas": 316,
@@ -374,17 +381,17 @@
       "opendaemon-comfyui-mcp"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/makevoid/claude-make-an-anime",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/makevoid/claude-make-an-anime"
   },
   {
     "agregado": "2026-12-03",
     "autor": "open-daemon",
+    "categoria": "imagenes",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Servidor MCP que deja que Claude Code maneje ComfyUI en tu propia tarjeta gráfica: genera clips de video e imagen, revisa y corrige lo que salió mal, edita y exporta, todo local y sin costo.",
     "ejemplo_uso": "Make 3 short clips of the cat in C:/pics/cat.jpg and join them into one video.",
     "estrellas": 0,
@@ -395,17 +402,17 @@
       "claude-make-an-anime"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/open-daemon/opendaemon-comfyui-mcp",
-    "categoria": "imagenes",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "url": "https://github.com/open-daemon/opendaemon-comfyui-mcp"
   },
   {
     "agregado": "2026-12-03",
     "autor": "zhuyansen",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "no",
+      "opencode": "no"
+    },
     "descripcion": "Catálogo curado de 598 skills y toolkits open-source para que Claude Code, Codex y otros agentes creen video — frameworks, promos, explainers, edición, shorts, animación y más — cada repo leído y con grado de seguridad, con pruebas reales de render y página en vivo con filtros.",
     "ejemplo_uso": "Abre la página en vivo con filtros en https://agentskillshub.top/best/claude-video-skills/ y escoge por tipo de video (frameworks, explainers, edición, shorts).",
     "estrellas": 3321,
@@ -419,20 +426,21 @@
       "lemo-opuscar",
       "hyperframes",
       "ffmpeg-skill",
-      "claude-video"
+      "claude-video",
+      "claude-video-effects"
     ],
     "tipo": "skill",
-    "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "no",
-      "hermes": "no"
-    }
+    "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
   },
   {
     "agregado": "2026-12-03",
     "autor": "multica-ai",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "no",
+      "opencode": "no"
+    },
     "descripcion": "Tablero de tareas donde agentes de IA como Claude Code, Codex o Cursor trabajan como compañeros de equipo: les asignas issues, trabajan en tus máquinas, reportan progreso y bloqueos, y te entregan el diff para revisión. Autoalojable con Docker.",
     "ejemplo_uso": "Crea un agente en Team, asígnale un issue y él lo toma, trabaja en tu máquina y lo mueve a revisión cuando termina.",
     "estrellas": 59015,
@@ -443,17 +451,17 @@
       "ruflo"
     ],
     "tipo": "skill",
-    "url": "https://github.com/multica-ai/multica",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "no",
-      "hermes": "no"
-    }
+    "url": "https://github.com/multica-ai/multica"
   },
   {
     "agregado": "2026-12-04",
     "autor": "vincentsch",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Videos explicativos y demos de producto que hace tu agente: voz local (Kokoro), tiempos con Whisper y render en tu máquina, sin cuenta ni llave. La más rápida en la prueba del catálogo: de idea a película con sonido en 2 minutos.",
     "ejemplo_uso": "Pídele a tu agente: 'Hazme un video explicativo corto sobre [tu tema]. Usa explainroo: corre npx --yes explainroo docs y sigue lo que imprime.'",
     "estrellas": 1580,
@@ -466,17 +474,17 @@
       "remotion-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/vincentsch/explainroo",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/vincentsch/explainroo"
   },
   {
     "agregado": "2026-12-04",
     "autor": "feitangyuan",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Películas de lanzamiento en una sola toma continua: cada escena crece de la anterior, sin cortes, con la continuidad medida automáticamente. Gratis para uso no comercial; el uso comercial necesita onetake Pro ($79 una vez).",
     "ejemplo_uso": "'Haz un video de lanzamiento de 15 segundos para mi app' — o un UI reel o demo reconstruidos desde capturas, sin grabar pantalla.",
     "estrellas": 4805,
@@ -489,20 +497,21 @@
       "remotion-skills",
       "hyperframes",
       "ffmpeg-skill",
-      "claude-video"
+      "claude-video",
+      "claude-video-effects"
     ],
     "tipo": "skill",
-    "url": "https://github.com/feitangyuan/onetake",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/feitangyuan/onetake"
   },
   {
     "agregado": "2026-12-04",
     "autor": "remotion-dev",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Los skills oficiales de Remotion: enseñan a Claude Code y Codex a construir video con código React. Render confiable en 4.5 minutos en la prueba del catálogo.",
     "ejemplo_uso": "Pídele a tu agente que construya un video con Remotion desde tu propio diseño en React.",
     "estrellas": 8700,
@@ -515,20 +524,21 @@
       "onetake",
       "hyperframes",
       "ffmpeg-skill",
-      "claude-video"
+      "claude-video",
+      "claude-video-effects"
     ],
     "tipo": "skill",
-    "url": "https://github.com/remotion-dev/skills",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/remotion-dev/skills"
   },
   {
     "agregado": "2026-12-04",
     "autor": "affaan-m",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Sistema completo para Claude Code: skills, memoria, seguridad y desarrollo research-first que lo convierte en un equipo de desarrollo con método.",
     "ejemplo_uso": "Pídele planificar una funcionalidad nueva: investiga primero, escribe el plan y revisa la seguridad antes de tocar código.",
     "estrellas": 319464,
@@ -540,17 +550,17 @@
       "compound-engineering"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/affaan-m/ECC",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/affaan-m/ECC"
   },
   {
     "agregado": "2026-12-04",
     "autor": "multica-ai",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Las reglas de Andrej Karpathy para programar con IA en un solo archivo: pensar antes de programar, simplicidad ante todo, cambios quirúrgicos y ejecución guiada por objetivos.",
     "ejemplo_uso": "Instálala y pide un cambio en tu app: Claude expondrá sus suposiciones y pedirá aclarar antes de escribir código.",
     "estrellas": 238448,
@@ -562,17 +572,17 @@
       "ponytail"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills"
   },
   {
     "agregado": "2026-12-04",
     "autor": "Graphify-Labs",
+    "categoria": "datos",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Convierte tu código, su documentación, esquemas SQL y PDFs en un grafo de conocimiento consultable: Claude responde desde el mapa real del proyecto, no de memoria.",
     "ejemplo_uso": "Escribe /graphify . en tu repo y pregúntale dónde se valida un dato antes de cambiarlo.",
     "estrellas": 156916,
@@ -583,17 +593,17 @@
       "claude-mem"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Graphify-Labs/graphify",
-    "categoria": "datos",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/Graphify-Labs/graphify"
   },
   {
     "agregado": "2026-12-04",
     "autor": "pbakaus",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Vocabulario de diseño para tu agente: pule con polish y bolder, revisa con critique y audit, y caza el aspecto genérico de IA antes de publicar.",
     "ejemplo_uso": "Tras generar una pantalla, pide /impeccable bolder las tarjetas de precios para que las rehaga con criterio de diseño real.",
     "estrellas": 124151,
@@ -612,17 +622,17 @@
       "unslop"
     ],
     "tipo": "skill",
-    "url": "https://github.com/pbakaus/impeccable",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/pbakaus/impeccable"
   },
   {
     "agregado": "2026-12-04",
     "autor": "ruvnet",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Meta-harness de agentes para Claude Code: despliega enjambres de agentes que trabajan en paralelo, coordinan flujos y te devuelven el trabajo para revisión.",
     "ejemplo_uso": "Instala ruflo-core y pídele que reparta una funcionalidad grande entre varios agentes que trabajen a la vez.",
     "estrellas": 82847,
@@ -633,17 +643,17 @@
       "multica"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/ruvnet/ruflo",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/ruvnet/ruflo"
   },
   {
     "agregado": "2026-12-04",
     "autor": "nutlope",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Skill de diseño que se niega a que tu página parezca hecha por IA: 50 temas con materiales propios, revisión en navegador real y auditoría de los detalles que delatan a un modelo.",
     "ejemplo_uso": "Corre /hallmark audit sobre la página de tu app para que te diga qué cambiar para que no se note que la hizo una IA.",
     "estrellas": 66677,
@@ -662,17 +672,17 @@
       "unslop"
     ],
     "tipo": "skill",
-    "url": "https://github.com/nutlope/hallmark",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/nutlope/hallmark"
   },
   {
     "agregado": "2026-12-04",
     "autor": "ChromeDevTools",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Chrome DevTools oficial para agentes: tu agente controla e inspecciona un Chrome real para depurar, analizar red y consola, y medir rendimiento.",
     "ejemplo_uso": "Pídele que abra tu app en Chrome, reproduzca un error y te diga en qué línea de la consola aparece.",
     "estrellas": 60462,
@@ -685,17 +695,17 @@
       "modern-web-guidance"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
   },
   {
     "agregado": "2026-12-04",
     "autor": "mksglu",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Plugin gratis y local que mantiene la salida de las herramientas fuera de tu ventana de contexto: sesiones largas sin quemar tokens, sin telemetría.",
     "ejemplo_uso": "Instálalo y corre una sesión larga de depuración: los resultados enormes ya no se comen tu contexto.",
     "estrellas": 34785,
@@ -708,17 +718,17 @@
       "caveman"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/mksglu/context-mode",
-    "categoria": "memoria",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/mksglu/context-mode"
   },
   {
     "agregado": "2026-12-04",
     "autor": "jarrodwatts",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "no",
+      "opencode": "no"
+    },
     "descripcion": "Un HUD bajo tu entrada en Claude Code: uso de contexto, límites de uso, herramientas activas, agentes en curso y progreso de tareas, siempre visible.",
     "ejemplo_uso": "Activa /hud y verás el % de contexto y el tiempo para el reset de tu límite sin tener que preguntar.",
     "estrellas": 29353,
@@ -729,17 +739,17 @@
       "context-mode"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/jarrodwatts/claude-hud",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "no",
-      "hermes": "no"
-    }
+    "url": "https://github.com/jarrodwatts/claude-hud"
   },
   {
     "agregado": "2026-12-04",
     "autor": "EveryInc",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "39 skills que estructuran el trabajo en un ciclo — idear, planificar, construir, revisar y capturar lo aprendido — para que cada cambio haga más fácil el siguiente.",
     "ejemplo_uso": "Usa ce-explain para entender por qué existe un comportamiento antes de cambiarlo; lo aprendido queda guardado para el próximo cambio.",
     "estrellas": 26332,
@@ -753,17 +763,17 @@
       "addyosmani-agent-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/EveryInc/compound-engineering-plugin",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/EveryInc/compound-engineering-plugin"
   },
   {
     "agregado": "2026-12-04",
     "autor": "kaomei",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Skill de agente para Claude Code y Codex que convierte cualquier guion en videos animados de stickman para YouTube sin rostro, Shorts y TikTok: guion, voz, subtítulos y efectos de sonido, con más de 20 estilos y dos modos — Model Engine con modelos de video, o Code Engine que anima y renderiza en local sin gastar créditos de video.",
     "ejemplo_uso": "Use Model Engine (A) to turn the following topic into a stickman video: [tu tema o guion]. Primero dame el guion y el storyboard; después de aprobarlos, genera los prompts de cada escena.",
     "estrellas": 9916,
@@ -774,17 +784,17 @@
       "lemo-opuscar"
     ],
     "tipo": "skill",
-    "url": "https://github.com/kaomei/stickman-video-director",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/kaomei/stickman-video-director"
   },
   {
     "agregado": "2026-12-04",
     "autor": "Moh4696",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Skill de agente que crea películas narradas estilo documental hechas 100% con código: el agente escribe el guion, graba la voz, busca fotos de dominio público y dibuja cada fotograma con Skia en Python — cero video generado por IA, render determinista y repetible.",
     "ejemplo_uso": "Make a 90 second documentary about the Wright brothers",
     "estrellas": 1407,
@@ -795,17 +805,17 @@
       "lemo-opuscar"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Moh4696/cinematic-skill",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/Moh4696/cinematic-skill"
   },
   {
     "agregado": "2026-12-05",
     "autor": "DietrichGebert",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Plugin que hace que el agente programe como un senior perezoso: antes de escribir código busca si ya existe, si lo resuelve la librería estándar o una función nativa, y solo entonces escribe el mínimo que funciona. Incluye /ponytail-review y /ponytail-audit para cazar sobreingeniería.",
     "ejemplo_uso": "/ponytail-review",
     "estrellas": 205157,
@@ -817,17 +827,17 @@
       "superpowers"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/DietrichGebert/ponytail",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/DietrichGebert/ponytail"
   },
   {
     "agregado": "2026-12-05",
     "autor": "morluto",
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Servidor MCP local y CLI de ingeniería inversa: deja que el agente inspeccione apps, binarios nativos, apps Electron/JS, ensamblados .NET y sitios web sin el código fuente, explique cómo funciona una función con la evidencia detrás y construya una versión para tu proyecto.",
     "ejemplo_uso": "Investiga con REA cómo funciona esta función de la app y muéstrame la evidencia",
     "estrellas": 490072,
@@ -839,17 +849,17 @@
       "artex-cc"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/morluto/rea",
-    "categoria": "seguridad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/morluto/rea"
   },
   {
     "agregado": "2026-12-05",
     "autor": "wheresryan22",
+    "categoria": "imagenes",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Skill que explica una idea construyéndola como un objeto real y funcional: ilustraciones isométricas interactivas en SVG (con WebGL y 3D opcional) donde las piezas se separan por capas y los indicadores cambian al funcionar. Sin API keys; solo Node.",
     "ejemplo_uso": "/anatomy explain how a token bucket rate limiter works, interactive",
     "estrellas": 30482,
@@ -861,17 +871,17 @@
       "archify"
     ],
     "tipo": "skill",
-    "url": "https://github.com/wheresryan22/anatomy",
-    "categoria": "imagenes",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/wheresryan22/anatomy"
   },
   {
     "agregado": "2026-12-05",
     "autor": "lemomo-ai",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Caja de herramientas de estilos de cine hechos con código para Claude Code: 99 estilos listos (cada uno con su prompt de estilo y una película demo hecha 100% en código, sin modelo de video) y la opción de crear los tuyos. Requiere Node 20+, ffmpeg 7+ y Python 3.11+.",
     "ejemplo_uso": "/lemo-opuscar:lemo-opuscar",
     "estrellas": 25740,
@@ -884,17 +894,17 @@
       "awesome-claude-video-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/lemomo-ai/lemo-opuscar",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/lemomo-ai/lemo-opuscar"
   },
   {
     "agregado": "2026-12-05",
     "autor": "blader",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Skill/plugin que reescribe texto con pinta de IA para que suene humano, detectando 25 patrones típicos de escritura generada sin cambiar el significado.",
     "ejemplo_uso": "/humanizer",
     "estrellas": 77228,
@@ -903,17 +913,17 @@
     "nombre": "Humanizer",
     "relacionada_con": [],
     "tipo": "plugin",
-    "url": "https://github.com/blader/humanizer",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/blader/humanizer"
   },
   {
     "agregado": "2026-12-05",
     "autor": "ayghri",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Skill/plugin que impide que el agente entierre la respuesta en explicaciones largas: salida directa, numerada y concreta, pensada para no perder el hilo.",
     "ejemplo_uso": "Activa i-have-adhd y dime los pasos sin rodeos",
     "estrellas": 64513,
@@ -924,17 +934,17 @@
       "context-mode"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/ayghri/i-have-adhd",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/ayghri/i-have-adhd"
   },
   {
     "agregado": "2026-12-05",
     "autor": "addyosmani",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "26 skills de ingeniería de nivel producción para agentes de código: revisión de código en cinco ejes, TDD forzado, interrogatorio de requisitos pregunta a pregunta, accesibilidad y más.",
     "ejemplo_uso": "npx skills add addyosmani/agent-skills --skill code-review-and-quality",
     "estrellas": 122793,
@@ -946,17 +956,17 @@
       "compound-engineering"
     ],
     "tipo": "skill",
-    "url": "https://github.com/addyosmani/agent-skills",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/addyosmani/agent-skills"
   },
   {
     "agregado": "2026-12-06",
     "autor": "JuliusBrussee",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Hace que el agente responda con frases cortas estilo cavernícola, sin perder datos técnicos; el kit completo además comprime lo que el agente lee (logs, diffs y salidas) para gastar menos tokens. Ojo: la voz sola apenas recorta un 3% frente a pedir 'responde conciso'; el ahorro grande (42.9% de sesiones más baratas según su propio benchmark) viene del proxy que comprime las lecturas.",
     "ejemplo_uso": "Escribe /caveman en Claude Code para activar el modo corto; con el kit completo (npx @caveman-ai/cli@latest) también se comprimen las lecturas del agente.",
     "estrellas": 125172,
@@ -967,17 +977,17 @@
       "context-mode"
     ],
     "tipo": "skill",
-    "url": "https://github.com/JuliusBrussee/caveman",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/JuliusBrussee/caveman"
   },
   {
     "agregado": "2026-12-06",
     "autor": "RinDig",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Diseña cualquier proceso, idea o problema como un espacio de trabajo ICM: carpetas numeradas y archivos Markdown que hacen de arquitectura del agente, para que un solo agente haga el trabajo de un framework multiagente y cualquiera pueda ver el estado del trabajo abriendo una carpeta.",
     "ejemplo_uso": "Pídele al agente 'ICM this' o 'estructura esto para agentes' y te construye el espacio de trabajo con sus pasos, revisiones y validaciones.",
     "estrellas": 6691,
@@ -990,17 +1000,17 @@
       "planning-with-files"
     ],
     "tipo": "skill",
-    "url": "https://github.com/RinDig/icm-architect",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/RinDig/icm-architect"
   },
   {
     "agregado": "2026-12-07",
     "autor": "tt-a1i",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Convierte cualquier idea, plan o repositorio en diagramas interactivos: 10 tipos de diagramas, diagnóstico de arquitectura, recorridos de PR y vídeos de historia, todo en un solo HTML.",
     "ejemplo_uso": "Pídele «Usa Archify para dibujar: navegador → API → caché Redis → PostgreSQL» y te entrega un diagrama interactivo.",
     "estrellas": 104919,
@@ -1013,17 +1023,17 @@
       "stitch-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/tt-a1i/archify",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/tt-a1i/archify"
   },
   {
     "agregado": "2026-12-07",
     "autor": "NVIDIA",
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Escáner de seguridad de NVIDIA para skills de agentes: detecta inyección de prompts, robo de datos, escalada de privilegios y riesgos de cadena de suministro antes de instalar una skill. También funciona como servidor MCP.",
     "ejemplo_uso": "Ejecuta «skillspector scan ./mi-skill/ --no-llm» y te dice si la skill es segura antes de instalarla.",
     "estrellas": 29074,
@@ -1036,17 +1046,17 @@
       "artex-cc"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/NVIDIA/SkillSpector",
-    "categoria": "seguridad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "url": "https://github.com/NVIDIA/SkillSpector"
   },
   {
     "agregado": "2026-12-07",
     "autor": "jackwener",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Convierte cualquier web en una CLI y deja que tu agente maneje tu Chrome con la sesión iniciada: navegar, hacer clic, rellenar formularios y extraer datos sin salir de Claude Code.",
     "ejemplo_uso": "Pídele «Abre GitHub en mi Chrome y dime qué repos están en tendencia hoy» y lo hace con tu sesión iniciada.",
     "estrellas": 31975,
@@ -1058,17 +1068,17 @@
       "playwright-mcp"
     ],
     "tipo": "skill",
-    "url": "https://github.com/jackwener/OpenCLI",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/jackwener/OpenCLI"
   },
   {
     "agregado": "2026-12-07",
     "autor": "meta",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "El sistema de diseño de Meta (150+ componentes React accesibles, 7 temas, modo oscuro) hecho para agentes: CLI y servidor MCP para que Claude Code consulte componentes y docs antes de escribir la UI. Ojo: está en beta y requiere React 19+.",
     "ejemplo_uso": "Tras el init, pídele «Crea una página de tabla con los componentes de Astryx» y la construye siguiendo el sistema de diseño.",
     "estrellas": 35316,
@@ -1087,17 +1097,17 @@
       "unslop"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/meta/astryx",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/meta/astryx"
   },
   {
     "agregado": "2026-12-08",
     "autor": "PriorLabs",
+    "categoria": "datos",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "no",
+      "opencode": "no"
+    },
     "descripcion": "Agente de ciencia de datos para Claude Code: toma un CSV, fija la validación contigo y corre experimentos con TabPFN-4 para predecir churn, demanda, precios o conversión, un cambio a la vez, y mezcla los mejores en un ensemble. Ojo: requiere cuenta en Prior Labs y usa su API de TabPFN-4 (no es local); versión 0.1, aún con bordes ásperos.",
     "ejemplo_uso": "Abre una carpeta con un CSV y pídele: «Run Autofit on churn.csv and predict churn». El agente corre los experimentos en segundo plano, con una barra lateral con el puntaje de cada uno, y puedes aprobar cada experimento antes de que se ejecute.",
     "estrellas": 236,
@@ -1106,17 +1116,17 @@
     "nombre": "Autofit",
     "relacionada_con": [],
     "tipo": "plugin",
-    "url": "https://github.com/PriorLabs/autofit",
-    "categoria": "datos",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "no",
-      "hermes": "no"
-    }
+    "url": "https://github.com/PriorLabs/autofit"
   },
   {
     "agregado": "2026-12-08",
     "autor": "gupsammy",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "no",
+      "opencode": "no"
+    },
     "descripcion": "Marketplace curado con 8 plugins para Claude Code: memoria de conversaciones con búsqueda (claude-memory), investigación en Reddit, X y YouTube (claude-research), flujo de commits y PRs (claude-coding), herramientas para crear y reparar skills (claude-skills), deliberación con varios agentes (claude-thinking) y contenido con ffmpeg y Gemini (claude-content).",
     "ejemplo_uso": "Instala claude-memory y Claude Code recordará tus sesiones anteriores con búsqueda de texto completo; o instala claude-skills para crear y auditar tus propias skills con entrevistas guiadas.",
     "estrellas": 276,
@@ -1128,40 +1138,40 @@
       "superpowers"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/gupsammy/Claudest",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "no",
-      "hermes": "no"
-    }
+    "url": "https://github.com/gupsammy/Claudest"
   },
   {
-    "id": "security-audit-skill",
-    "nombre": "Security Audit Skill",
-    "tipo": "skill",
+    "agregado": "2026-12-08",
     "autor": "cloudflare",
-    "url": "https://github.com/cloudflare/security-audit-skill",
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Skill oficial de Cloudflare que convierte a tu agente en un auditor de seguridad: audita un codebase en seis fases (reconocimiento, caza de vulnerabilidades, validación con agentes independientes y reporte) con hallazgos en formato legible por máquina.",
+    "ejemplo_uso": "security audit this codebase",
     "estrellas": 83333,
+    "id": "security-audit-skill",
+    "instalacion": "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
+    "nombre": "Security Audit Skill",
     "relacionada_con": [
       "skillspector",
       "claude-bughunter",
       "artex-cc"
     ],
-    "instalacion": "npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit",
-    "ejemplo_uso": "security audit this codebase",
-    "agregado": "2026-12-08",
-    "categoria": "seguridad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "tipo": "skill",
+    "url": "https://github.com/cloudflare/security-audit-skill"
   },
   {
     "agregado": "2026-12-09",
     "autor": "hindsightai",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Memoria de agente que aprende: guarda hechos, experiencias y modelos mentales en bancos por proyecto y los inyecta en Claude Code al arrancar, con servidor MCP (retain/recall/reflect). Requiere levantar su servidor (Docker) y una llave de LLM; también hay nube de pago por uso.",
     "ejemplo_uso": "Instálalo en tu proyecto y Claude Code arranca cada sesión con la memoria del repo: qué se decidió, qué está en curso y las convenciones del proyecto.",
     "estrellas": 66971,
@@ -1173,17 +1183,17 @@
       "planning-with-files"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/hindsightai/hindsight",
-    "categoria": "memoria",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/hindsightai/hindsight"
   },
   {
     "agregado": "2026-12-09",
     "autor": "OthmanAdi",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Planificación persistente en archivos: el agente guarda el plan, los hallazgos y el progreso en tres Markdown (task_plan.md, findings.md, progress.md) y retoma el trabajo tras /clear, compactación o un crash, sin perder el hilo.",
     "ejemplo_uso": "Pídele una tarea larga y el agente escribe el plan en archivos; tras un /clear, retoma desde la fase donde quedó.",
     "estrellas": 28451,
@@ -1195,20 +1205,21 @@
       "claude-mem",
       "icm-architect",
       "hindsight",
-      "elephant-goldfish-model"
+      "elephant-goldfish-model",
+      "khazix-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/OthmanAdi/planning-with-files",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/OthmanAdi/planning-with-files"
   },
   {
     "agregado": "2026-12-09",
     "autor": "heygen-com",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Editor de video con IA y código abierto de HeyGen: escribe HTML y renderiza MP4, edita tu propio metraje o rehace cualquier video con Claude Code. El render local con FFmpeg es gratis; los modelos top de video, imagen y voz son de pago (Pro, $25/mes).",
     "ejemplo_uso": "Con /hyperframes, crea un intro de 10 segundos con título en fade-in, video de fondo y música suave.",
     "estrellas": 97794,
@@ -1219,20 +1230,21 @@
       "remotion-skills",
       "ffmpeg-skill",
       "onetake",
-      "awesome-claude-video-skills"
+      "awesome-claude-video-skills",
+      "claude-video-effects"
     ],
     "tipo": "skill",
-    "url": "https://github.com/heygen-com/hyperframes",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/heygen-com/hyperframes"
   },
   {
     "agregado": "2026-12-09",
     "autor": "kajisho5",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Editor de video local para agentes: 41 herramientas FFmpeg con contrato legible por máquina y servidor MCP. Corta, une, pone subtítulos y karaoke, reencuadra a vertical, normaliza el volumen y verifica su propio resultado. Sin nube ni llaves de API.",
     "ejemplo_uso": "Toma esta entrevista, quédate con estas dos partes y déjala en exactamente sesenta segundos para Reels.",
     "estrellas": 15352,
@@ -1244,20 +1256,21 @@
       "hyperframes",
       "claude-video",
       "onetake",
-      "awesome-claude-video-skills"
+      "awesome-claude-video-skills",
+      "claude-video-effects"
     ],
     "tipo": "skill",
-    "url": "https://github.com/kajisho5/ffmpeg-skill",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/kajisho5/ffmpeg-skill"
   },
   {
     "agregado": "2026-12-09",
     "autor": "bradautomates",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "no",
+      "opencode": "no"
+    },
     "descripcion": "Le da a Claude la capacidad de 'ver' videos: con /watch descarga el video, extrae fotogramas con marcas de tiempo y transcribe el audio. No funciona en Claude Chat ni Cowork; el motor Gemini envía el video a Google (llave gratis) o usa el motor local con FFmpeg y yt-dlp.",
     "ejemplo_uso": "/watch https://www.youtube.com/watch?v=... y resume lo que se ve con marcas de tiempo.",
     "estrellas": 23162,
@@ -1268,20 +1281,21 @@
       "ffmpeg-skill",
       "hyperframes",
       "onetake",
-      "awesome-claude-video-skills"
+      "awesome-claude-video-skills",
+      "claude-video-effects"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/bradautomates/claude-video",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "no",
-      "hermes": "no"
-    }
+    "url": "https://github.com/bradautomates/claude-video"
   },
   {
     "agregado": "2026-12-09",
     "autor": "GoogleChrome",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Skills del equipo de Chrome (con Edge, Firefox y MDN) que mantienen a tu agente al día con la web moderna: 280 guías de CSS, HTML, JS, accesibilidad y rendimiento, más un escaneo de patrones viejos (legacy-scan) para modernizar un proyecto.",
     "ejemplo_uso": "Corre «npx modern-web-guidance@latest legacy-scan .» y moderniza los patrones viejos que encuentre.",
     "estrellas": 29861,
@@ -1294,17 +1308,17 @@
       "chrome-devtools-mcp"
     ],
     "tipo": "skill",
-    "url": "https://github.com/GoogleChrome/modern-web-guidance",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/GoogleChrome/modern-web-guidance"
   },
   {
     "agregado": "2026-12-09",
     "autor": "google",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "no",
+      "opencode": "no"
+    },
     "descripcion": "Plugin de Google para diseñar y revisar software con agentes: el elefante guarda el contexto y escribe la especificación, y los goldfish (agentes frescos, sin memoria de la charla) la revisan para cazar supuestos no dichos y puntos ciegos. No sustituye tests ni revisión humana; las revisiones usan varios subagentes.",
     "ejemplo_uso": "/egm:egm-review docs/designs/webhooks.md — revisores frescos chequean el diseño contra el código y escriben un informe.",
     "estrellas": 26322,
@@ -1316,17 +1330,17 @@
       "planning-with-files"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/google/elephant-goldfish-model",
-    "categoria": "programacion",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "no",
-      "hermes": "no"
-    }
+    "url": "https://github.com/google/elephant-goldfish-model"
   },
   {
     "agregado": "2026-12-10",
     "autor": "heydamir",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Skill que convierte una interfaz con aspecto de IA en una interfaz diseñada: audita los signos de «slop» (gradientes morados, brillos, emojis, copy exagerado), propone una dirección de diseño desde tu producto y la corrige por pasadas (espaciado, color, iconos, tipografía, layout, movimiento). También puede generar un video corto del antes y después. Caveat: si necesita imágenes, usa servicios de pago (fal, Replicate) y pide confirmación antes de gastar.",
     "ejemplo_uso": "Tras generar una pantalla, pide «/unslop this dashboard» y te propone una dirección antes de tocar nada.",
     "estrellas": 28503,
@@ -1345,17 +1359,17 @@
       "playwright-mcp"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/heydamir/unslop",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "url": "https://github.com/heydamir/unslop"
   },
   {
     "agregado": "2026-12-10",
     "autor": "SREsAreHumanToo",
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Plataforma de pentesting autónomo para Claude Code: 71 herramientas MCP (grafo de exploración, gestión de hallazgos, cobertura, captura de tráfico y reportes) que dejan que Claude dirija el pentest usando tu suscripción, sin llave de API aparte. Caveat: herramienta ofensiva, solo para uso autorizado (tus sistemas o con permiso escrito); requiere PostgreSQL y Docker (o Homebrew).",
     "ejemplo_uso": "Pídele «Pentest example.com, empezando por reconocimiento» y Claude usa el grafo de exploración para orientarse en cada ciclo.",
     "estrellas": 500,
@@ -1369,17 +1383,17 @@
       "rea"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/SREsAreHumanToo/ARTEX-CC",
-    "categoria": "seguridad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "url": "https://github.com/SREsAreHumanToo/ARTEX-CC"
   },
   {
     "agregado": "2026-12-10",
     "autor": "forcedotcom",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Colección oficial de Salesforce de skills y plugins para construir aplicaciones en su plataforma: Apex, Flow, SOQL, Lightning Web Components, objetos, campos y permisos. Caveat: solo sirve si desarrollas en Salesforce; la librería cambia con frecuencia y las skills pueden renombrarse o eliminarse entre versiones.",
     "ejemplo_uso": "Pídele que genere una app Lightning a partir de una descripción en lenguaje natural y la despliegue en tu org de Salesforce.",
     "estrellas": 1248,
@@ -1388,12 +1402,54 @@
     "nombre": "Salesforce Skills",
     "relacionada_con": [],
     "tipo": "skill",
-    "url": "https://github.com/forcedotcom/sf-skills",
-    "categoria": "programacion",
+    "url": "https://github.com/forcedotcom/sf-skills"
+  },
+  {
+    "agregado": "2026-12-11",
+    "autor": "KKKKhazix",
+    "categoria": "productividad",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Colección de 7 skills para Claude Code, Codex y más de 40 agentes: agent-cast llama a otros modelos instalados en tu PC para que revisen o hagan parte del trabajo, leader convierte una idea vaga en un objetivo escrito para que el agente trabaje solo durante horas, storage-analyzer limpia el disco con un informe en el navegador, neat-freak sincroniza docs, CLAUDE.md y memoria tras cada tarea, hv-analysis entrega un informe de investigación en PDF y aihot trae el resumen diario de noticias de IA. Caveat: casi todo el contenido está en chino; khazix-writer impone el estilo personal del autor y aihot depende del servicio aihot.news.",
+    "ejemplo_uso": "«Que Gemini revise este plan por su cuenta» (agent-cast) o «escribe un objetivo para que el agente refactorice el proyecto esta noche» (leader).",
+    "estrellas": 23342,
+    "id": "khazix-skills",
+    "instalacion": "/plugin marketplace add KKKKhazix/khazix-skills\n/plugin install khazix-skills@khazix-skills",
+    "nombre": "Khazix Skills",
+    "relacionada_con": [
+      "superpowers",
+      "planning-with-files"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/KKKKhazix/khazix-skills"
+  },
+  {
+    "agregado": "2026-12-11",
+    "autor": "Vibha-Ramprakash",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "56 efectos virales gratis para vídeos cortos dentro de Claude Code: arrastra tu clip, escribe /effects orbit y Claude sigue tu cara, pone capas detrás de tu cabeza y renderiza el vídeo con el audio intacto. Caveat: licencia PolyForm Shield, gratis para usar en tus vídeos (también de clientes) pero no para revender; la versión completa de pago (Hop Studio) trae 300+ efectos, subtítulos y sonido.",
+    "ejemplo_uso": "/effects orbit from 3 to 6 seconds: tus reels orbitan alrededor de tu cabeza durante esos segundos.",
+    "estrellas": 1479,
+    "id": "claude-video-effects",
+    "instalacion": "git clone https://github.com/Vibha-Ramprakash/claude-video-effects ~/.claude/skills/effects",
+    "nombre": "Claude Video Effects",
+    "relacionada_con": [
+      "remotion-skills",
+      "ffmpeg-skill",
+      "hyperframes",
+      "claude-video",
+      "onetake",
+      "awesome-claude-video-skills"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/Vibha-Ramprakash/claude-video-effects"
   }
 ]
