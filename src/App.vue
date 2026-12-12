@@ -6,6 +6,7 @@ import videos from './data/videos.json'
 import herramientas from './data/herramientas.json'
 import certificacionMcp from './data/certificacion-mcp.json'
 import cursosAi from './data/cursos-ai.json'
+import comfyui from './data/comfyui.json'
 import AppSidebar from './components/AppSidebar.vue'
 import Carrusel from './components/Carrusel.vue'
 import CalendarPanel from './components/CalendarPanel.vue'
@@ -18,7 +19,7 @@ const plataformaActiva = ref('todas')
 const busqueda = ref('')
 const detalle = ref(null)
 
-// Sección visible: videos (por defecto), herramientas, certificación o cursos.
+// Sección visible: videos (por defecto), herramientas, certificación, cursos o comfyui.
 const seccionActiva = ref('videos')
 
 function setSeccion(id) {
@@ -88,6 +89,17 @@ const gruposHerramientas = computed(() =>
 )
 const nombreHerramienta = (id) => herramientaById[id]?.nombre ?? id
 const tipoHerramienta = (tipo) => (tipo === 'skill' ? 'Skill' : tipo === 'plugin' ? 'Plugin' : 'MCP')
+
+// ComfyUI: workflows gratis y dónde bajarlos, separados por tipo.
+const gruposComfyui = computed(() =>
+  [
+    { id: 'mcp', nombre: 'MCP y workflows', items: comfyui.filter((c) => c.tipo === 'mcp') },
+    { id: 'sitio', nombre: 'Sitios con workflows gratis', items: comfyui.filter((c) => c.tipo === 'sitio') },
+    { id: 'workflow', nombre: 'Workflows destacados', items: comfyui.filter((c) => c.tipo === 'workflow') },
+  ].filter((g) => g.items.length > 0),
+)
+const tipoComfyui = (tipo) => (tipo === 'mcp' ? 'MCP' : tipo === 'sitio' ? 'Sitio' : 'Workflow')
+const enlaceComfyui = (tipo) => (tipo === 'workflow' ? 'Ver el workflow' : 'Ir al sitio')
 
 const publicados = computed(() => videos.filter((v) => v.estado === 'publicado').length)
 const pendientes = total - publicados.value
@@ -180,6 +192,7 @@ function setPlataforma(nombre) {
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'herramientas' ? 'true' : 'false'" @click="setSeccion('herramientas')">Skills y plugins <small>{{ herramientas.length }}</small></button>
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'certificacion' ? 'true' : 'false'" @click="setSeccion('certificacion')">Certificación MCP</button>
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'cursos' ? 'true' : 'false'" @click="setSeccion('cursos')">Cursos de AI <small>{{ cursosAi.length }}</small></button>
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'comfyui' ? 'true' : 'false'" @click="setSeccion('comfyui')">ComfyUI <small>{{ comfyui.length }}</small></button>
         </div>
       </nav>
 
@@ -405,6 +418,35 @@ function setPlataforma(nombre) {
               <pre class="vt-tool-code"><code>{{ c.instalacion }}</code></pre>
               <p class="vt-tool-ejemplo"><b>Para empezar:</b> {{ c.ejemplo_uso }}</p>
               <a class="vt-btn vt-btn-line vt-tool-link" :href="c.url" target="_blank" rel="noopener">Ver el curso <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section v-show="seccionActiva === 'comfyui'" id="comfyui" class="vt-section" aria-labelledby="comfyui-title">
+        <div class="vt-sec-head">
+          <div>
+            <h2 id="comfyui-title" class="vt-sec-title">ComfyUI</h2>
+            <p class="vt-result-line">Workflows gratis de ComfyUI y dónde bajarlos: qué modelos y nodos usa cada uno para correrlo y qué puedes lograr con él.</p>
+          </div>
+        </div>
+        <div class="vt-groups">
+          <div v-for="grupo in gruposComfyui" :key="grupo.id" class="vt-group">
+            <div class="vt-col-head">
+              <b>{{ grupo.nombre }}</b>
+              <span class="vt-col-count">{{ grupo.items.length }}</span>
+            </div>
+            <article v-for="c in grupo.items" :key="c.id" class="vt-tool">
+              <div class="vt-tool-top">
+                <b>{{ c.nombre }}</b>
+                <span class="vt-tool-badge">{{ tipoComfyui(c.tipo) }}</span>
+              </div>
+              <p class="vt-tool-desc">{{ c.descripcion }}</p>
+              <p class="vt-tool-meta">por {{ c.autor }} · agregado {{ c.agregado }}</p>
+              <p class="vt-tool-ejemplo"><b>Modelos que usa:</b> {{ c.modelos }}</p>
+              <p class="vt-tool-ejemplo"><b>Nodos que necesita:</b> {{ c.nodos }}</p>
+              <p class="vt-tool-ejemplo"><b>Qué logras:</b> {{ c.logra }}</p>
+              <a class="vt-btn vt-btn-line vt-tool-link" :href="c.url" target="_blank" rel="noopener">{{ enlaceComfyui(c.tipo) }} <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
             </article>
           </div>
         </div>
