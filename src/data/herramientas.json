@@ -76,7 +76,8 @@
       "hallmark",
       "astryx",
       "modern-web-guidance",
-      "unslop"
+      "unslop",
+      "icon-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -105,7 +106,8 @@
       "impeccable",
       "hallmark",
       "astryx",
-      "unslop"
+      "unslop",
+      "icon-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill"
@@ -161,7 +163,8 @@
       "hallmark",
       "astryx",
       "modern-web-guidance",
-      "unslop"
+      "unslop",
+      "icon-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/vercel-labs/agent-skills"
@@ -192,7 +195,8 @@
       "chrome-devtools-mcp",
       "opencli",
       "astryx",
-      "unslop"
+      "unslop",
+      "icon-design"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -265,7 +269,8 @@
       "anatomy",
       "archify",
       "astryx",
-      "unslop"
+      "unslop",
+      "icon-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/cathrynlavery/diagram-design"
@@ -338,7 +343,8 @@
       "hallmark",
       "archify",
       "astryx",
-      "unslop"
+      "unslop",
+      "icon-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/google-labs-code/stitch-skills"
@@ -619,7 +625,8 @@
       "playwright-mcp",
       "hallmark",
       "astryx",
-      "unslop"
+      "unslop",
+      "icon-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/pbakaus/impeccable"
@@ -669,7 +676,8 @@
       "playwright-mcp",
       "impeccable",
       "astryx",
-      "unslop"
+      "unslop",
+      "icon-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/nutlope/hallmark"
@@ -1094,7 +1102,8 @@
       "diagram-design",
       "stitch-skills",
       "playwright-mcp",
-      "unslop"
+      "unslop",
+      "icon-design"
     ],
     "tipo": "plugin",
     "url": "https://github.com/meta/astryx"
@@ -1356,7 +1365,8 @@
       "impeccable",
       "hallmark",
       "astryx",
-      "playwright-mcp"
+      "playwright-mcp",
+      "icon-design"
     ],
     "tipo": "plugin",
     "url": "https://github.com/heydamir/unslop"
@@ -1451,5 +1461,35 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/Vibha-Ramprakash/claude-video-effects"
+  },
+  {
+    "agregado": "2026-12-12",
+    "autor": "Jaksenc",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Una sola skill para iconos de producto: iguala los iconos que tu app ya usa (Lucide, Heroicons, Material Symbols y otros), corrige iconos descentrados, audita una carpeta de SVG o dibuja un set nuevo desde cero, verificando el resultado junto a texto en tamaños de UI sobre fondo claro y oscuro. Caveat: repo muy nuevo (creado el 9 dic 2026, un solo commit), aunque ya suma 536 estrellas; incluye un verificador SVG local en Python sin dependencias.",
+    "ejemplo_uso": "«Agrega un icono personalizado para relevo de turno que iguale nuestros iconos Lucide» o «Audita src/icons buscando errores de modo oscuro y trazos inconsistentes».",
+    "estrellas": 536,
+    "id": "icon-design",
+    "instalacion": "npx skills add Jaksenc/icon-design -g (también como plugin: /plugin install icon-design --marketplace Jaksenc/icon-design)",
+    "nombre": "Icon Design",
+    "relacionada_con": [
+      "ui-ux-pro-max",
+      "taste-skill",
+      "vercel-agent-skills",
+      "diagram-design",
+      "stitch-skills",
+      "impeccable",
+      "hallmark",
+      "astryx",
+      "unslop",
+      "playwright-mcp"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/Jaksenc/icon-design"
   }
 ]
