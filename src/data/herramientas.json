@@ -384,7 +384,8 @@
     "instalacion": "/plugin marketplace add makevoid/claude-make-an-anime\n/plugin install make-an-anime@make-an-anime",
     "nombre": "Make an Anime",
     "relacionada_con": [
-      "opendaemon-comfyui-mcp"
+      "opendaemon-comfyui-mcp",
+      "cinematic-deck"
     ],
     "tipo": "plugin",
     "url": "https://github.com/makevoid/claude-make-an-anime"
@@ -433,7 +434,8 @@
       "hyperframes",
       "ffmpeg-skill",
       "claude-video",
-      "claude-video-effects"
+      "claude-video-effects",
+      "cinematic-deck"
     ],
     "tipo": "skill",
     "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
@@ -477,7 +479,8 @@
     "relacionada_con": [
       "awesome-claude-video-skills",
       "onetake",
-      "remotion-skills"
+      "remotion-skills",
+      "cinematic-deck"
     ],
     "tipo": "skill",
     "url": "https://github.com/vincentsch/explainroo"
@@ -504,7 +507,8 @@
       "hyperframes",
       "ffmpeg-skill",
       "claude-video",
-      "claude-video-effects"
+      "claude-video-effects",
+      "cinematic-deck"
     ],
     "tipo": "skill",
     "url": "https://github.com/feitangyuan/onetake"
@@ -531,7 +535,8 @@
       "hyperframes",
       "ffmpeg-skill",
       "claude-video",
-      "claude-video-effects"
+      "claude-video-effects",
+      "cinematic-deck"
     ],
     "tipo": "skill",
     "url": "https://github.com/remotion-dev/skills"
@@ -789,7 +794,8 @@
     "instalacion": "Pídele a tu agente: Help me install this skill: https://github.com/kaomei/stickman-video-director",
     "nombre": "Stickman Video Director",
     "relacionada_con": [
-      "lemo-opuscar"
+      "lemo-opuscar",
+      "cinematic-deck"
     ],
     "tipo": "skill",
     "url": "https://github.com/kaomei/stickman-video-director"
@@ -810,7 +816,8 @@
     "instalacion": "npx skills add Moh4696/cinematic-skill",
     "nombre": "Cinematic Skill",
     "relacionada_con": [
-      "lemo-opuscar"
+      "lemo-opuscar",
+      "cinematic-deck"
     ],
     "tipo": "skill",
     "url": "https://github.com/Moh4696/cinematic-skill"
@@ -899,7 +906,8 @@
     "relacionada_con": [
       "cinematic-skill",
       "stickman-video-director",
-      "awesome-claude-video-skills"
+      "awesome-claude-video-skills",
+      "cinematic-deck"
     ],
     "tipo": "plugin",
     "url": "https://github.com/lemomo-ai/lemo-opuscar"
@@ -1240,7 +1248,8 @@
       "ffmpeg-skill",
       "onetake",
       "awesome-claude-video-skills",
-      "claude-video-effects"
+      "claude-video-effects",
+      "cinematic-deck"
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -1266,7 +1275,8 @@
       "claude-video",
       "onetake",
       "awesome-claude-video-skills",
-      "claude-video-effects"
+      "claude-video-effects",
+      "cinematic-deck"
     ],
     "tipo": "skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill"
@@ -1291,7 +1301,8 @@
       "hyperframes",
       "onetake",
       "awesome-claude-video-skills",
-      "claude-video-effects"
+      "claude-video-effects",
+      "cinematic-deck"
     ],
     "tipo": "plugin",
     "url": "https://github.com/bradautomates/claude-video"
@@ -1457,7 +1468,8 @@
       "hyperframes",
       "claude-video",
       "onetake",
-      "awesome-claude-video-skills"
+      "awesome-claude-video-skills",
+      "cinematic-deck"
     ],
     "tipo": "skill",
     "url": "https://github.com/Vibha-Ramprakash/claude-video-effects"
@@ -1491,5 +1503,37 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/Jaksenc/icon-design"
+  },
+  {
+    "agregado": "2026-12-13",
+    "autor": "romanticamaj",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Convierte una charla, lección o esquema de diapositivas en una presentación-cortometraje 3D con historia (escenas three.js en tiempo real, notas del orador, resumen en diapositivas para el teléfono y referencias citadas), entregada como un solo archivo HTML offline de ~4-5 MB que se presenta paso a paso o se reproduce como película corta. Caveats: el arte de referencia viene de la generación de imágenes de Codex (desde Claude Code la skill ofrece instalar el CLI de Codex y pregunta antes de cada lote), y requiere Node 20+ y Python 3.10+ para el motor; el ejemplo completo (curso de 11 lecciones) está en chino tradicional.",
+    "ejemplo_uso": "«Convierte el esquema de mi taller (charla.md) en un cinematic deck de 8 escenas» — la skill escribe la historia contigo, genera el arte y construye las escenas 3D hasta entregar el HTML offline.",
+    "estrellas": 110,
+    "id": "cinematic-deck",
+    "instalacion": "/plugin install cinematic-deck --marketplace romanticamaj/cinematic-deck (o en dos pasos: /plugin marketplace add romanticamaj/cinematic-deck y luego /plugin install cinematic-deck@cinematic-deck)",
+    "nombre": "Cinematic Deck",
+    "relacionada_con": [
+      "claude-make-an-anime",
+      "awesome-claude-video-skills",
+      "explainroo",
+      "onetake",
+      "remotion-skills",
+      "stickman-video-director",
+      "cinematic-skill",
+      "lemo-opuscar",
+      "hyperframes",
+      "ffmpeg-skill",
+      "claude-video",
+      "claude-video-effects"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/romanticamaj/cinematic-deck"
   }
 ]
