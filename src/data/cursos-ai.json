@@ -45,5 +45,20 @@
     "nombre": "Claude Academy",
     "tipo": "curso",
     "url": "https://academy.claude.com"
+  },
+  {
+    "id": "hugging-face-agents-course",
+    "nombre": "AI Agents Course (Hugging Face)",
+    "tipo": "curso",
+    "autor": "Hugging Face",
+    "url": "https://huggingface.co/learn/agents-course/es/unit0/introduction",
+    "descripcion": "Curso gratis de Hugging Face para entender, usar y construir agentes de IA: fundamentos (herramientas, pensamientos, acciones, observaciones), los tres frameworks smolagents, LlamaIndex y LangGraph, casos de uso con Agentic RAG y proyecto final evaluado con el benchmark GAIA. Incluye dos certificados gratis, sin fecha límite.",
+    "duracion": "5 semanas (3-4 h por semana)",
+    "modulos": "5 unidades + 3 bonus",
+    "idioma": "Inglés (traducción al español disponible)",
+    "gratis": true,
+    "instalacion": "https://huggingface.co/learn/agents-course/es/unit0/introduction",
+    "ejemplo_uso": "Crea una cuenta gratis en Hugging Face y empieza por la Unidad 0. Requiere Python básico y nociones de LLM. El certificado de fundamentos sale al completar la Unidad 1; el de finalización pide además un caso de uso y el proyecto final con 30% o más en GAIA.",
+    "agregado": "2026-12-13"
   }
 ]
