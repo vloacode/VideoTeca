@@ -140,7 +140,8 @@
       "icm-architect",
       "claudest",
       "hindsight",
-      "planning-with-files"
+      "planning-with-files",
+      "codebase-memory-mcp"
     ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem"
@@ -203,7 +204,8 @@
       "opencli",
       "astryx",
       "unslop",
-      "icon-design"
+      "icon-design",
+      "mobile-mcp"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -322,7 +324,8 @@
     "instalacion": "/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days",
     "nombre": "Last30Days",
     "relacionada_con": [
-      "academic-research-skills"
+      "academic-research-skills",
+      "apify-mcp-server"
     ],
     "tipo": "skill",
     "url": "https://github.com/mvanhorn/last30days-skill"
@@ -444,7 +447,8 @@
       "ffmpeg-skill",
       "claude-video",
       "claude-video-effects",
-      "cinematic-deck"
+      "cinematic-deck",
+      "explainer-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
@@ -517,7 +521,8 @@
       "ffmpeg-skill",
       "claude-video",
       "claude-video-effects",
-      "cinematic-deck"
+      "cinematic-deck",
+      "explainer-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/feitangyuan/onetake"
@@ -545,7 +550,8 @@
       "ffmpeg-skill",
       "claude-video",
       "claude-video-effects",
-      "cinematic-deck"
+      "cinematic-deck",
+      "explainer-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/remotion-dev/skills"
@@ -611,7 +617,9 @@
     "instalacion": "uv tool install graphifyy\ngraphify install",
     "nombre": "Graphify",
     "relacionada_con": [
-      "claude-mem"
+      "claude-mem",
+      "serena",
+      "codebase-memory-mcp"
     ],
     "tipo": "skill",
     "url": "https://github.com/Graphify-Labs/graphify"
@@ -719,7 +727,8 @@
     "relacionada_con": [
       "playwright-mcp",
       "opencli",
-      "modern-web-guidance"
+      "modern-web-guidance",
+      "mobile-mcp"
     ],
     "tipo": "mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
@@ -1101,7 +1110,8 @@
     "nombre": "OpenCLI",
     "relacionada_con": [
       "chrome-devtools-mcp",
-      "playwright-mcp"
+      "playwright-mcp",
+      "apify-mcp-server"
     ],
     "tipo": "skill",
     "url": "https://github.com/jackwener/OpenCLI"
@@ -1272,7 +1282,8 @@
       "onetake",
       "awesome-claude-video-skills",
       "claude-video-effects",
-      "cinematic-deck"
+      "cinematic-deck",
+      "explainer-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -1299,7 +1310,8 @@
       "onetake",
       "awesome-claude-video-skills",
       "claude-video-effects",
-      "cinematic-deck"
+      "cinematic-deck",
+      "explainer-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill"
@@ -1325,7 +1337,8 @@
       "onetake",
       "awesome-claude-video-skills",
       "claude-video-effects",
-      "cinematic-deck"
+      "cinematic-deck",
+      "explainer-video"
     ],
     "tipo": "plugin",
     "url": "https://github.com/bradautomates/claude-video"
@@ -1349,7 +1362,8 @@
       "ui-ux-pro-max",
       "vercel-agent-skills",
       "chrome-devtools-mcp",
-      "scrolltide-ai-studio"
+      "scrolltide-ai-studio",
+      "context7"
     ],
     "tipo": "skill",
     "url": "https://github.com/GoogleChrome/modern-web-guidance"
@@ -1569,8 +1583,8 @@
     "categoria": "productividad",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
+      "hermes": "parcial",
+      "opencode": "parcial"
     },
     "descripcion": "Suite de 5 skills para investigación académica de principio a fin: investigación profunda, redacción del paper, revisión por pares simulada, pipeline completo con controles de integridad de citas y cribado de revisiones sistemáticas, con la persona decidiendo en cada etapa. Caveats: licencia CC BY-NC 4.0 (sin uso comercial) y las verificaciones con un segundo modelo pueden requerir llaves de API aparte.",
     "ejemplo_uso": "«/ars-plan — quiero estructurar un paper sobre X» y la suite te guía con diálogo socrático antes de investigar y redactar.",
@@ -1592,8 +1606,8 @@
     "categoria": "programacion",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
+      "hermes": "parcial",
+      "opencode": "si"
     },
     "descripcion": "Revisión de código de Alibaba abierta al público: pipeline determinista + agente LLM que comenta con precisión de línea sobre diffs, PRs, commits o archivos completos, con reglas multilenguaje (NPE, concurrencia, XSS, inyección SQL). Caveats: el modo nativo usa su propio proveedor de modelo con llave aparte (no tu suscripción de Claude); el modo delegación usa el modelo de tu agente sin llave extra, y requiere Git 2.41+ y el CLI ocr.",
     "ejemplo_uso": "«Revisa los cambios de mi rama contra main con open-code-review en modo delegación» — el agente sigue su pipeline y entrega comentarios por línea.",
@@ -1617,8 +1631,8 @@
     "categoria": "programacion",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
+      "hermes": "si",
+      "opencode": "si"
     },
     "descripcion": "Ataca el 5% lento de un programa: le das el comando que se siente lento, perfila la corrida, prueba cambios en una copia privada y demuestra el tiempo ahorrado con el diff y el costo de memoria; trae CLI, servidor MCP (15 herramientas), plugin y skills. Caveats: requiere Node 24.14+ y Git, y las cargas de trabajo corren con tus permisos — úsalo solo en proyectos confiables y con datos desechables.",
     "ejemplo_uso": "«Este comando tarda demasiado: fast-anything go -- python app.py» — perfila, propone el arreglo y solo lo aplica si la mejora se demuestra.",
@@ -1640,8 +1654,8 @@
     "categoria": "programacion",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
+      "hermes": "parcial",
+      "opencode": "si"
     },
     "descripcion": "Skills + CLI 100x que dividen el trabajo en bloques pequeños, verifican cada bloque y sus uniones (verificación formal) y piden revisión de un segundo modelo antes de dar algo por listo, con capturas y reporte. Caveats: proyecto joven en beta (v0.1.x), requiere Node 22+ y Playwright, y la revisión cruzada necesita acceso a un segundo modelo; no es para arreglos de una línea.",
     "ejemplo_uso": "«/100x-setup» una vez, y luego «/100x construye esta función» — trabaja por bloques verificados y no reporta listo sin pasar las comprobaciones.",
@@ -1665,8 +1679,8 @@
     "categoria": "diseno",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
+      "hermes": "parcial",
+      "opencode": "si"
     },
     "descripcion": "Skill creativa que obliga al modelo a nombrar su primera opción, la más promedio, y alejarse de ella por una razón sacada del proyecto: nombres, ideas, logos, pósteres y UI menos genéricos, con scripts para semillas, registro de movimientos y revisión de SVG. Caveat: los scripts piden Python 3 y dependencias extra (numpy, Pillow, rsvg-convert o cairosvg) para revisar los SVG.",
     "ejemplo_uso": "«Diseña un póster SVG para un festival de música» — la skill descarta la opción obvia y propone una dirección con motivo propio.",
@@ -1692,8 +1706,8 @@
     "categoria": "diseno",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
+      "hermes": "parcial",
+      "opencode": "si"
     },
     "descripcion": "Skill gratuita para webs que se mueven al hacer scroll (películas de scroll, parallax por capas, trazos que se dibujan solos), partiendo del código real de 9 builds de Scrolltide y verificando con capturas en escritorio y teléfono a lo largo de todo el scroll. Caveats: la librería completa (370+ plantillas y su MCP) es de pago; los builds gratuitos sirven para tus webs y las de clientes pero no para redistribuirlos como plantillas, y las capturas piden Playwright.",
     "ejemplo_uso": "«Haz una landing para un relojero donde el scroll acerque la cámara del taller al movimiento del reloj» — elige un build, lo adapta y lo verifica en cada punto del scroll.",
@@ -1718,8 +1732,8 @@
     "categoria": "programacion",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
+      "hermes": "parcial",
+      "opencode": "parcial"
     },
     "descripcion": "Marketplace de 23 plugins (199 skills, 134 comandos, 57 agentes): hooks que fuerzan TDD, flujos de git y PR, desarrollo guiado por especificación, revisión de código, documentación y detección de slop, ciclo de vida del proyecto y delegación multi-LLM; se instala solo lo que necesites. Caveats: requiere Claude Code 2.1.16+ y Python 3.9+ para los hooks; los plugins pueden leer o editar tu repo, correr comandos y llamar servicios externos (algunas funciones de red vienen activas por defecto) — revisa cada plugin antes de instalarlo.",
     "ejemplo_uso": "«/attune:mission» para llevar una función de idea a especificación, plan y ejecución, y «/full-review» antes de empujar el PR.",
@@ -1735,5 +1749,141 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/athola/claude-night-market"
+  },
+  {
+    "agregado": "2026-12-15",
+    "autor": "upstash",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Documentación actualizada de librerías para el agente: en vez de depender de la memoria del modelo, busca la doc vigente de la librería y versión que usas. Caveat: el setup autentica con OAuth y genera una llave de API; la doc viene de su servicio externo.",
+    "ejemplo_uso": "Pídele código con una librería y di «usa context7» para que consulte su documentación actual antes de responder.",
+    "estrellas": 66446,
+    "id": "context7",
+    "instalacion": "npx ctx7 setup --claude",
+    "nombre": "Context7",
+    "relacionada_con": [
+      "modern-web-guidance"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/upstash/context7"
+  },
+  {
+    "agregado": "2026-12-15",
+    "autor": "oraios",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Toolkit MCP de código semántico: busca símbolos, referencias y edita por estructura (como un IDE para el agente) en vez de leer archivos enteros. Caveat: se instala con uv y el propio repo advierte no instalarlo desde marketplaces MCP/plugin porque traen comandos viejos.",
+    "ejemplo_uso": "Conéctalo a Claude Code y pídele que encuentre dónde se usa una función y la refactorice sin romper referencias.",
+    "estrellas": 32259,
+    "id": "serena",
+    "instalacion": "uv tool install -p 3.13 serena-agent",
+    "nombre": "Serena",
+    "relacionada_con": [
+      "graphify",
+      "codebase-memory-mcp"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/oraios/serena"
+  },
+  {
+    "agregado": "2026-12-15",
+    "autor": "DeusData",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Inteligencia de código local y persistente: indexa código, docs e infraestructura en un grafo consultable con 17 herramientas MCP. Caveat: el instalador recomendado es un script curl | bash — revísalo antes de correrlo; el análisis y el grafo corren en tu máquina.",
+    "ejemplo_uso": "Instálalo, indexa tu proyecto y pregunta qué módulos dependen de un servicio antes de cambiarlo.",
+    "estrellas": 50039,
+    "id": "codebase-memory-mcp",
+    "instalacion": "curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash",
+    "nombre": "Codebase Memory MCP",
+    "relacionada_con": [
+      "graphify",
+      "claude-mem",
+      "serena"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/DeusData/codebase-memory-mcp"
+  },
+  {
+    "agregado": "2026-12-15",
+    "autor": "apify",
+    "categoria": "datos",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Extracción de datos web vía los Actors de Apify: redes sociales, buscadores, mapas y e-commerce sin montar un scraper por sitio. Caveat: requiere cuenta de Apify y los Actors pueden costar créditos según su precio.",
+    "ejemplo_uso": "Pídele que busque un Actor para un sitio, revise su precio y traiga los datos en formato estructurado.",
+    "estrellas": 20932,
+    "id": "apify-mcp-server",
+    "instalacion": "claude mcp add apify \"https://mcp.apify.com\" -t http",
+    "nombre": "Apify MCP Server",
+    "relacionada_con": [
+      "last30days-skill",
+      "opencli"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/apify/apify-mcp-server"
+  },
+  {
+    "agregado": "2026-12-15",
+    "autor": "mobile-next",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Control de apps iOS y Android desde el agente: toques, gestos, instalar/abrir apps y grabación en simuladores, emuladores y dispositivos reales. Caveat: necesitas el simulador/emulador o dispositivo configurado (Xcode en Mac para iOS).",
+    "ejemplo_uso": "Pídele que abra tu app en el emulador, recorra el flujo de login y reporte dónde se rompe.",
+    "estrellas": 11358,
+    "id": "mobile-mcp",
+    "instalacion": "claude mcp add mobile-mcp -- npx -y @mobilenext/mobile-mcp@latest",
+    "nombre": "Mobile MCP",
+    "relacionada_con": [
+      "playwright-mcp",
+      "chrome-devtools-mcp"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/mobile-next/mobile-mcp"
+  },
+  {
+    "agregado": "2026-12-15",
+    "autor": "doorlessai",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Recrea estilos visuales de canales virales de YouTube (Vox, Kurzgesagt, 3Blue1Brown y 100+ más) en Three.js y Canvas puro, sin costo de video con IA. Caveat: repo nuevo (6 dic 2026); imitar el estilo de un canal no da derechos sobre su marca o contenido.",
+    "ejemplo_uso": "Pídele un explicador de 60 segundos estilo pizarra animada sobre un tema y que lo renderice en código.",
+    "estrellas": 1390,
+    "id": "explainer-video",
+    "instalacion": "npx skills add doorlessai/explainer-video",
+    "nombre": "Explainer Video",
+    "relacionada_con": [
+      "hyperframes",
+      "remotion-skills",
+      "ffmpeg-skill",
+      "claude-video",
+      "onetake",
+      "awesome-claude-video-skills"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/doorlessai/explainer-video"
   }
 ]
