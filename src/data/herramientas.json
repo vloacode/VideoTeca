@@ -27,7 +27,10 @@
       "khazix-skills",
       "open-code-review",
       "100x-engineer-skill",
-      "claude-night-market"
+      "claude-night-market",
+      "gstack",
+      "bmad-method",
+      "harness"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
@@ -82,7 +85,8 @@
       "unslop",
       "icon-design",
       "antialgorithm",
-      "scrolltide-ai-studio"
+      "scrolltide-ai-studio",
+      "design-extract"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -114,7 +118,9 @@
       "unslop",
       "icon-design",
       "antialgorithm",
-      "scrolltide-ai-studio"
+      "scrolltide-ai-studio",
+      "design-extract",
+      "world-taste"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill"
@@ -205,7 +211,9 @@
       "astryx",
       "unslop",
       "icon-design",
-      "mobile-mcp"
+      "mobile-mcp",
+      "gstack",
+      "world-taste"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -551,7 +559,8 @@
       "claude-video",
       "claude-video-effects",
       "cinematic-deck",
-      "explainer-video"
+      "explainer-video",
+      "brag"
     ],
     "tipo": "skill",
     "url": "https://github.com/remotion-dev/skills"
@@ -574,7 +583,9 @@
     "relacionada_con": [
       "superpowers",
       "compound-engineering",
-      "claude-night-market"
+      "claude-night-market",
+      "gstack",
+      "harness"
     ],
     "tipo": "plugin",
     "url": "https://github.com/affaan-m/ECC"
@@ -619,7 +630,8 @@
     "relacionada_con": [
       "claude-mem",
       "serena",
-      "codebase-memory-mcp"
+      "codebase-memory-mcp",
+      "understand-anything"
     ],
     "tipo": "skill",
     "url": "https://github.com/Graphify-Labs/graphify"
@@ -651,7 +663,8 @@
       "unslop",
       "icon-design",
       "antialgorithm",
-      "scrolltide-ai-studio"
+      "scrolltide-ai-studio",
+      "design-extract"
     ],
     "tipo": "skill",
     "url": "https://github.com/pbakaus/impeccable"
@@ -704,7 +717,8 @@
       "unslop",
       "icon-design",
       "antialgorithm",
-      "scrolltide-ai-studio"
+      "scrolltide-ai-studio",
+      "design-extract"
     ],
     "tipo": "skill",
     "url": "https://github.com/nutlope/hallmark"
@@ -799,7 +813,9 @@
       "addyosmani-agent-skills",
       "open-code-review",
       "100x-engineer-skill",
-      "claude-night-market"
+      "claude-night-market",
+      "gstack",
+      "bmad-method"
     ],
     "tipo": "plugin",
     "url": "https://github.com/EveryInc/compound-engineering-plugin"
@@ -888,7 +904,8 @@
     "nombre": "REA — Reverse Engineer Anything",
     "relacionada_con": [
       "claude-bughunter",
-      "artex-cc"
+      "artex-cc",
+      "universal-modder"
     ],
     "tipo": "mcp",
     "url": "https://github.com/morluto/rea"
@@ -1042,7 +1059,8 @@
     "relacionada_con": [
       "superpowers",
       "claude-mem",
-      "planning-with-files"
+      "planning-with-files",
+      "bmad-method"
     ],
     "tipo": "skill",
     "url": "https://github.com/RinDig/icm-architect"
@@ -1065,7 +1083,8 @@
     "relacionada_con": [
       "diagram-design",
       "anatomy",
-      "stitch-skills"
+      "stitch-skills",
+      "understand-anything"
     ],
     "tipo": "skill",
     "url": "https://github.com/tt-a1i/archify"
@@ -1141,7 +1160,8 @@
       "stitch-skills",
       "playwright-mcp",
       "unslop",
-      "icon-design"
+      "icon-design",
+      "design-extract"
     ],
     "tipo": "plugin",
     "url": "https://github.com/meta/astryx"
@@ -1256,7 +1276,8 @@
       "hindsight",
       "elephant-goldfish-model",
       "khazix-skills",
-      "academic-research-skills"
+      "academic-research-skills",
+      "bmad-method"
     ],
     "tipo": "skill",
     "url": "https://github.com/OthmanAdi/planning-with-files"
@@ -1283,7 +1304,8 @@
       "awesome-claude-video-skills",
       "claude-video-effects",
       "cinematic-deck",
-      "explainer-video"
+      "explainer-video",
+      "brag"
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -1311,7 +1333,9 @@
       "awesome-claude-video-skills",
       "claude-video-effects",
       "cinematic-deck",
-      "explainer-video"
+      "explainer-video",
+      "brag",
+      "universal-modder"
     ],
     "tipo": "skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill"
@@ -1417,7 +1441,8 @@
       "astryx",
       "playwright-mcp",
       "icon-design",
-      "antialgorithm"
+      "antialgorithm",
+      "design-extract"
     ],
     "tipo": "plugin",
     "url": "https://github.com/heydamir/unslop"
@@ -1620,7 +1645,8 @@
       "compound-engineering",
       "security-audit-skill",
       "100x-engineer-skill",
-      "fast-anything"
+      "fast-anything",
+      "gstack"
     ],
     "tipo": "skill",
     "url": "https://github.com/alibaba/open-code-review"
@@ -1721,7 +1747,8 @@
       "impeccable",
       "hallmark",
       "modern-web-guidance",
-      "antialgorithm"
+      "antialgorithm",
+      "world-taste"
     ],
     "tipo": "skill",
     "url": "https://github.com/scrolltide/ai-studio-skill"
@@ -1745,7 +1772,8 @@
       "superpowers",
       "compound-engineering",
       "claudest",
-      "ecc"
+      "ecc",
+      "harness"
     ],
     "tipo": "plugin",
     "url": "https://github.com/athola/claude-night-market"
@@ -1788,7 +1816,8 @@
     "nombre": "Serena",
     "relacionada_con": [
       "graphify",
-      "codebase-memory-mcp"
+      "codebase-memory-mcp",
+      "understand-anything"
     ],
     "tipo": "mcp",
     "url": "https://github.com/oraios/serena"
@@ -1811,7 +1840,8 @@
     "relacionada_con": [
       "graphify",
       "claude-mem",
-      "serena"
+      "serena",
+      "understand-anything"
     ],
     "tipo": "mcp",
     "url": "https://github.com/DeusData/codebase-memory-mcp"
@@ -1881,9 +1911,222 @@
       "ffmpeg-skill",
       "claude-video",
       "onetake",
-      "awesome-claude-video-skills"
+      "awesome-claude-video-skills",
+      "brag"
     ],
     "tipo": "skill",
     "url": "https://github.com/doorlessai/explainer-video"
+  },
+  {
+    "agregado": "2026-12-16",
+    "autor": "garrytan",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Equipo de ingeniería virtual para Claude Code: /office-hours cuestiona la idea, /review busca bugs de producción, /qa prueba en un navegador real, un guard frena comandos destructivos y /gstack-ship abre el PR con la evidencia de lo revisado. Caveat: requiere Git y Bun 1.4.2+ (Node en Windows), instala hooks y herramientas compiladas, y el panel de revisión cuesta ~2.4x una lectura simple según sus propias mediciones de noviembre (los defaults de diciembre aún no se re-midieron).",
+    "ejemplo_uso": "En un diff local corre /review; antes de abrir el PR, /qa con la URL de staging y /gstack-ship.",
+    "estrellas": 144298,
+    "id": "gstack",
+    "instalacion": "/plugin marketplace add garrytan/gstack && /plugin install gstack@gstack (luego /gstack:gstack-setup)",
+    "nombre": "gstack",
+    "relacionada_con": [
+      "superpowers",
+      "ecc",
+      "compound-engineering",
+      "open-code-review",
+      "playwright-mcp"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/garrytan/gstack"
+  },
+  {
+    "agregado": "2026-12-16",
+    "autor": "KnowifyLab",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Convierte un codebase, una base de conocimiento o docs en un grafo de conocimiento interactivo: cada archivo, función y dependencia como nodo explorable, con tours guiados, búsqueda difusa e impacto de un diff. Caveat: el primer /understand analiza todo el proyecto y puede consumir muchos tokens en repos grandes (después es incremental); el contenido localizado no incluye español todavía.",
+    "ejemplo_uso": "Corre /understand en un repo nuevo y luego /understand-chat ¿cómo funciona el flujo de pagos?",
+    "estrellas": 96634,
+    "id": "understand-anything",
+    "instalacion": "/plugin marketplace add KnowifyLab/Understand-Anything && /plugin install understand-anything",
+    "nombre": "Understand Anything",
+    "relacionada_con": [
+      "graphify",
+      "codebase-memory-mcp",
+      "serena",
+      "archify"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/KnowifyLab/Understand-Anything"
+  },
+  {
+    "agregado": "2026-12-16",
+    "autor": "career-ops-hq",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Agente de búsqueda de empleo que corre local en Claude Code: verifica si la oferta sigue abierta, la puntúa 1-5 contra tu CV real, adapta el CV (ATS) y la carta, prepara entrevistas y lleva el tracker; tú presionas Submit, nunca aplica por ti. Caveat: tu CV va al proveedor de IA que elijas, requiere Node.js y Playwright/Chromium para los PDF, y el mapa compartido de empresas es opt-in (solo envía tus filtros, nunca el CV).",
+    "ejemplo_uso": "Pega el enlace de una oferta y pide la evaluación completa con CV adaptado y entrada en el tracker.",
+    "estrellas": 88895,
+    "id": "career-ops",
+    "instalacion": "npx @santifer/career-ops init (crea la carpeta del proyecto; luego cd career-ops && claude)",
+    "nombre": "career-ops",
+    "relacionada_con": [],
+    "tipo": "plugin",
+    "url": "https://github.com/career-ops-hq/career-ops"
+  },
+  {
+    "agregado": "2026-12-16",
+    "autor": "bmad-code-org",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Método ágil de desarrollo con agentes especialistas (analista, PM, UX, arquitecto, dev) como skills: decisiones explícitas, contexto que se hereda entre sesiones y proceso que se ajusta al tamaño del trabajo, de un prototipo de fin de semana a un sistema con años encima. Caveat: requiere uv, Node.js 22+ y Git; si vienes de la v6.12, respalda _bmad/ antes de subir a v7.",
+    "ejemplo_uso": "Instálalo en tu proyecto, pide al agente bmad que corra bmad setup y luego describe la funcionalidad que quieres construir.",
+    "estrellas": 56834,
+    "id": "bmad-method",
+    "instalacion": "npx bmad-method install -m method -t claude-code -y",
+    "nombre": "BMad Method",
+    "relacionada_con": [
+      "superpowers",
+      "compound-engineering",
+      "planning-with-files",
+      "icm-architect",
+      "harness"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/bmad-code-org/BMAD-METHOD"
+  },
+  {
+    "agregado": "2026-12-16",
+    "autor": "latent-spaces",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Convierte el proyecto que acabas de crear en un video corto de lanzamiento listo para compartir: lee el código, planea el concepto y el storyboard, y le pasa el brief a Hyperframes para renderizar brag.mp4 con música y texto para publicar. Caveat: requiere Node.js 22+, FFmpeg y el CLI/skills de Hyperframes; revisa el render final antes de publicarlo para que no se cuele ningún secreto o URL interna.",
+    "ejemplo_uso": "Dentro de tu proyecto pide /brag --tone polished --format vertical para un video de lanzamiento vertical.",
+    "estrellas": 24315,
+    "id": "brag",
+    "instalacion": "npx skills add https://github.com/latent-spaces/brag --skill brag",
+    "nombre": "/brag",
+    "relacionada_con": [
+      "hyperframes",
+      "remotion-skills",
+      "ffmpeg-skill",
+      "explainer-video"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/latent-spaces/brag"
+  },
+  {
+    "agregado": "2026-12-16",
+    "autor": "rehan-remade",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Skills, CLI y MCP de fal para que Claude Code modifique casi cualquier juego de PC que tengas: reconoce el motor, lee el código real, genera arte/3D/audio, prueba dentro del juego y deja notas para el próximo agente. Caveat: los assets usan fal (llave de API de pago), solo juegos propios y offline — se niega a anti-cheat, trampas multijugador y bypass de DRM — y pide Git, Python 3.10+ y ffmpeg.",
+    "ejemplo_uso": "Pídele: moddea Terraria, agrega un lanzamisiles teledirigido y genera los sprites con fal.",
+    "estrellas": 10199,
+    "id": "universal-modder",
+    "instalacion": "/plugin marketplace add rehan-remade/universal-modder && /plugin install universal-modder@universal-modder",
+    "nombre": "Universal Modder",
+    "relacionada_con": [
+      "rea",
+      "ffmpeg-skill"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/rehan-remade/universal-modder"
+  },
+  {
+    "agregado": "2026-12-16",
+    "autor": "revfactory",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Meta-skill que diseña equipos de agentes para tu dominio: con una frase genera las definiciones de agentes en .claude/agents/, las skills que usan en .claude/skills/ y la orquestación, con verificación trazable y /harness:evolve para retrospectivas. Caveat: depende del runtime multi-agente de Claude Code (workflows y subagentes según la sesión) y la mejora +60% que cita es de la v1, medida por el autor en 15 tareas.",
+    "ejemplo_uso": "Pide build a harness for this project y deja que diseñe el equipo; después /harness:evolve para ajustarlo.",
+    "estrellas": 9467,
+    "id": "harness",
+    "instalacion": "/plugin marketplace add revfactory/harness && /plugin install harness@harness-marketplace",
+    "nombre": "Harness",
+    "relacionada_con": [
+      "superpowers",
+      "ecc",
+      "bmad-method",
+      "claude-night-market"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/revfactory/harness"
+  },
+  {
+    "agregado": "2026-12-16",
+    "autor": "Manavarya09",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Extrae el sistema de diseño completo de cualquier web en vivo (colores, tipografía, espaciado, radios, sombras, movimiento, componentes) y lo entrega como tokens DTCG, tema Tailwind/shadcn, variables de Figma y servidor MCP para que el agente construya en marca y no en genérico. Caveat: requiere Node.js 20+ y un navegador headless (Playwright); extrae solo sitios que tengas derecho a analizar y el modo --smart usa llaves de servicios de pago opcionales.",
+    "ejemplo_uso": "Extrae el sistema de diseño de un sitio de referencia y pide los tokens en Tailwind para tu proyecto.",
+    "estrellas": 5333,
+    "id": "design-extract",
+    "instalacion": "claude mcp add designlang -- npx -y designlang mcp",
+    "nombre": "Design Extract (designlang)",
+    "relacionada_con": [
+      "ui-ux-pro-max",
+      "taste-skill",
+      "impeccable",
+      "hallmark",
+      "astryx",
+      "unslop"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/Manavarya09/design-extract"
+  },
+  {
+    "agregado": "2026-12-16",
+    "autor": "StarKnightt",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Dirección de arte para mundos 3D en el navegador (three.js, react-three-fiber, WebGPU): declara la escena y la toma memorable, elige entre 20 direcciones con números reales de sol, niebla y paleta, junta fotos de referencia y verifica con capturas en un navegador real hasta que deje de parecer demo técnica. Caveat: la verificación en navegador necesita Playwright en tu proyecto y las fotos de referencia (Wikimedia Commons) llevan crédito y no se publican con el build.",
+    "ejemplo_uso": "Pide un valle de pinos con niebla al amanecer, caminable y a nivel del suelo, con un río.",
+    "estrellas": 401,
+    "id": "world-taste",
+    "instalacion": "npx skills add StarKnightt/world-taste",
+    "nombre": "world-taste",
+    "relacionada_con": [
+      "taste-skill",
+      "scrolltide-ai-studio",
+      "playwright-mcp"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/StarKnightt/world-taste"
   }
 ]
