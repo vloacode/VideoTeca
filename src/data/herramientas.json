@@ -30,7 +30,8 @@
       "claude-night-market",
       "gstack",
       "bmad-method",
-      "harness"
+      "harness",
+      "aris-auto-research"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
@@ -213,7 +214,8 @@
       "icon-design",
       "mobile-mcp",
       "gstack",
-      "world-taste"
+      "world-taste",
+      "terminal-browser"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -311,7 +313,8 @@
       "rea",
       "skillspector",
       "security-audit-skill",
-      "artex-cc"
+      "artex-cc",
+      "openosint"
     ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter"
@@ -560,7 +563,8 @@
       "claude-video-effects",
       "cinematic-deck",
       "explainer-video",
-      "brag"
+      "brag",
+      "blender-anything"
     ],
     "tipo": "skill",
     "url": "https://github.com/remotion-dev/skills"
@@ -742,7 +746,8 @@
       "playwright-mcp",
       "opencli",
       "modern-web-guidance",
-      "mobile-mcp"
+      "mobile-mcp",
+      "terminal-browser"
     ],
     "tipo": "mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
@@ -1130,7 +1135,8 @@
     "relacionada_con": [
       "chrome-devtools-mcp",
       "playwright-mcp",
-      "apify-mcp-server"
+      "apify-mcp-server",
+      "terminal-browser"
     ],
     "tipo": "skill",
     "url": "https://github.com/jackwener/OpenCLI"
@@ -1227,7 +1233,8 @@
       "skillspector",
       "claude-bughunter",
       "artex-cc",
-      "open-code-review"
+      "open-code-review",
+      "openosint"
     ],
     "tipo": "skill",
     "url": "https://github.com/cloudflare/security-audit-skill"
@@ -1277,7 +1284,8 @@
       "elephant-goldfish-model",
       "khazix-skills",
       "academic-research-skills",
-      "bmad-method"
+      "bmad-method",
+      "aris-auto-research"
     ],
     "tipo": "skill",
     "url": "https://github.com/OthmanAdi/planning-with-files"
@@ -1305,7 +1313,9 @@
       "claude-video-effects",
       "cinematic-deck",
       "explainer-video",
-      "brag"
+      "brag",
+      "clipy",
+      "blender-anything"
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -1335,7 +1345,8 @@
       "cinematic-deck",
       "explainer-video",
       "brag",
-      "universal-modder"
+      "universal-modder",
+      "clipy"
     ],
     "tipo": "skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill"
@@ -1362,7 +1373,8 @@
       "awesome-claude-video-skills",
       "claude-video-effects",
       "cinematic-deck",
-      "explainer-video"
+      "explainer-video",
+      "clipy"
     ],
     "tipo": "plugin",
     "url": "https://github.com/bradautomates/claude-video"
@@ -1466,7 +1478,8 @@
       "claude-bughunter",
       "skillspector",
       "security-audit-skill",
-      "rea"
+      "rea",
+      "openosint"
     ],
     "tipo": "mcp",
     "url": "https://github.com/SREsAreHumanToo/ARTEX-CC"
@@ -1620,7 +1633,8 @@
     "relacionada_con": [
       "planning-with-files",
       "humanizer",
-      "last30days-skill"
+      "last30days-skill",
+      "aris-auto-research"
     ],
     "tipo": "plugin",
     "url": "https://github.com/Imbad0202/academic-research-skills"
@@ -1794,7 +1808,8 @@
     "instalacion": "npx ctx7 setup --claude",
     "nombre": "Context7",
     "relacionada_con": [
-      "modern-web-guidance"
+      "modern-web-guidance",
+      "pg-aiguide"
     ],
     "tipo": "mcp",
     "url": "https://github.com/upstash/context7"
@@ -1817,7 +1832,8 @@
     "relacionada_con": [
       "graphify",
       "codebase-memory-mcp",
-      "understand-anything"
+      "understand-anything",
+      "pg-aiguide"
     ],
     "tipo": "mcp",
     "url": "https://github.com/oraios/serena"
@@ -1841,7 +1857,8 @@
       "graphify",
       "claude-mem",
       "serena",
-      "understand-anything"
+      "understand-anything",
+      "pg-aiguide"
     ],
     "tipo": "mcp",
     "url": "https://github.com/DeusData/codebase-memory-mcp"
@@ -1912,7 +1929,8 @@
       "claude-video",
       "onetake",
       "awesome-claude-video-skills",
-      "brag"
+      "brag",
+      "blender-anything"
     ],
     "tipo": "skill",
     "url": "https://github.com/doorlessai/explainer-video"
@@ -2128,5 +2146,143 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/StarKnightt/world-taste"
+  },
+  {
+    "agregado": "2026-12-17",
+    "autor": "wanshuiyin",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Skills en Markdown para investigación autónoma de ML mientras duermes: descubrimiento de ideas, experimentos, revisión cruzada entre modelos y redacción de papers, sin framework ni base de datos. Ojo: el revisor por defecto es Codex (cuenta de ChatGPT aparte) y los bucles autónomos pueden gastar mucho uso; pensado para investigación, no para código de producto.",
+    "ejemplo_uso": "Pídele /idea-discovery con tu tema y deja que proponga ideas, las revise con el otro modelo y arme el plan de experimentos.",
+    "estrellas": 21001,
+    "id": "aris-auto-research",
+    "instalacion": "claude plugin marketplace add wanshuiyin/Auto-claude-code-research-in-sleep && claude plugin install aris@aris (luego /aris:setup una vez)",
+    "nombre": "ARIS (Auto-Research-In-Sleep)",
+    "relacionada_con": [
+      "academic-research-skills",
+      "planning-with-files",
+      "superpowers"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
+  },
+  {
+    "agregado": "2026-12-17",
+    "autor": "zenbu-labs",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "no",
+      "opencode": "no"
+    },
+    "descripcion": "Un navegador real (Chromium) dentro de la terminal, en un panel junto al agente: el agente puede abrir y manejar páginas web sin salir de Claude Code, y sirve para previsualizar planes HTML o sitios remotos por SSH. Ojo: el plugin es experimental, exige terminal con protocolo gráfico kitty (Ghostty, kitty, iTerm2…) y activar CLAUDE_CODE_ENABLE_FUNCTION_HOOKS; en Windows solo vía WSL.",
+    "ejemplo_uso": "Dentro de Claude Code escribe /browser y pide que abra tu app local en el panel de al lado para revisarla contigo.",
+    "estrellas": 5423,
+    "id": "terminal-browser",
+    "instalacion": "brew install terminal-browser (o curl -fsSL https://terminal-browser.sh/install | bash); luego claude plugin marketplace add zenbu-labs/terminal-browser && claude plugin install terminal-browser@terminal-browser",
+    "nombre": "terminal-browser",
+    "relacionada_con": [
+      "chrome-devtools-mcp",
+      "playwright-mcp",
+      "opencli"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/zenbu-labs/terminal-browser"
+  },
+  {
+    "agregado": "2026-12-17",
+    "autor": "clipy-recorder",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Grabador de pantalla open source pensado para agentes: grabas tu pantalla hablando y Claude recibe transcripción, momentos clave y capturas; su plugin /watch también deja que Claude vea videos de YouTube, Loom o X con timestamps, sin cuenta. Ojo: la parte de grabación usa la app de escritorio (macOS/Windows) y los enlaces compartidos pasan por su servicio si los subes; lo local se transcribe en tu máquina.",
+    "ejemplo_uso": "Graba el bug hablando, pulsa Stop and send y Claude recibe lo que dijiste con las capturas para arreglarlo.",
+    "estrellas": 4006,
+    "id": "clipy",
+    "instalacion": "/plugin marketplace add clipy-recorder/clipy y luego /plugin install watch@clipy (y clipy-record@clipy para grabar tu pantalla)",
+    "nombre": "Clipy",
+    "relacionada_con": [
+      "claude-video",
+      "ffmpeg-skill",
+      "hyperframes"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/clipy-recorder/clipy"
+  },
+  {
+    "agregado": "2026-12-17",
+    "autor": "OpenOSINT",
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Agente OSINT open source con 21 herramientas de fuentes públicas (dominios, correo, exposición, huella digital) detrás de un servidor MCP y un plugin de Claude Code; pasivo por defecto y sin llaves para empezar. Ojo: es para investigación y seguridad autorizada; algunas comprobaciones tocan el objetivo y los resultados en vivo opcionales envían la consulta a Bright Data.",
+    "ejemplo_uso": "Pídele que revise la exposición pública de tu dominio y te dé el informe con fuente en cada afirmación.",
+    "estrellas": 2106,
+    "id": "openosint",
+    "instalacion": "claude mcp add openosint -- uvx --from openosint openosint-mcp (o /plugin marketplace add OpenOSINT/OpenOSINT y /plugin install openosint@openosint)",
+    "nombre": "OpenOSINT",
+    "relacionada_con": [
+      "claude-bughunter",
+      "artex-cc",
+      "security-audit-skill"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/OpenOSINT/OpenOSINT"
+  },
+  {
+    "agregado": "2026-12-17",
+    "autor": "timescale",
+    "categoria": "datos",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Servidor MCP público y skills de PostgreSQL de Timescale: búsqueda semántica en el manual oficial (por versión) y buenas prácticas para que el agente genere esquemas con constraints, índices y patrones modernos. Ojo: el MCP es un servicio remoto de Tiger Data (tus consultas de documentación salen a su servidor); las skills solas funcionan sin él.",
+    "ejemplo_uso": "Pídele el esquema de tu app y revisa que use tipos y constraints actuales de tu versión de Postgres.",
+    "estrellas": 1897,
+    "id": "pg-aiguide",
+    "instalacion": "npx skills add timescale/pg-aiguide --skill postgres; MCP: claude mcp add --transport http pg-aiguide https://mcp.tigerdata.com/docs",
+    "nombre": "pg-aiguide (Timescale)",
+    "relacionada_con": [
+      "context7",
+      "serena",
+      "codebase-memory-mcp"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/timescale/pg-aiguide"
+  },
+  {
+    "agregado": "2026-12-17",
+    "autor": "TiElixir",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Skill nueva (creada el 16 dic) que reconstruye un lugar real en Blender a tamaño real desde un video del teléfono: resuelve la cámara, mide la escena, iguala la luz y etiqueta qué midió y qué adivinó, con error en centímetros. Ojo: requiere Blender 5, ffmpeg y Python 3.10+ con numpy/scipy/pillow; sin una medida conocida la escala es solo relativa y el agente ve los fotogramas que analiza.",
+    "ejemplo_uso": "Dale el video de tu cuarto y dile «las losas miden 60 cm» para que lo reconstruya en Blender a escala.",
+    "estrellas": 459,
+    "id": "blender-anything",
+    "instalacion": "/plugin marketplace add TiElixir/blender-anything y /plugin install blender-anything@blender-anything; además pip install numpy scipy pillow",
+    "nombre": "blender-anything",
+    "relacionada_con": [
+      "hyperframes",
+      "remotion-skills",
+      "explainer-video"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/TiElixir/blender-anything"
   }
 ]
