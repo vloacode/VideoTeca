@@ -215,7 +215,8 @@
       "mobile-mcp",
       "gstack",
       "world-taste",
-      "terminal-browser"
+      "terminal-browser",
+      "reanimate"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -289,7 +290,8 @@
       "archify",
       "astryx",
       "unslop",
-      "icon-design"
+      "icon-design",
+      "teardown"
     ],
     "tipo": "skill",
     "url": "https://github.com/cathrynlavery/diagram-design"
@@ -459,7 +461,9 @@
       "claude-video",
       "claude-video-effects",
       "cinematic-deck",
-      "explainer-video"
+      "explainer-video",
+      "cinetic",
+      "rea-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
@@ -564,7 +568,9 @@
       "cinematic-deck",
       "explainer-video",
       "brag",
-      "blender-anything"
+      "blender-anything",
+      "cinetic",
+      "rea-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/remotion-dev/skills"
@@ -635,7 +641,8 @@
       "claude-mem",
       "serena",
       "codebase-memory-mcp",
-      "understand-anything"
+      "understand-anything",
+      "atlas"
     ],
     "tipo": "skill",
     "url": "https://github.com/Graphify-Labs/graphify"
@@ -1089,7 +1096,8 @@
       "diagram-design",
       "anatomy",
       "stitch-skills",
-      "understand-anything"
+      "understand-anything",
+      "atlas"
     ],
     "tipo": "skill",
     "url": "https://github.com/tt-a1i/archify"
@@ -1315,7 +1323,10 @@
       "explainer-video",
       "brag",
       "clipy",
-      "blender-anything"
+      "blender-anything",
+      "cinetic",
+      "rea-video",
+      "teardown"
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -1346,7 +1357,8 @@
       "explainer-video",
       "brag",
       "universal-modder",
-      "clipy"
+      "clipy",
+      "rea-video"
     ],
     "tipo": "skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill"
@@ -1374,7 +1386,8 @@
       "claude-video-effects",
       "cinematic-deck",
       "explainer-video",
-      "clipy"
+      "clipy",
+      "rea-video"
     ],
     "tipo": "plugin",
     "url": "https://github.com/bradautomates/claude-video"
@@ -1547,7 +1560,8 @@
       "claude-video",
       "onetake",
       "awesome-claude-video-skills",
-      "cinematic-deck"
+      "cinematic-deck",
+      "pixelfx"
     ],
     "tipo": "skill",
     "url": "https://github.com/Vibha-Ramprakash/claude-video-effects"
@@ -1578,7 +1592,8 @@
       "astryx",
       "unslop",
       "playwright-mcp",
-      "antialgorithm"
+      "antialgorithm",
+      "pixelfx"
     ],
     "tipo": "skill",
     "url": "https://github.com/Jaksenc/icon-design"
@@ -1610,7 +1625,8 @@
       "hyperframes",
       "ffmpeg-skill",
       "claude-video",
-      "claude-video-effects"
+      "claude-video-effects",
+      "teardown"
     ],
     "tipo": "plugin",
     "url": "https://github.com/romanticamaj/cinematic-deck"
@@ -1762,7 +1778,8 @@
       "hallmark",
       "modern-web-guidance",
       "antialgorithm",
-      "world-taste"
+      "world-taste",
+      "reanimate"
     ],
     "tipo": "skill",
     "url": "https://github.com/scrolltide/ai-studio-skill"
@@ -1858,7 +1875,8 @@
       "claude-mem",
       "serena",
       "understand-anything",
-      "pg-aiguide"
+      "pg-aiguide",
+      "atlas"
     ],
     "tipo": "mcp",
     "url": "https://github.com/DeusData/codebase-memory-mcp"
@@ -1930,7 +1948,10 @@
       "onetake",
       "awesome-claude-video-skills",
       "brag",
-      "blender-anything"
+      "blender-anything",
+      "cinetic",
+      "rea-video",
+      "teardown"
     ],
     "tipo": "skill",
     "url": "https://github.com/doorlessai/explainer-video"
@@ -1979,7 +2000,8 @@
       "graphify",
       "codebase-memory-mcp",
       "serena",
-      "archify"
+      "archify",
+      "atlas"
     ],
     "tipo": "plugin",
     "url": "https://github.com/KnowifyLab/Understand-Anything"
@@ -2047,7 +2069,8 @@
       "hyperframes",
       "remotion-skills",
       "ffmpeg-skill",
-      "explainer-video"
+      "explainer-video",
+      "cinetic"
     ],
     "tipo": "skill",
     "url": "https://github.com/latent-spaces/brag"
@@ -2069,7 +2092,8 @@
     "nombre": "Universal Modder",
     "relacionada_con": [
       "rea",
-      "ffmpeg-skill"
+      "ffmpeg-skill",
+      "pixelfx"
     ],
     "tipo": "plugin",
     "url": "https://github.com/rehan-remade/universal-modder"
@@ -2119,7 +2143,8 @@
       "impeccable",
       "hallmark",
       "astryx",
-      "unslop"
+      "unslop",
+      "reanimate"
     ],
     "tipo": "mcp",
     "url": "https://github.com/Manavarya09/design-extract"
@@ -2142,7 +2167,8 @@
     "relacionada_con": [
       "taste-skill",
       "scrolltide-ai-studio",
-      "playwright-mcp"
+      "playwright-mcp",
+      "reanimate"
     ],
     "tipo": "skill",
     "url": "https://github.com/StarKnightt/world-taste"
@@ -2284,5 +2310,170 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/TiElixir/blender-anything"
+  },
+  {
+    "agregado": "2026-12-18",
+    "autor": "Leonxlnx",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Skill de motion design en tendencia hoy (+812★): le das un brief de lanzamiento, demo o explainer y el agente escribe el guion, anima el arte, corta al ritmo de la música y revisa la exportación; entregas la película y el código editable. Ojo: el render local usa Python 3.10+ y FFmpeg, y el set completo pide numpy/scipy/skia/opencv; el catálogo de sonidos tiene licencias propias que hay que acreditar.",
+    "ejemplo_uso": "«Usa cinetic-studio para un film de 20 segundos de mi app, con música, efectos y el código editable.»",
+    "estrellas": 3391,
+    "id": "cinetic",
+    "instalacion": "npx skills add Leonxlnx/cinetic --skill cinetic-studio (o plugin: /plugin marketplace add Leonxlnx/cinetic y /plugin install cinetic@cinetic)",
+    "nombre": "Cinetic",
+    "relacionada_con": [
+      "remotion-skills",
+      "hyperframes",
+      "brag",
+      "explainer-video",
+      "awesome-claude-video-skills"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+    "agregado": "2026-12-18",
+    "autor": "papapitufo",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Plugin nuevo (creado el 7 dic) que dibuja tu repo como cajas que se abren en el sitio: Claude agrupa el código por lo que hace y un builder añade imports, tablas, servicios e historial git; ves qué cambió por commit y qué tocó Claude en cada turno. Ojo: los hooks corren en cada sesión (fuera de un repo con atlas no leen nada) y /atlas publica una copia privada con código y prompts; usa /atlas local para no publicar nada.",
+    "ejemplo_uso": "Corre /atlas en tu repo y abre la caja del backend para ver sus tablas y qué cambió en el último commit.",
+    "estrellas": 911,
+    "id": "atlas",
+    "instalacion": "/plugin marketplace add papapitufo/atlas y /plugin install atlas@atlas",
+    "nombre": "Atlas",
+    "relacionada_con": [
+      "understand-anything",
+      "graphify",
+      "codebase-memory-mcp",
+      "archify"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/papapitufo/atlas"
+  },
+  {
+    "agregado": "2026-12-18",
+    "autor": "JuneYaooo",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Ingeniería inversa de cualquier video, toma por toma: dice si fue filmado, generado con IA o hecho con código, y cómo rehacerlo, con reporte HTML/PDF y un VIDEO.md para el agente. Ojo: necesita ffmpeg y Python 3.10+; con un modelo de visión (Gemini/Doubao, llave aparte) acierta más y genera el prompt de cada toma; los reportes salen en chino o inglés.",
+    "ejemplo_uso": "«Instala rea-video y desglosa este video: /ruta/video.mp4» para saber cómo se hizo y cómo rehacerlo.",
+    "estrellas": 20058,
+    "id": "rea-video",
+    "instalacion": "claude plugin marketplace add JuneYaooo/rea-video y claude plugin install rea-video@rea-video",
+    "nombre": "rea-video",
+    "relacionada_con": [
+      "claude-video",
+      "ffmpeg-skill",
+      "hyperframes",
+      "remotion-skills",
+      "awesome-claude-video-skills",
+      "explainer-video"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/JuneYaooo/rea-video"
+  },
+  {
+    "agregado": "2026-12-18",
+    "autor": "patch-gg",
+    "categoria": "imagenes",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "244 efectos pixel art (fuego, explosiones, magia, clima, UI…) cada uno un pedazo de código, sin imágenes, más una skill para buscar, usar, exportar sprite sheets para cualquier motor y crear efectos nuevos mirando el render. Ojo: solo 10 commits y sin releases, la API puede cambiar; la fuente Patch Pixel no está bajo la licencia MIT del resto.",
+    "ejemplo_uso": "«Añade una nova de escarcha al ultimate de mi mago y exporta fuego y explosiones como sprite sheets para Godot.»",
+    "estrellas": 13199,
+    "id": "pixelfx",
+    "instalacion": "/plugin marketplace add patch-gg/pixelfx y /plugin install pixelfx@pixelfx",
+    "nombre": "pixelfx",
+    "relacionada_con": [
+      "icon-design",
+      "universal-modder",
+      "claude-video-effects"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/patch-gg/pixelfx"
+  },
+  {
+    "agregado": "2026-12-18",
+    "autor": "elvarofficial",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Convierte cualquier máquina o mecanismo (motor, tren de aterrizaje, reloj, excavadora) en un simulador 3D en un solo HTML offline que se puede desarmar, con paneles que leen los números reales, tour automático y grabación a video 60 fps con sonido procedural. Ojo: solo 2 commits; tras instalar hay que correr npm install y playwright install chromium, y el video pide ffmpeg y Python 3.",
+    "ejemplo_uso": "«Hazme un simulador de un motor de moto de 4 tiempos que pueda desarmar.»",
+    "estrellas": 5284,
+    "id": "teardown",
+    "instalacion": "npx skills add elvarofficial/teardown -g -a claude-code; luego en la carpeta instalada: npm install && npx playwright install chromium",
+    "nombre": "Teardown",
+    "relacionada_con": [
+      "cinematic-deck",
+      "hyperframes",
+      "explainer-video",
+      "diagram-design"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/elvarofficial/teardown"
+  },
+  {
+    "agregado": "2026-12-18",
+    "autor": "NiazMorshed2007",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Ingeniería inversa de animaciones fotograma a fotograma: graba el original (web en vivo, mp4, gif o Lottie), lo reconstruye en tu stack (CSS, Framer Motion, GSAP, three.js) y filma la copia igual para comparar hasta que los números cuadran, incluido canvas/WebGL. Ojo: necesita Bun 1.1+ en macOS/Linux (Windows sin probar), la primera corrida baja ~250 MB, y lo que clones sigue siendo de su dueño: revisa que puedas usarlo.",
+    "ejemplo_uso": "/reanimate la entrada del hero de https://example.com, en components/Hero.tsx",
+    "estrellas": 4060,
+    "id": "reanimate",
+    "instalacion": "npx skills add NiazMorshed2007/reanimate -g",
+    "nombre": "reanimate",
+    "relacionada_con": [
+      "playwright-mcp",
+      "design-extract",
+      "scrolltide-ai-studio",
+      "world-taste"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/NiazMorshed2007/reanimate"
+  },
+  {
+    "agregado": "2026-12-18",
+    "autor": "czlonkowski",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Servidor MCP para operar n8n desde Claude: depura ejecuciones fallidas, edita workflows en el sitio con snapshot y rollback, valida y autocorrige antes de publicar y crea workflows nuevos con conocimiento de 4,213 nodos y 2,352 plantillas. Ojo: para tocar tu instancia necesita su URL y llave de API (el servicio alojado del autor guarda la llave cifrada); prueba cambios de producción primero en una copia o staging.",
+    "ejemplo_uso": "«Revisa la última ejecución fallida de mi workflow y corrige el nodo que rompe.»",
+    "estrellas": 23422,
+    "id": "n8n-mcp",
+    "instalacion": "claude mcp add n8n-mcp -- npx -y n8n-mcp (con N8N_API_URL y N8N_API_KEY de tu instancia; o el servicio alojado en dashboard.n8n-mcp.com)",
+    "nombre": "n8n-MCP",
+    "relacionada_con": [],
+    "tipo": "mcp",
+    "url": "https://github.com/czlonkowski/n8n-mcp"
   }
 ]
