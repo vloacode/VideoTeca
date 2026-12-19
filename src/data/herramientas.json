@@ -31,7 +31,9 @@
       "gstack",
       "bmad-method",
       "harness",
-      "aris-auto-research"
+      "aris-auto-research",
+      "rederive",
+      "project-blueprint"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
@@ -87,7 +89,8 @@
       "icon-design",
       "antialgorithm",
       "scrolltide-ai-studio",
-      "design-extract"
+      "design-extract",
+      "immersive-section"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -121,7 +124,8 @@
       "antialgorithm",
       "scrolltide-ai-studio",
       "design-extract",
-      "world-taste"
+      "world-taste",
+      "immersive-section"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill"
@@ -316,7 +320,8 @@
       "skillspector",
       "security-audit-skill",
       "artex-cc",
-      "openosint"
+      "openosint",
+      "hexstrike-ai"
     ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter"
@@ -675,7 +680,8 @@
       "icon-design",
       "antialgorithm",
       "scrolltide-ai-studio",
-      "design-extract"
+      "design-extract",
+      "immersive-section"
     ],
     "tipo": "skill",
     "url": "https://github.com/pbakaus/impeccable"
@@ -917,7 +923,8 @@
     "relacionada_con": [
       "claude-bughunter",
       "artex-cc",
-      "universal-modder"
+      "universal-modder",
+      "hexstrike-ai"
     ],
     "tipo": "mcp",
     "url": "https://github.com/morluto/rea"
@@ -1072,7 +1079,8 @@
       "superpowers",
       "claude-mem",
       "planning-with-files",
-      "bmad-method"
+      "bmad-method",
+      "project-blueprint"
     ],
     "tipo": "skill",
     "url": "https://github.com/RinDig/icm-architect"
@@ -1242,7 +1250,8 @@
       "claude-bughunter",
       "artex-cc",
       "open-code-review",
-      "openosint"
+      "openosint",
+      "hexstrike-ai"
     ],
     "tipo": "skill",
     "url": "https://github.com/cloudflare/security-audit-skill"
@@ -1293,7 +1302,8 @@
       "khazix-skills",
       "academic-research-skills",
       "bmad-method",
-      "aris-auto-research"
+      "aris-auto-research",
+      "project-blueprint"
     ],
     "tipo": "skill",
     "url": "https://github.com/OthmanAdi/planning-with-files"
@@ -1492,7 +1502,8 @@
       "skillspector",
       "security-audit-skill",
       "rea",
-      "openosint"
+      "openosint",
+      "hexstrike-ai"
     ],
     "tipo": "mcp",
     "url": "https://github.com/SREsAreHumanToo/ARTEX-CC"
@@ -2001,7 +2012,8 @@
       "codebase-memory-mcp",
       "serena",
       "archify",
-      "atlas"
+      "atlas",
+      "rederive"
     ],
     "tipo": "plugin",
     "url": "https://github.com/KnowifyLab/Understand-Anything"
@@ -2045,7 +2057,8 @@
       "compound-engineering",
       "planning-with-files",
       "icm-architect",
-      "harness"
+      "harness",
+      "project-blueprint"
     ],
     "tipo": "skill",
     "url": "https://github.com/bmad-code-org/BMAD-METHOD"
@@ -2093,7 +2106,8 @@
     "relacionada_con": [
       "rea",
       "ffmpeg-skill",
-      "pixelfx"
+      "pixelfx",
+      "opengame"
     ],
     "tipo": "plugin",
     "url": "https://github.com/rehan-remade/universal-modder"
@@ -2260,7 +2274,8 @@
     "relacionada_con": [
       "claude-bughunter",
       "artex-cc",
-      "security-audit-skill"
+      "security-audit-skill",
+      "hexstrike-ai"
     ],
     "tipo": "mcp",
     "url": "https://github.com/OpenOSINT/OpenOSINT"
@@ -2428,7 +2443,8 @@
       "cinematic-deck",
       "hyperframes",
       "explainer-video",
-      "diagram-design"
+      "diagram-design",
+      "opengame"
     ],
     "tipo": "skill",
     "url": "https://github.com/elvarofficial/teardown"
@@ -2452,7 +2468,8 @@
       "playwright-mcp",
       "design-extract",
       "scrolltide-ai-studio",
-      "world-taste"
+      "world-taste",
+      "immersive-section"
     ],
     "tipo": "skill",
     "url": "https://github.com/NiazMorshed2007/reanimate"
@@ -2475,5 +2492,122 @@
     "relacionada_con": [],
     "tipo": "mcp",
     "url": "https://github.com/czlonkowski/n8n-mcp"
+  },
+  {
+    "agregado": "2026-12-19",
+    "autor": "nexu-io",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Estudio de juegos para agentes: convierte Claude Code en un estudio local de juegos 3D y minijuegos verticales (HTML5/Three.js) con skill principal, 18 manuales de oficio, 25 juegos listos para remezclar y 12 herramientas MCP locales. Ojo: no es Unity/Unreal nativo (sin C#/C++); requiere Node 22.18+, Git LFS y compilar el Studio local, y traes tu propio agente y llaves.",
+    "ejemplo_uso": "«Haz un minijuego vertical 9:16 remezclando una plantilla y pruébalo hasta que pase QA.»",
+    "estrellas": 7244,
+    "id": "opengame",
+    "instalacion": "npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame (luego el setup local del Studio y su MCP según el README)",
+    "nombre": "OpenGame",
+    "relacionada_con": [
+      "universal-modder",
+      "teardown"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/nexu-io/opengame"
+  },
+  {
+    "agregado": "2026-12-19",
+    "autor": "EricJujianZou",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Te enseña un repo haciéndote re-derivar sus decisiones de diseño con preguntas socráticas, en vez de explicártelo: ideal para poder defender código que escribió la IA en una entrevista o revisión. Mapea 5-10 problemas en orden de construcción en .rederive/. Ojo: solo pregunta, no explica; necesita git, bash y python3, y su último push fue el 19 nov 2026.",
+    "ejemplo_uso": "/rederive — «Prepárame para explicar este repo que la IA escribió por mí.»",
+    "estrellas": 2643,
+    "id": "rederive",
+    "instalacion": "npx skills add EricJujianZou/rederive",
+    "nombre": "Rederive",
+    "relacionada_con": [
+      "understand-anything",
+      "superpowers"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/EricJujianZou/rederive"
+  },
+  {
+    "agregado": "2026-12-19",
+    "autor": "DanteboIz420",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Skill nueva (18 dic 2026) que convierte una imagen de referencia y una idea suelta en una sección web 3D que se mueve con el scroll. Ojo: repo recién creado con 146 estrellas y licencia no estándar (NOASSERTION en GitHub); revisa la licencia antes de usarla en trabajo de clientes.",
+    "ejemplo_uso": "«Con esta imagen de referencia, hazme una sección hero 3D que reaccione al scroll.»",
+    "estrellas": 146,
+    "id": "immersive-section",
+    "instalacion": "npx skills add DanteboIz420/immersive-section-skill",
+    "nombre": "Immersive Section",
+    "relacionada_con": [
+      "ui-ux-pro-max",
+      "taste-skill",
+      "impeccable",
+      "reanimate"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/DanteboIz420/immersive-section-skill"
+  },
+  {
+    "agregado": "2026-12-19",
+    "autor": "0x4m4",
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Servidor MCP de pentesting que deja al agente correr 150+ herramientas de ciberseguridad (escaneo, vulnerabilidades, bug bounty) desde Claude. Ojo: herramienta ofensiva, solo uso autorizado; requiere instalar las herramientas de seguridad en tu máquina (apt/pip) y su último push fue en agosto de 2026, aunque hoy está en Trending.",
+    "ejemplo_uso": "«Escanea mi laboratorio autorizado y ordéname los hallazgos por severidad.»",
+    "estrellas": 15453,
+    "id": "hexstrike-ai",
+    "instalacion": "git clone https://github.com/0x4m4/hexstrike-ai.git y registrar su servidor MCP en mcpServers según el README",
+    "nombre": "HexStrike AI",
+    "relacionada_con": [
+      "claude-bughunter",
+      "artex-cc",
+      "security-audit-skill",
+      "rea",
+      "openosint"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/0x4m4/hexstrike-ai"
+  },
+  {
+    "agregado": "2026-12-19",
+    "autor": "ZeeMaicee",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Skill portable nueva (17 dic 2026) que convierte una idea en plan ejecutable antes de escribir código: genera 14 documentos del proyecto, AGENTS.md, un paquete de 21 docs y un plan por fases con puertas de seguridad obligatorias. Ojo: recién creada, 95 estrellas; genera mucha documentación, úsala cuando el proyecto lo amerite.",
+    "ejemplo_uso": "«Antes de programar, haz el blueprint completo de esta app con sus puertas de seguridad.»",
+    "estrellas": 95,
+    "id": "project-blueprint",
+    "instalacion": "git clone https://github.com/ZeeMaicee/project-blueprint.git ~/.claude/skills/project-blueprint",
+    "nombre": "Project Blueprint",
+    "relacionada_con": [
+      "superpowers",
+      "planning-with-files",
+      "bmad-method",
+      "icm-architect"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/ZeeMaicee/project-blueprint"
   }
 ]
