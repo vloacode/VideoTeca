@@ -33,7 +33,8 @@
       "harness",
       "aris-auto-research",
       "rederive",
-      "project-blueprint"
+      "project-blueprint",
+      "jeffallan-claude-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
@@ -90,7 +91,9 @@
       "antialgorithm",
       "scrolltide-ai-studio",
       "design-extract",
-      "immersive-section"
+      "immersive-section",
+      "21st-claude-code-plugin",
+      "frontend-stack"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -125,7 +128,9 @@
       "scrolltide-ai-studio",
       "design-extract",
       "world-taste",
-      "immersive-section"
+      "immersive-section",
+      "21st-claude-code-plugin",
+      "frontend-stack"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill"
@@ -321,7 +326,8 @@
       "security-audit-skill",
       "artex-cc",
       "openosint",
-      "hexstrike-ai"
+      "hexstrike-ai",
+      "claude-red"
     ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter"
@@ -374,7 +380,8 @@
       "archify",
       "astryx",
       "unslop",
-      "icon-design"
+      "icon-design",
+      "21st-claude-code-plugin"
     ],
     "tipo": "skill",
     "url": "https://github.com/google-labs-code/stitch-skills"
@@ -600,7 +607,8 @@
       "compound-engineering",
       "claude-night-market",
       "gstack",
-      "harness"
+      "harness",
+      "jeffallan-claude-skills"
     ],
     "tipo": "plugin",
     "url": "https://github.com/affaan-m/ECC"
@@ -681,7 +689,8 @@
       "antialgorithm",
       "scrolltide-ai-studio",
       "design-extract",
-      "immersive-section"
+      "immersive-section",
+      "frontend-stack"
     ],
     "tipo": "skill",
     "url": "https://github.com/pbakaus/impeccable"
@@ -735,7 +744,8 @@
       "icon-design",
       "antialgorithm",
       "scrolltide-ai-studio",
-      "design-extract"
+      "design-extract",
+      "frontend-stack"
     ],
     "tipo": "skill",
     "url": "https://github.com/nutlope/hallmark"
@@ -1034,7 +1044,8 @@
     "nombre": "Agent Skills (Addy Osmani)",
     "relacionada_con": [
       "superpowers",
-      "compound-engineering"
+      "compound-engineering",
+      "jeffallan-claude-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/addyosmani/agent-skills"
@@ -1251,7 +1262,8 @@
       "artex-cc",
       "open-code-review",
       "openosint",
-      "hexstrike-ai"
+      "hexstrike-ai",
+      "claude-red"
     ],
     "tipo": "skill",
     "url": "https://github.com/cloudflare/security-audit-skill"
@@ -1336,7 +1348,8 @@
       "blender-anything",
       "cinetic",
       "rea-video",
-      "teardown"
+      "teardown",
+      "frontend-stack"
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -1661,7 +1674,8 @@
       "planning-with-files",
       "humanizer",
       "last30days-skill",
-      "aris-auto-research"
+      "aris-auto-research",
+      "jane-street-agent-skills"
     ],
     "tipo": "plugin",
     "url": "https://github.com/Imbad0202/academic-research-skills"
@@ -2158,7 +2172,8 @@
       "hallmark",
       "astryx",
       "unslop",
-      "reanimate"
+      "reanimate",
+      "21st-claude-code-plugin"
     ],
     "tipo": "mcp",
     "url": "https://github.com/Manavarya09/design-extract"
@@ -2532,7 +2547,8 @@
     "nombre": "Rederive",
     "relacionada_con": [
       "understand-anything",
-      "superpowers"
+      "superpowers",
+      "jane-street-agent-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/EricJujianZou/rederive"
@@ -2581,7 +2597,8 @@
       "artex-cc",
       "security-audit-skill",
       "rea",
-      "openosint"
+      "openosint",
+      "claude-red"
     ],
     "tipo": "mcp",
     "url": "https://github.com/0x4m4/hexstrike-ai"
@@ -2609,5 +2626,122 @@
     ],
     "tipo": "skill",
     "url": "https://github.com/ZeeMaicee/project-blueprint"
+  },
+  {
+    "agregado": "2026-12-20",
+    "autor": "SnailSploit",
+    "categoria": "seguridad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Biblioteca de 78 skills SKILL.md de seguridad ofensiva para Claude (web, Active Directory, wireless, cloud, exploit dev, fuzzing, red team), en GitHub Trending hoy. Ojo: es material ofensivo — solo para trabajo autorizado (red team, bug bounty, CTF, investigación); instala solo la categoría que necesites, no todo el paquete.",
+    "ejemplo_uso": "«Revisa esta app web que tengo autorización de probar buscando IDOR y SSRF, paso a paso.»",
+    "estrellas": 12750,
+    "id": "claude-red",
+    "instalacion": "git clone https://github.com/SnailSploit/Claude-Red ~/.claude/skills/claude-red (o ./install.sh --category web para una sola categoría)",
+    "nombre": "Claude-Red",
+    "relacionada_con": [
+      "claude-bughunter",
+      "hexstrike-ai",
+      "security-audit-skill"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/SnailSploit/Claude-Red"
+  },
+  {
+    "agregado": "2026-12-20",
+    "autor": "Jeffallan",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Marketplace/plugin con 71 skills especializadas full-stack en 12 categorías (lenguajes, backend/frontend, infraestructura, APIs, testing, DevOps, seguridad, datos/ML) más un flujo por specs con comandos spec:*, ticket:* e intake. Ojo: el flujo completo pide uv y un archivo .claude/workflow-config.json; las skills sueltas se activan solas por contexto.",
+    "ejemplo_uso": "«Implementa autenticación JWT en esta API» (activa la skill del framework que uses).",
+    "estrellas": 12755,
+    "id": "jeffallan-claude-skills",
+    "instalacion": "/plugin marketplace add jeffallan/claude-skills y luego /plugin install fullstack-dev-skills@fullstack-dev-skills",
+    "nombre": "Claude Skills (Jeffallan)",
+    "relacionada_con": [
+      "superpowers",
+      "addyosmani-agent-skills",
+      "ecc"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/Jeffallan/claude-skills"
+  },
+  {
+    "agregado": "2026-12-20",
+    "autor": "janestreet",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Skills de agente que Jane Street usa internamente y publica tal cual; hoy trae una sola, socratic-tutor: tutor estricto por método socrático con diagnóstico, mapa de niveles 0-5, una pregunta a la vez y repaso espaciado. Ojo: repo pequeño (4 commits) y no aceptan skills nuevas ni PRs que cambien el texto.",
+    "ejemplo_uso": "«Enséñame MCP con el tutor socrático: una pregunta a la vez, sin darme la respuesta.»",
+    "estrellas": 20742,
+    "id": "jane-street-agent-skills",
+    "instalacion": "git clone https://github.com/janestreet/agent_skills y copia la carpeta socratic-tutor a ~/.claude/skills/",
+    "nombre": "Agent Skills (Jane Street)",
+    "relacionada_con": [
+      "academic-research-skills",
+      "rederive"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/janestreet/agent_skills"
+  },
+  {
+    "agregado": "2026-12-20",
+    "autor": "21st-dev",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Plugin oficial de 21st.dev que junta en una instalación su skill y su servidor MCP remoto: Claude busca, instala y publica componentes, temas y plantillas de UI en vez de escribirla a mano. Ojo: repo nuevo y con pocas estrellas (38); buscar es gratis, pero el código de componentes, la generación y las escrituras se cobran por uso, y pide iniciar sesión con OAuth en /mcp.",
+    "ejemplo_uso": "«Busca en 21st una sección de precios que pegue con este diseño e instálala.»",
+    "estrellas": 38,
+    "id": "21st-claude-code-plugin",
+    "instalacion": "/plugin marketplace add 21st-dev/claude-code-plugin y luego /plugin install 21st@21st; después /mcp → Authenticate",
+    "nombre": "21st.dev (plugin)",
+    "relacionada_con": [
+      "ui-ux-pro-max",
+      "taste-skill",
+      "stitch-skills",
+      "design-extract"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/21st-dev/claude-code-plugin"
+  },
+  {
+    "agregado": "2026-12-20",
+    "autor": "JaimeJunr",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Marketplace que junta las skills de diseño frontend ya conocidas (frontend-design de Anthropic, Impeccable, UI UX Pro Max, Taste, Hallmark y las de Emil Kowalski) curadas y sin conflictos: un router decide qué skill manda en cada tarea y hay reglas escritas para cuando se contradicen, con sincronización semanal desde los repos originales. Ojo: pocas estrellas (24) y licencia mixta de terceros; si ya tienes alguna instalada desde su repo original, desinstálala antes para no cargarla dos veces.",
+    "ejemplo_uso": "«Hazme una landing para una suscripción de café» (el router escoge la skill que manda).",
+    "estrellas": 24,
+    "id": "frontend-stack",
+    "instalacion": "/plugin marketplace add JaimeJunr/claude-code-frontend-skills y luego /plugin install frontend-stack@frontend-stack (más los plugins de diseño que quieras)",
+    "nombre": "Frontend Stack (JaimeJunr)",
+    "relacionada_con": [
+      "impeccable",
+      "ui-ux-pro-max",
+      "taste-skill",
+      "hallmark",
+      "hyperframes"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/JaimeJunr/claude-code-frontend-skills"
   }
 ]
