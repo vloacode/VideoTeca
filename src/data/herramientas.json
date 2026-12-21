@@ -93,7 +93,8 @@
       "design-extract",
       "immersive-section",
       "21st-claude-code-plugin",
-      "frontend-stack"
+      "frontend-stack",
+      "mengto-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -130,7 +131,8 @@
       "world-taste",
       "immersive-section",
       "21st-claude-code-plugin",
-      "frontend-stack"
+      "frontend-stack",
+      "mengto-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill"
@@ -157,7 +159,8 @@
       "claudest",
       "hindsight",
       "planning-with-files",
-      "codebase-memory-mcp"
+      "codebase-memory-mcp",
+      "claude-obsidian"
     ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem"
@@ -655,7 +658,8 @@
       "serena",
       "codebase-memory-mcp",
       "understand-anything",
-      "atlas"
+      "atlas",
+      "claude-obsidian"
     ],
     "tipo": "skill",
     "url": "https://github.com/Graphify-Labs/graphify"
@@ -1285,7 +1289,8 @@
     "nombre": "Hindsight",
     "relacionada_con": [
       "claude-mem",
-      "planning-with-files"
+      "planning-with-files",
+      "claude-obsidian"
     ],
     "tipo": "mcp",
     "url": "https://github.com/hindsightai/hindsight"
@@ -1315,7 +1320,8 @@
       "academic-research-skills",
       "bmad-method",
       "aris-auto-research",
-      "project-blueprint"
+      "project-blueprint",
+      "claude-obsidian"
     ],
     "tipo": "skill",
     "url": "https://github.com/OthmanAdi/planning-with-files"
@@ -1349,7 +1355,9 @@
       "cinetic",
       "rea-video",
       "teardown",
-      "frontend-stack"
+      "frontend-stack",
+      "scenario-agent-skills",
+      "opentv"
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -1381,7 +1389,8 @@
       "brag",
       "universal-modder",
       "clipy",
-      "rea-video"
+      "rea-video",
+      "davinci-resolve-mcp"
     ],
     "tipo": "skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill"
@@ -1410,7 +1419,10 @@
       "cinematic-deck",
       "explainer-video",
       "clipy",
-      "rea-video"
+      "rea-video",
+      "scenario-agent-skills",
+      "davinci-resolve-mcp",
+      "opentv"
     ],
     "tipo": "plugin",
     "url": "https://github.com/bradautomates/claude-video"
@@ -2361,7 +2373,10 @@
       "hyperframes",
       "brag",
       "explainer-video",
-      "awesome-claude-video-skills"
+      "awesome-claude-video-skills",
+      "scenario-agent-skills",
+      "davinci-resolve-mcp",
+      "opentv"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/cinetic"
@@ -2411,7 +2426,8 @@
       "hyperframes",
       "remotion-skills",
       "awesome-claude-video-skills",
-      "explainer-video"
+      "explainer-video",
+      "davinci-resolve-mcp"
     ],
     "tipo": "plugin",
     "url": "https://github.com/JuneYaooo/rea-video"
@@ -2459,7 +2475,8 @@
       "hyperframes",
       "explainer-video",
       "diagram-design",
-      "opengame"
+      "opengame",
+      "mengto-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/elvarofficial/teardown"
@@ -2525,7 +2542,10 @@
     "nombre": "OpenGame",
     "relacionada_con": [
       "universal-modder",
-      "teardown"
+      "teardown",
+      "scenario-agent-skills",
+      "mengto-skills",
+      "opentv"
     ],
     "tipo": "skill",
     "url": "https://github.com/nexu-io/opengame"
@@ -2572,7 +2592,8 @@
       "ui-ux-pro-max",
       "taste-skill",
       "impeccable",
-      "reanimate"
+      "reanimate",
+      "mengto-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/DanteboIz420/immersive-section-skill"
@@ -2743,5 +2764,128 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/JaimeJunr/claude-code-frontend-skills"
+  },
+  {
+    "agregado": "2026-12-21",
+    "autor": "scenario-labs",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Skills de agente para crear imágenes, video, audio, texturas y assets 3D listos para producción a través del MCP de Scenario: escogen el modelo, cotizan el precio antes de gastar y mantienen consistentes personajes y marcas; aparte trae equipos expertos que manejan Blender, Maya, ZBrush, Unreal y Unity instalados en tu máquina. En Trending hoy. Ojo: las skills de Scenario necesitan cuenta de Scenario (OAuth o llave de API) y la generación se paga por uso; las de herramientas expertas necesitan la aplicación instalada.",
+    "ejemplo_uso": "«Genera tres portadas para este video con el mismo personaje y dime cuánto cuesta antes de generar.»",
+    "estrellas": 5413,
+    "id": "scenario-agent-skills",
+    "instalacion": "npx skills add scenario-labs/skills (escoge las que quieras) y conecta el MCP: claude mcp add --transport http scenario https://mcp.scenario.com/mcp",
+    "nombre": "Scenario Agent Skills",
+    "relacionada_con": [
+      "cinetic",
+      "claude-video",
+      "hyperframes",
+      "opengame",
+      "opentv"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/scenario-labs/skills"
+  },
+  {
+    "agregado": "2026-12-21",
+    "autor": "MengTo",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Biblioteca grande de skills que MengTo (DesignCode) abrió desde sus landing pages, juegos y películas: diseño web y UI, render 3D con Three.js, edición de video, ilustración y desarrollo de juegos, cada una con su escena y ejemplo de código funcionando. En Trending hoy. Ojo: no hay instalador estándar; se le pasa el SKILL.md enlazado al agente o se copia la carpeta, y muchos ejemplos están atados a las escenas concretas de sus proyectos, así que conviene escoger una skill a la vez.",
+    "ejemplo_uso": "«Usa la skill de lluvia sobre controles para hacer esta landing 3D con un robot que siga el cursor.»",
+    "estrellas": 11997,
+    "id": "mengto-skills",
+    "instalacion": "Pásale a Claude Code el enlace del SKILL.md de la skill que quieras, o copia su carpeta de agent-skills/ a ~/.claude/skills/",
+    "nombre": "Agent Skills (MengTo / DesignCode)",
+    "relacionada_con": [
+      "taste-skill",
+      "ui-ux-pro-max",
+      "immersive-section",
+      "teardown",
+      "opengame"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/MengTo/Skills"
+  },
+  {
+    "agregado": "2026-12-21",
+    "autor": "AgriciDaniel",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Segundo cerebro autoorganizado para Obsidian + Claude Code, basado en el patrón LLM Wiki de Karpathy: sueltas fuentes (papers, artículos, transcripciones, notas) en el vault y Claude las lee, escribe notas enlazadas con sus fuentes y las archiva en un grafo de conocimiento en Markdown plano que es tuyo, con 15 skills para ingerir, preguntar con citas y revisar enlaces muertos. Ojo: pide Python 3.11+ y Obsidian para la parte visual; en Windows, WSL para lo que escribe en el vault.",
+    "ejemplo_uso": "«Ingiere lo que dejé en inbox/ y dime qué notas nuevas se conectan con lo que ya tenía de MCP.»",
+    "estrellas": 17265,
+    "id": "claude-obsidian",
+    "instalacion": "claude plugin marketplace add AgriciDaniel/claude-obsidian y luego claude plugin install claude-obsidian@agricidaniel-claude-obsidian; en tu vault: /claude-obsidian:wiki",
+    "nombre": "claude-obsidian",
+    "relacionada_con": [
+      "claude-mem",
+      "hindsight",
+      "planning-with-files",
+      "graphify"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/AgriciDaniel/claude-obsidian"
+  },
+  {
+    "agregado": "2026-12-21",
+    "autor": "samuelgursky",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Servidor MCP para controlar DaVinci Resolve Studio desde el agente por la API oficial de scripting: edición, organización del media pool, ajustes de render, marcadores de revisión, color, Fusion, Fairlight y ciclo de vida del proyecto, con modo compuesto de 37 herramientas o granular de 390. Ojo: el scripting externo es de Studio; en la edición gratis el puente interno funciona hasta Resolve 21.0.x, porque en 21.1 gratis el scripting en Python pasó a Studio.",
+    "ejemplo_uso": "«Crea una timeline con estos clips, marca los cortes malos y déjame el render listo en 1080p.»",
+    "estrellas": 4908,
+    "id": "davinci-resolve-mcp",
+    "instalacion": "npx davinci-resolve-mcp setup (con Resolve Studio abierto y Preferences > General > External scripting using en Local)",
+    "nombre": "DaVinci Resolve MCP",
+    "relacionada_con": [
+      "claude-video",
+      "ffmpeg-skill",
+      "rea-video",
+      "cinetic"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/samuelgursky/davinci-resolve-mcp"
+  },
+  {
+    "agregado": "2026-12-21",
+    "autor": "nexu-io",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Estudio local y abierto, alternativa a Higgsfield y LibTV, para dramas cortos y motion comics 9:16 que el agente dirige por 49 herramientas MCP: desglose de guion, canvas infinito, keyframes, video, lip-sync y masterizado con FFmpeg, con más de 200 plantillas remezclables y 5 skills de producción. Del mismo equipo de OpenGame. Ojo: repo de una semana (creado el 14 dic); pide Node 22.19+ y FFmpeg, y los modelos de video se pagan con tu propia llave o suscripción.",
+    "ejemplo_uso": "«Usa las herramientas MCP de OpenTV y la skill short-drama para crear un drama corto cyberpunk 9:16 con el personaje consistente.»",
+    "estrellas": 1930,
+    "id": "opentv",
+    "instalacion": "git clone https://github.com/nexu-io/opentv.git, cd opentv && npm install && npm run build, y luego npm run setup -- --host claude",
+    "nombre": "OpenTV",
+    "relacionada_con": [
+      "opengame",
+      "cinetic",
+      "claude-video",
+      "hyperframes",
+      "scenario-agent-skills"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/nexu-io/opentv"
   }
 ]
