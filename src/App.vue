@@ -41,15 +41,41 @@ const conteo = computed(() => {
 })
 const categoriasConDatos = computed(() => categorias.map((c) => ({ ...c, n: conteo.value[c.id] })))
 
+// La búsqueda filtra todas las secciones y perdona errores de una o dos letras
+// (ej. "artec" encuentra ARTEX-CC), porque muchos nombres se dictan por voz.
+const distancia = (a, b) => {
+  const fila = Array.from({ length: b.length + 1 }, (_, i) => i)
+  for (let i = 1; i <= a.length; i++) {
+    let anterior = fila[0]
+    fila[0] = i
+    for (let j = 1; j <= b.length; j++) {
+      const tmp = fila[j]
+      fila[j] = Math.min(fila[j] + 1, fila[j - 1] + 1, anterior + (a[i - 1] === b[j - 1] ? 0 : 1))
+      anterior = tmp
+    }
+  }
+  return fila[b.length]
+}
+const coincide = (campos) => {
+  if (!termino.value) return true
+  const texto = normalizar(campos.filter(Boolean).join(' '))
+  if (texto.includes(termino.value)) return true
+  const palabras = texto.split(/[^a-z0-9]+/).filter(Boolean)
+  return termino.value
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean)
+    .every((buscada) => {
+      if (texto.includes(buscada)) return true
+      const margen = buscada.length >= 7 ? 2 : buscada.length >= 4 ? 1 : 0
+      return margen > 0 && palabras.some((p) => Math.abs(p.length - buscada.length) <= margen && distancia(p, buscada) <= margen)
+    })
+}
+
 const filtrados = computed(() =>
   videos.filter((v) => {
     if (categoriaActiva.value !== 'todos' && v.categoria !== categoriaActiva.value) return false
     if (plataformaActiva.value !== 'todas' && v.plataforma !== plataformaActiva.value) return false
-    if (!termino.value) return true
-    const texto = normalizar(
-      [v.titulo, v.autor, v.usuario, v.descripcion, v.plataforma, catById[v.categoria]?.nombre, ...(v.herramientas || [])].join(' '),
-    )
-    return texto.includes(termino.value)
+    return coincide([v.titulo, v.autor, v.usuario, v.descripcion, v.plataforma, catById[v.categoria]?.nombre, ...(v.herramientas || [])])
   }),
 )
 
@@ -72,8 +98,7 @@ const categoriasHerramientas = [
   { id: 'seguridad', nombre: 'Seguridad' },
   { id: 'productividad', nombre: 'Productividad' },
 ]
-// La búsqueda de arriba filtra todas las secciones, no solo los videos.
-const coincide = (campos) => !termino.value || normalizar(campos.filter(Boolean).join(' ')).includes(termino.value)
+// La búsqueda de arriba filtra todas las secciones (coincide, definido arriba).
 const herramientasFiltradas = computed(() =>
   herramientas.filter((h) => coincide([h.nombre, h.autor, h.descripcion, h.tipo, h.categoria, h.ejemplo_uso])),
 )
@@ -201,11 +226,11 @@ function setPlataforma(nombre) {
 
       <nav id="vt-secciones" class="vt-secciones" aria-label="Secciones de la videoteca">
         <div class="vt-tabs" role="tablist" aria-label="Elegir sección">
-          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'videos' ? 'true' : 'false'" @click="setSeccion('videos')">Videos <small>{{ total }}</small></button>
-          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'herramientas' ? 'true' : 'false'" @click="setSeccion('herramientas')">Skills y plugins <small>{{ herramientas.length }}</small></button>
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'videos' ? 'true' : 'false'" @click="setSeccion('videos')">Videos <small>{{ termino ? filtrados.length : total }}</small></button>
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'herramientas' ? 'true' : 'false'" @click="setSeccion('herramientas')">Skills y plugins <small>{{ termino ? herramientasFiltradas.length : herramientas.length }}</small></button>
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'certificacion' ? 'true' : 'false'" @click="setSeccion('certificacion')">Certificación MCP</button>
-          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'cursos' ? 'true' : 'false'" @click="setSeccion('cursos')">Cursos de AI <small>{{ cursosAi.length }}</small></button>
-          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'comfyui' ? 'true' : 'false'" @click="setSeccion('comfyui')">ComfyUI <small>{{ comfyui.length }}</small></button>
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'cursos' ? 'true' : 'false'" @click="setSeccion('cursos')">Cursos de AI <small>{{ termino ? cursosFiltrados.length : cursosAi.length }}</small></button>
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'comfyui' ? 'true' : 'false'" @click="setSeccion('comfyui')">ComfyUI <small>{{ termino ? comfyuiFiltrados.length : comfyui.length }}</small></button>
         </div>
       </nav>
 
