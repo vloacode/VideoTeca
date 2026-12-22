@@ -34,7 +34,8 @@
       "aris-auto-research",
       "rederive",
       "project-blueprint",
-      "jeffallan-claude-skills"
+      "jeffallan-claude-skills",
+      "pdd-kit"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
@@ -56,7 +57,8 @@
     "nombre": "Anthropic Skills (oficiales)",
     "relacionada_con": [
       "document-skills",
-      "example-skills"
+      "example-skills",
+      "google-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/anthropics/skills"
@@ -132,7 +134,8 @@
       "immersive-section",
       "21st-claude-code-plugin",
       "frontend-stack",
-      "mengto-skills"
+      "mengto-skills",
+      "transitions-dev"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill"
@@ -191,7 +194,8 @@
       "astryx",
       "modern-web-guidance",
       "unslop",
-      "icon-design"
+      "icon-design",
+      "google-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/vercel-labs/agent-skills"
@@ -228,7 +232,8 @@
       "gstack",
       "world-taste",
       "terminal-browser",
-      "reanimate"
+      "reanimate",
+      "reverse-api-engineer"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -384,7 +389,8 @@
       "astryx",
       "unslop",
       "icon-design",
-      "21st-claude-code-plugin"
+      "21st-claude-code-plugin",
+      "google-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/google-labs-code/stitch-skills"
@@ -749,7 +755,8 @@
       "antialgorithm",
       "scrolltide-ai-studio",
       "design-extract",
-      "frontend-stack"
+      "frontend-stack",
+      "transitions-dev"
     ],
     "tipo": "skill",
     "url": "https://github.com/nutlope/hallmark"
@@ -774,7 +781,8 @@
       "opencli",
       "modern-web-guidance",
       "mobile-mcp",
-      "terminal-browser"
+      "terminal-browser",
+      "reverse-api-engineer"
     ],
     "tipo": "mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
@@ -1167,7 +1175,8 @@
       "chrome-devtools-mcp",
       "playwright-mcp",
       "apify-mcp-server",
-      "terminal-browser"
+      "terminal-browser",
+      "reverse-api-engineer"
     ],
     "tipo": "skill",
     "url": "https://github.com/jackwener/OpenCLI"
@@ -1713,7 +1722,8 @@
       "security-audit-skill",
       "100x-engineer-skill",
       "fast-anything",
-      "gstack"
+      "gstack",
+      "pdd-kit"
     ],
     "tipo": "skill",
     "url": "https://github.com/alibaba/open-code-review"
@@ -1761,7 +1771,8 @@
       "compound-engineering",
       "elephant-goldfish-model",
       "open-code-review",
-      "fast-anything"
+      "fast-anything",
+      "pdd-kit"
     ],
     "tipo": "skill",
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
@@ -1816,7 +1827,8 @@
       "modern-web-guidance",
       "antialgorithm",
       "world-taste",
-      "reanimate"
+      "reanimate",
+      "transitions-dev"
     ],
     "tipo": "skill",
     "url": "https://github.com/scrolltide/ai-studio-skill"
@@ -1988,7 +2000,8 @@
       "blender-anything",
       "cinetic",
       "rea-video",
-      "teardown"
+      "teardown",
+      "popost"
     ],
     "tipo": "skill",
     "url": "https://github.com/doorlessai/explainer-video"
@@ -2376,7 +2389,8 @@
       "awesome-claude-video-skills",
       "scenario-agent-skills",
       "davinci-resolve-mcp",
-      "opentv"
+      "opentv",
+      "popost"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/cinetic"
@@ -2427,7 +2441,8 @@
       "remotion-skills",
       "awesome-claude-video-skills",
       "explainer-video",
-      "davinci-resolve-mcp"
+      "davinci-resolve-mcp",
+      "popost"
     ],
     "tipo": "plugin",
     "url": "https://github.com/JuneYaooo/rea-video"
@@ -2501,7 +2516,8 @@
       "design-extract",
       "scrolltide-ai-studio",
       "world-taste",
-      "immersive-section"
+      "immersive-section",
+      "transitions-dev"
     ],
     "tipo": "skill",
     "url": "https://github.com/NiazMorshed2007/reanimate"
@@ -2883,9 +2899,127 @@
       "cinetic",
       "claude-video",
       "hyperframes",
-      "scenario-agent-skills"
+      "scenario-agent-skills",
+      "popost"
     ],
     "tipo": "mcp",
     "url": "https://github.com/nexu-io/opentv"
+  },
+  {
+    "agregado": "2026-12-22",
+    "autor": "google",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Skills oficiales de Google para sus productos y tecnologías, sobre todo Google Cloud: IAM, GKE, BigQuery, AlloyDB, Pub/Sub, Gemini, Genkit, Terraform para GCP y arquitectura de soluciones, con 817 commits y licencia Apache-2.0. Entró hoy al Trending diario de GitHub. Ojo: la mayoría presupone una cuenta y un proyecto de Google Cloud; instala solo las skills que vayas a usar, no todo el catálogo.",
+    "ejemplo_uso": "«Usa la skill de BigQuery para optimizar esta consulta y dime cuánto costaría correrla antes de ejecutarla.»",
+    "estrellas": 26544,
+    "id": "google-skills",
+    "instalacion": "npx skills add google/skills (elige las skills concretas y el agente destino cuando lo pida)",
+    "nombre": "Google Skills",
+    "relacionada_con": [
+      "anthropic-skills",
+      "stitch-skills",
+      "vercel-agent-skills"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/google/skills"
+  },
+  {
+    "agregado": "2026-12-22",
+    "autor": "kalil0321",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Convierte cualquier sitio web en un cliente API tipado: navega el sitio (tú o el agente), captura el tráfico real en un HAR y genera el cliente en Python, TypeScript, Go, C#, Java, PHP, Ruby o PowerShell, sin copiar cURLs a mano desde DevTools. En el Trending diario de hoy, con 709 commits y licencia MIT. Ojo: úsalo solo donde tengas permiso y respetando los términos del sitio; el modo agente puede usar tu Chrome con tus sesiones, así que revisa qué captura, y pide uv/Python y Node para el MCP del navegador.",
+    "ejemplo_uso": "«Hazme un cliente tipado en Python para la búsqueda de empleos de esta página de carreras.»",
+    "estrellas": 7052,
+    "id": "reverse-api-engineer",
+    "instalacion": "uv tool install reverse-api-engineer y luego npx skills add kalil0321/reverse-api-engineer",
+    "nombre": "Reverse API Engineer",
+    "relacionada_con": [
+      "playwright-mcp",
+      "chrome-devtools-mcp",
+      "opencli"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "agregado": "2026-12-22",
+    "autor": "Jakubantalik",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Biblioteca de más de 43 transiciones de UI pulidas (modal, dropdown, badge, textos, tarjetas) como snippets CSS portables con variables y guarda de prefers-reduced-motion, empaquetada como skill para que el agente las aplique en tu proyecto, más una segunda skill que hace que la UI parezca generándose. En el Trending diario de hoy. Ojo: las transiciones Pro se desbloquean tras iniciar sesión en el navegador y la licencia es propia — puedes usarlas en proyectos comerciales, pero no redistribuir la biblioteca como competidora.",
+    "ejemplo_uso": "«Aplica la transición de abrir/cerrar modal a este diálogo, con su guarda de reduced-motion.»",
+    "estrellas": 7251,
+    "id": "transitions-dev",
+    "instalacion": "npx skills add Jakubantalik/transitions.dev (o su CLI: npx transitions-dev add card-resize)",
+    "nombre": "Transitions.dev",
+    "relacionada_con": [
+      "taste-skill",
+      "hallmark",
+      "reanimate",
+      "scrolltide-ai-studio"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/Jakubantalik/transitions.dev"
+  },
+  {
+    "agregado": "2026-12-22",
+    "autor": "PopostAI",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "Rehace videos virales y carruseles desde un enlace de TikTok, Instagram, YouTube, X y más de 10 plataformas, y te deja un proyecto editable (no un archivo plano) con más de 200 plantillas; subió unas 7,400 estrellas esta semana. Su instalador detecta Claude Code, OpenCode y Hermes, entre más de 20 agentes. Ojo: licencia propia tipo source-available, no MIT; los modelos alojados cuestan créditos (o usa tu propia llave), el paquete npm se auto-actualiza salvo que pongas POPOST_NO_AUTO_UPDATE=1, pide Node 20.19+ con FFmpeg y Chrome para video, y el contenido de referencia sigue siendo de su autor.",
+    "ejemplo_uso": "«Rehaz este reel de referencia con mi producto, mismo gancho y estructura, y déjame el proyecto editable.»",
+    "estrellas": 8559,
+    "id": "popost",
+    "instalacion": "npm install -g popost && popost install",
+    "nombre": "Popost",
+    "relacionada_con": [
+      "rea-video",
+      "explainer-video",
+      "cinetic",
+      "opentv"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/PopostAI/popost"
+  },
+  {
+    "agregado": "2026-12-22",
+    "autor": "githubnext",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Plugin de GitHub Next con Microsoft Research para verificación formal práctica: el agente convierte lo que tu código debe hacer en reglas lógicas, escribe pruebas matemáticas de que las cumple para todos los casos (no solo los ejemplos de los tests) y deja la comprobación en tu CI; soporta Lean, Rust con Verus, TypeScript, C, C# y Go. Repo creado el 9 de diciembre y ya con 700 commits. Ojo: es un prototipo de investigación que puede cambiar mucho entre releases, se instala con un script curl | bash que conviene revisar antes, pide Node LTS, y una prueba solo cubre las reglas que estén en la especificación.",
+    "ejemplo_uso": "«Verifica mi codebase: dime qué reglas puedes probar para todos los casos y cuáles quedan como suposición.»",
+    "estrellas": 764,
+    "id": "pdd-kit",
+    "instalacion": "curl -fsSL https://raw.githubusercontent.com/githubnext/pdd-kit/main/scripts/install.sh | bash (en Windows: irm https://raw.githubusercontent.com/githubnext/pdd-kit/main/scripts/install.ps1 | iex)",
+    "nombre": "PDD Kit",
+    "relacionada_con": [
+      "100x-engineer-skill",
+      "superpowers",
+      "open-code-review"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/githubnext/pdd-kit"
   }
 ]
