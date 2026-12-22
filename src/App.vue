@@ -72,11 +72,16 @@ const categoriasHerramientas = [
   { id: 'seguridad', nombre: 'Seguridad' },
   { id: 'productividad', nombre: 'Productividad' },
 ]
+// La búsqueda de arriba filtra todas las secciones, no solo los videos.
+const coincide = (campos) => !termino.value || normalizar(campos.filter(Boolean).join(' ')).includes(termino.value)
+const herramientasFiltradas = computed(() =>
+  herramientas.filter((h) => coincide([h.nombre, h.autor, h.descripcion, h.tipo, h.categoria, h.ejemplo_uso])),
+)
 const gruposHerramientas = computed(() =>
   [
-    { id: 'skill', nombre: 'Skills', items: herramientas.filter((h) => h.tipo === 'skill') },
-    { id: 'plugin', nombre: 'Plugins', items: herramientas.filter((h) => h.tipo === 'plugin') },
-    { id: 'mcp', nombre: 'Servidores MCP', items: herramientas.filter((h) => h.tipo === 'mcp') },
+    { id: 'skill', nombre: 'Skills', items: herramientasFiltradas.value.filter((h) => h.tipo === 'skill') },
+    { id: 'plugin', nombre: 'Plugins', items: herramientasFiltradas.value.filter((h) => h.tipo === 'plugin') },
+    { id: 'mcp', nombre: 'Servidores MCP', items: herramientasFiltradas.value.filter((h) => h.tipo === 'mcp') },
   ]
     .map((g) => ({
       ...g,
@@ -85,18 +90,26 @@ const gruposHerramientas = computed(() =>
         { id: 'sin-clasificar', nombre: 'Sin clasificar', items: g.items.filter((h) => !h.categoria) },
       ].filter((s) => s.items.length > 0),
     }))
-    .filter((g) => g.items.length > 0),
+    .filter((g) => g.subgrupos.length > 0),
 )
 const nombreHerramienta = (id) => herramientaById[id]?.nombre ?? id
 const tipoHerramienta = (tipo) => (tipo === 'skill' ? 'Skill' : tipo === 'plugin' ? 'Plugin' : 'MCP')
 
 // ComfyUI: workflows gratis y dónde bajarlos, separados por tipo.
+const comfyuiFiltrados = computed(() =>
+  comfyui.filter((c) => coincide([c.nombre, c.autor, c.descripcion, c.modelos, c.nodos, c.logra, c.tipo])),
+)
 const gruposComfyui = computed(() =>
   [
-    { id: 'mcp', nombre: 'MCP y workflows', items: comfyui.filter((c) => c.tipo === 'mcp') },
-    { id: 'sitio', nombre: 'Sitios con workflows gratis', items: comfyui.filter((c) => c.tipo === 'sitio') },
-    { id: 'workflow', nombre: 'Workflows destacados', items: comfyui.filter((c) => c.tipo === 'workflow') },
+    { id: 'mcp', nombre: 'MCP y workflows', items: comfyuiFiltrados.value.filter((c) => c.tipo === 'mcp') },
+    { id: 'sitio', nombre: 'Sitios con workflows gratis', items: comfyuiFiltrados.value.filter((c) => c.tipo === 'sitio') },
+    { id: 'workflow', nombre: 'Workflows destacados', items: comfyuiFiltrados.value.filter((c) => c.tipo === 'workflow') },
   ].filter((g) => g.items.length > 0),
+)
+
+// Cursos de AI filtrados por la misma búsqueda.
+const cursosFiltrados = computed(() =>
+  cursosAi.filter((c) => coincide([c.nombre, c.autor, c.descripcion, c.idioma, c.duracion, c.modulos])),
 )
 const tipoComfyui = (tipo) => (tipo === 'mcp' ? 'MCP' : tipo === 'sitio' ? 'Sitio' : 'Workflow')
 const enlaceComfyui = (tipo) => (tipo === 'workflow' ? 'Ver el workflow' : 'Ir al sitio')
@@ -407,7 +420,7 @@ function setPlataforma(nombre) {
               <b>Cursos</b>
               <span class="vt-col-count">{{ cursosAi.length }}</span>
             </div>
-            <article v-for="c in cursosAi" :key="c.id" class="vt-tool">
+            <article v-for="c in cursosFiltrados" :key="c.id" class="vt-tool">
               <div class="vt-tool-top">
                 <b>{{ c.nombre }}</b>
                 <span class="vt-tool-badge">Curso</span>
