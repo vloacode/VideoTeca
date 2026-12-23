@@ -163,7 +163,8 @@
       "hindsight",
       "planning-with-files",
       "codebase-memory-mcp",
-      "claude-obsidian"
+      "claude-obsidian",
+      "mirabase"
     ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem"
@@ -233,7 +234,8 @@
       "world-taste",
       "terminal-browser",
       "reanimate",
-      "reverse-api-engineer"
+      "reverse-api-engineer",
+      "deskdive"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -805,7 +807,8 @@
     "relacionada_con": [
       "claude-hud",
       "i-have-adhd",
-      "caveman"
+      "caveman",
+      "mirabase"
     ],
     "tipo": "plugin",
     "url": "https://github.com/mksglu/context-mode"
@@ -1299,7 +1302,8 @@
     "relacionada_con": [
       "claude-mem",
       "planning-with-files",
-      "claude-obsidian"
+      "claude-obsidian",
+      "mirabase"
     ],
     "tipo": "mcp",
     "url": "https://github.com/hindsightai/hindsight"
@@ -1969,7 +1973,8 @@
     "nombre": "Mobile MCP",
     "relacionada_con": [
       "playwright-mcp",
-      "chrome-devtools-mcp"
+      "chrome-devtools-mcp",
+      "deskdive"
     ],
     "tipo": "mcp",
     "url": "https://github.com/mobile-next/mobile-mcp"
@@ -2361,7 +2366,9 @@
     "relacionada_con": [
       "hyperframes",
       "remotion-skills",
-      "explainer-video"
+      "explainer-video",
+      "sculta",
+      "baku"
     ],
     "tipo": "plugin",
     "url": "https://github.com/TiElixir/blender-anything"
@@ -2801,7 +2808,8 @@
       "claude-video",
       "hyperframes",
       "opengame",
-      "opentv"
+      "opentv",
+      "gflow-cli"
     ],
     "tipo": "skill",
     "url": "https://github.com/scenario-labs/skills"
@@ -2900,7 +2908,8 @@
       "claude-video",
       "hyperframes",
       "scenario-agent-skills",
-      "popost"
+      "popost",
+      "gflow-cli"
     ],
     "tipo": "mcp",
     "url": "https://github.com/nexu-io/opentv"
@@ -3062,6 +3071,117 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "parcial"
+    }
+  },
+  {
+    "id": "sculta",
+    "nombre": "Sculta",
+    "tipo": "mcp",
+    "autor": "wrong-nebula",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "descripcion": "Motor 3D en Rust puro (~1.7 MB) para agentes: modela piezas CAD con un lenguaje declarativo, exporta GLB/STEP/STL y rinde vistas previas sin GPU, vía MCP de 4 herramientas o CLI. Alternativa ligera a Blender headless para piezas paramétricas, no para escultura ni animación. Licencia GPL-3.0 y proyecto muy joven (creado el 2 dic 2026); usa --root para limitar dónde puede escribir.",
+    "estrellas": 36556,
+    "relacionada_con": [
+      "baku",
+      "blender-anything"
+    ],
+    "instalacion": "claude mcp add sculta -- npx -y -p sculta-3d sculta-mcp --root /ruta/de/tu/proyecto",
+    "ejemplo_uso": "\"Usa Sculta para modelar una brida de 80 mm con 4 agujeros y exportarla a STEP y GLB\".",
+    "agregado": "2026-12-23",
+    "categoria": "imagenes",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "deskdive",
+    "nombre": "DeskDive",
+    "tipo": "mcp",
+    "autor": "lymvista",
+    "url": "https://github.com/lymvista/DeskDive",
+    "descripcion": "Control de escritorio para agentes en un binario Rust de ~10-14 MB: observa la pantalla, mueve ratón y teclado y anota encima, vía MCP para Claude Code, Codex, OpenCode o Cursor. Tu entrada física pausa la automatización y las acciones riesgosas piden un clic local de confirmación. Creado el 15 dic 2026, muy joven; pruébalo primero en tareas sin datos sensibles.",
+    "estrellas": 5646,
+    "relacionada_con": [
+      "playwright-mcp",
+      "mobile-mcp"
+    ],
+    "instalacion": "npx skills add lymvista/DeskDive  # o instala el binario y corre: deskdive connect claude-code",
+    "ejemplo_uso": "\"Usa DeskDive para abrir la app, reproducir el error y dejarme una captura anotada\".",
+    "agregado": "2026-12-23",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "gflow-cli",
+    "nombre": "gflow (Google Flow)",
+    "tipo": "plugin",
+    "autor": "ffroliva",
+    "url": "https://github.com/ffroliva/gflow-cli",
+    "descripcion": "Plugin + MCP + CLI para Google Flow: genera video Veo 3.1 y Omni e imágenes Nano Banana desde Claude Code, gastando los créditos de tu propia cuenta de Google. Proyecto independiente, no afiliado a Google; requiere iniciar sesión en Flow con tu navegador y cada generación consume créditos, así que revisa el costo antes de lanzar lotes.",
+    "estrellas": 2481,
+    "relacionada_con": [
+      "opentv",
+      "scenario-agent-skills"
+    ],
+    "instalacion": "/plugin marketplace add ffroliva/gflow-cli  y luego  /plugin install gflow@gflow-cli",
+    "ejemplo_uso": "\"Con gflow, genera un clip Veo de 8 segundos de una ola rompiendo al atardecer y dime cuántos créditos gastó\".",
+    "agregado": "2026-12-23",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "baku",
+    "nombre": "Baku",
+    "tipo": "mcp",
+    "autor": "anomalyco",
+    "url": "https://github.com/anomalyco/baku",
+    "descripcion": "Blender headless pensado para agentes, del equipo de OpenCode: sesiones cálidas por documento, CLI + MCP y la API bpy en JavaScript confinado (Psychoscript), sin Python arbitrario, con snapshots y rollback exacto. Creado el 8 dic 2026; se instala con script curl|sh y su licencia se reporta como no estándar (GPL por enlazar Blender), revísala antes de redistribuir.",
+    "estrellas": 1436,
+    "relacionada_con": [
+      "sculta",
+      "blender-anything"
+    ],
+    "instalacion": "curl -fsSL https://anoma.ly/release/baku/cli/stable/install | sh  y luego agrega el MCP: ba mcp --session mi-escena",
+    "ejemplo_uso": "\"Usa Baku para crear una escena 3D corta, guardar el .blend y exportar un MP4\".",
+    "agregado": "2026-12-23",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "mirabase",
+    "nombre": "Mirabase",
+    "tipo": "mcp",
+    "autor": "mirabase",
+    "url": "https://github.com/mirabase/mirabase",
+    "descripcion": "Sistema de contexto open source para agentes: archivos versionados, base de conocimiento y memoria larga en un mismo Space que comparten Claude Code, Codex y Cursor vía MCP, con paquetes de contexto citados y dentro de un presupuesto de tokens. Creado el 7 dic 2026 y subiendo rápido; el servicio hospedado pide cuenta, el motor se puede correr local.",
+    "estrellas": 1254,
+    "relacionada_con": [
+      "claude-mem",
+      "hindsight",
+      "context-mode"
+    ],
+    "instalacion": "npx @mirabase/mcp install",
+    "ejemplo_uso": "\"Guarda esta decisión en Mirabase y mañana recupérala con sus fuentes antes de seguir\".",
+    "agregado": "2026-12-23",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
     }
   }
 ]
