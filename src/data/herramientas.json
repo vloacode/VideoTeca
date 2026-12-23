@@ -3021,5 +3021,47 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/githubnext/pdd-kit"
+  },
+  {
+    "id": "apple-design",
+    "nombre": "Apple Design",
+    "tipo": "skill",
+    "autor": "dickwu",
+    "url": "https://github.com/dickwu/apple-design-skill",
+    "descripcion": "Revisor de diseño UI/UX basado en las Human Interface Guidelines de Apple (123 páginas oficiales): audita y mejora pantallas móviles y de escritorio, y traduce el vocabulario de Apple a Flutter, React Native, Tauri, Electron y SwiftUI. Del reel de Nelson (@nels_ysng).",
+    "estrellas": 9338,
+    "relacionada_con": [
+      "swiftui-expert"
+    ],
+    "instalacion": "npx skills add dickwu/apple-design-skill",
+    "ejemplo_uso": "\"Revisa la pantalla principal de mi app Flutter contra las guías de Apple\" o /apple-design en Claude Code.",
+    "agregado": "2026-12-22",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "swiftui-expert",
+    "nombre": "SwiftUI Expert",
+    "tipo": "skill",
+    "autor": "AvdLee",
+    "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
+    "descripcion": "Enseña a tu agente a escribir SwiftUI como un desarrollador iOS experimentado: manejo de estado (@Observable), composición de vistas, rendimiento, animaciones, Liquid Glass y APIs modernas. Incluye scripts Python para grabar y analizar traces de Instruments. Del reel de Nelson (@nels_ysng).",
+    "estrellas": 3992,
+    "relacionada_con": [
+      "apple-design"
+    ],
+    "instalacion": "npx skills add https://github.com/avdlee/swiftui-agent-skill --skill swiftui-expert-skill",
+    "ejemplo_uso": "\"Usa el skill swiftui expert y revisa mi código SwiftUI buscando mejoras de estado y rendimiento\".",
+    "agregado": "2026-12-22",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
   }
 ]
