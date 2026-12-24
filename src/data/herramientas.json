@@ -96,7 +96,8 @@
       "immersive-section",
       "21st-claude-code-plugin",
       "frontend-stack",
-      "mengto-skills"
+      "mengto-skills",
+      "open-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -135,7 +136,8 @@
       "21st-claude-code-plugin",
       "frontend-stack",
       "mengto-skills",
-      "transitions-dev"
+      "transitions-dev",
+      "open-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill"
@@ -164,7 +166,8 @@
       "planning-with-files",
       "codebase-memory-mcp",
       "claude-obsidian",
-      "mirabase"
+      "mirabase",
+      "context-attachment-manager"
     ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem"
@@ -808,7 +811,8 @@
       "claude-hud",
       "i-have-adhd",
       "caveman",
-      "mirabase"
+      "mirabase",
+      "context-attachment-manager"
     ],
     "tipo": "plugin",
     "url": "https://github.com/mksglu/context-mode"
@@ -1370,7 +1374,8 @@
       "teardown",
       "frontend-stack",
       "scenario-agent-skills",
-      "opentv"
+      "opentv",
+      "open-design"
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -2616,7 +2621,8 @@
       "taste-skill",
       "impeccable",
       "reanimate",
-      "mengto-skills"
+      "mengto-skills",
+      "walk-in-skill"
     ],
     "tipo": "skill",
     "url": "https://github.com/DanteboIz420/immersive-section-skill"
@@ -2858,7 +2864,8 @@
       "claude-mem",
       "hindsight",
       "planning-with-files",
-      "graphify"
+      "graphify",
+      "notebooklm-py"
     ],
     "tipo": "plugin",
     "url": "https://github.com/AgriciDaniel/claude-obsidian"
@@ -2979,7 +2986,8 @@
       "taste-skill",
       "hallmark",
       "reanimate",
-      "scrolltide-ai-studio"
+      "scrolltide-ai-studio",
+      "walk-in-skill"
     ],
     "tipo": "skill",
     "url": "https://github.com/Jakubantalik/transitions.dev"
@@ -3172,7 +3180,9 @@
     "relacionada_con": [
       "claude-mem",
       "hindsight",
-      "context-mode"
+      "context-mode",
+      "notebooklm-py",
+      "context-attachment-manager"
     ],
     "instalacion": "npx @mirabase/mcp install",
     "ejemplo_uso": "\"Guarda esta decisión en Mirabase y mañana recupérala con sus fuentes antes de seguir\".",
@@ -3182,6 +3192,115 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "si"
+    }
+  },
+  {
+    "id": "open-design",
+    "nombre": "OpenDesign",
+    "tipo": "mcp",
+    "autor": "nexu-io",
+    "url": "https://github.com/nexu-io/open-design",
+    "descripcion": "Workspace de diseño con agentes, local-first y Apache-2.0: prototipos, sitios, dashboards, presentaciones, imágenes y video con 100+ skills, plantillas y 151 sistemas de diseño (DESIGN.md). Se conecta a Claude Code como MCP sin abrir la interfaz. Ojo: es una app externa (escritorio macOS/Windows; en Linux desde el código fuente) y su nube/planes son de pago opcional con créditos; en local usas tus propias llaves.",
+    "estrellas": 113373,
+    "relacionada_con": [
+      "ui-ux-pro-max",
+      "taste-skill",
+      "hyperframes"
+    ],
+    "instalacion": "od mcp install claude  # con la app de OpenDesign ya instalada",
+    "ejemplo_uso": "\"Usa open-design para generar una landing con el sistema de diseño de Linear y déjame los archivos del proyecto\".",
+    "agregado": "2026-12-24",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "notebooklm-py",
+    "nombre": "notebooklm-py (Gemini Notebook)",
+    "tipo": "skill",
+    "autor": "teng-lin",
+    "url": "https://github.com/teng-lin/notebooklm-py",
+    "descripcion": "Skill + API de Python no oficial para NotebookLM (hoy Gemini Notebook): importa fuentes en lote, pregunta con citas y genera/descarga podcasts, videos, decks, quizzes y mapas mentales desde Claude Code, sin gastar tokens en la síntesis. Ojo: usa APIs internas no documentadas de Google que pueden romperse o limitarte, y el login guarda cookies/token de tu cuenta: trátalo como una credencial y prefiere una cuenta dedicada.",
+    "estrellas": 20650,
+    "relacionada_con": [
+      "claude-obsidian",
+      "mirabase"
+    ],
+    "instalacion": "npx skills add teng-lin/notebooklm-py  # y el CLI: uv tool install \"notebooklm-py[browser]\"",
+    "ejemplo_uso": "\"Crea un notebook con estos 20 PDFs, pregúntale los temas clave con citas y genera un podcast de audio\".",
+    "agregado": "2026-12-24",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "prompt-master",
+    "nombre": "Prompt Master",
+    "tipo": "skill",
+    "autor": "nidhinjs",
+    "url": "https://github.com/nidhinjs/prompt-master",
+    "descripcion": "Skill que escribe el prompt correcto para la herramienta destino (Claude Code, ComfyUI, Midjourney, Sora y 30+ perfiles): extrae la intención, hace máximo 3 preguntas si falta algo, elige plantilla y audita tokens para no re-promptear. MIT, solo Markdown. El autor recomienda subir el ZIP a claude.ai; en Claude Code se clona a ~/.claude/skills.",
+    "estrellas": 17404,
+    "relacionada_con": [],
+    "instalacion": "git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master",
+    "ejemplo_uso": "\"/prompt-master: necesito un prompt para ComfyUI que cambie el outfit de esta foto manteniendo la pose\".",
+    "agregado": "2026-12-24",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "context-attachment-manager",
+    "nombre": "Context Attachment Manager (CAM)",
+    "tipo": "plugin",
+    "autor": "chipfighter",
+    "url": "https://github.com/chipfighter/context-attachment-manager",
+    "descripcion": "Plugin que indexa localmente las imágenes de sesiones largas y deja IDs cortos en su lugar: tras la compactación, Claude Code recupera la captura o el borrador original que le describas, sin reenviar todo cada turno. Ojo: su proxy local puede leer cuerpos de petición y cabeceras de autenticación, se actualiza solo desde GitHub y en la prueba del autor costó ~20% más aunque usó menos tokens de entrada; revisa su guía de instalación y seguridad antes.",
+    "estrellas": 971,
+    "relacionada_con": [
+      "context-mode",
+      "claude-mem",
+      "mirabase"
+    ],
+    "instalacion": "Pega en Claude Code: Install Context Attachment Manager using this guide. https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md",
+    "ejemplo_uso": "\"Vuelve al primer borrador de la pantalla, el que tenía el corazón donde estaba, y compáralo con el actual\".",
+    "agregado": "2026-12-24",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "walk-in-skill",
+    "nombre": "Walk-In Skill",
+    "tipo": "plugin",
+    "autor": "Motionsites-AI",
+    "url": "https://github.com/Motionsites-AI/walk-in-skill",
+    "descripcion": "Plugin/skill para sitios web que se recorren al hacer scroll, como entrar caminando a un negocio (panadería, barbería, gym), con el film siguiendo el scroll cuadro a cuadro; trae 6 sitios open source completos con sus prompts. Creado el 21 dic 2026, solo 3 commits: muy joven, y el resultado depende de tu video/fotos del lugar; es también vitrina de las plantillas de MotionSites.",
+    "estrellas": 239,
+    "relacionada_con": [
+      "immersive-section",
+      "transitions-dev"
+    ],
+    "instalacion": "/plugin marketplace add Motionsites-AI/walk-in-skill  y luego  /plugin install walk-in@walk-in-skill",
+    "ejemplo_uso": "\"Haz un sitio walk-in para mi barbería: que al bajar el scroll entres por la puerta hasta la silla y puedas reservar\".",
+    "agregado": "2026-12-24",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
     }
   }
 ]
