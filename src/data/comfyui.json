@@ -202,5 +202,53 @@
     "nodos": "ComfyUI-GGUF (vía Manager) si usas la versión GGUF; cuenta de Hugging Face para bajar los archivos. Dependencia dura del LoRA de Klein 9B: no sirve para Klein 4B.",
     "logra": "Ponerle a la modelo el traje de otra foto siguiendo su pose exacta, con dos imágenes y un prompt preciso. Buena alternativa al de Qwen si ya tienes FLUX.2 Klein instalado.",
     "agregado": "2026-12-23"
+  },
+  {
+    "id": "mickmumpitz-studio",
+    "nombre": "Mickmumpitz Studio: 11 workflows de cine con MiniMax H3",
+    "tipo": "workflow",
+    "autor": "Mickmumpitz (GitHub)",
+    "url": "https://github.com/mickmumpitz/mickmumpitz-studio",
+    "descripcion": "Pack gratis (MIT) publicado el 22 de diciembre de 2026: 11 workflows de ComfyUI que corren a mano, más un agente beta para Hermes que los maneja por chat. Probado por el autor en 32 GB de VRAM (tu GPU) y 96 GB; 12–15 GB solo para borradores según la comunidad. Caveats: pide ~120 GB de disco libre y 64 GB de RAM recomendados (32 mínimo), los personajes de ejemplo son solo educativos/no comerciales, y MiniMax H3 tiene licencia comunitaria con límites regionales (EE. UU., UE, Reino Unido y Corea del Sur deben pedir la licencia gratis).",
+    "modelos": "MiniMax H3 (video, sonido y voz) y MiniMax H3-Image (stills), con LoRA de realismo para el look estándar. Los pesos no vienen en el repo: se descargan de su fuente, cada uno con su licencia. Un clip de 5 s toma ~10–14 min en una RTX 5090 de 32 GB según el autor.",
+    "nodos": "ComfyUI-Mickmumpitz-Nodes 1.7.3 o más nuevo (trae los nodos H3R propios) y los demás node packs que lista su guía de workflows. El agente opcional necesita Hermes con un modelo de chat local y Python 3.11+; los workflows corren sin agente.",
+    "logra": "De la idea a la toma terminada y upscaleada: crear personaje y character sheet, stills/keyframes, turnaround 360°, voz por personaje, video con hasta 4 referencias + voz y sonido, upscale 2x hasta 4K y acabado de cámara (grano, color, look de teléfono/film/VHS), manteniendo caras y voces consistentes entre tomas.",
+    "agregado": "2026-12-24"
+  },
+  {
+    "id": "krea2-cast-canvas",
+    "nombre": "Krea 2 Cast Canvas: un LoRA por personaje en la misma imagen",
+    "tipo": "workflow",
+    "autor": "AusBoss (Civitai)",
+    "url": "https://civitai.com/models/3091610/krea-2-cast-canvas-or-a-lora-for-each-character",
+    "descripcion": "Workflow gratis de Civitai publicado el 22–23 de diciembre de 2026: dibujas una caja por persona (2 o 3 personajes) y eliges el LoRA de cada caja, para que las caras no se mezclen. Modo de muchas imágenes desde una lista para repetir la escena cambiando el elenco. Caveats: deja Draft encendido (sin él, lo que sostiene uno puede pasar a la mano del otro) y un objeto pequeño puede caer en la persona equivocada; se arregla con otra seed.",
+    "modelos": "Krea 2 Turbo fp8 (krea2_turbo_fp8_scaled, 13.1 GB), text encoder Qwen3-VL 4B fp8 (5.24 GB), VAE de Qwen Image (254 MB) y SAM 3.1 multiplex fp16 (1.75 GB) para encontrar a cada persona, más los LoRAs de personaje que uses. Corre en una tarjeta de 8 GB según el autor, así que en tus 32 GB vas sobrado.",
+    "nodos": "AusBoss nodes 2.34.0 o más nuevo y ComfyUI 0.45.3 o más nuevo. Nada más.",
+    "logra": "Meter dos o tres personajes con LoRA propio en una sola imagen de Krea 2, cada uno en su sitio y con su cara, y generar tandas de escenas cambiando quiénes actúan sin rehacer el workflow.",
+    "agregado": "2026-12-24"
+  },
+  {
+    "id": "sandtie-promptrig",
+    "nombre": "SandTie PromptRig: prompts de MiniMax H3 sin escribir el muro de texto",
+    "tipo": "workflow",
+    "autor": "sandpies (GitHub / Hugging Face)",
+    "url": "https://github.com/sandpies/ComfyUI-SandTie-PromptRig",
+    "descripcion": "Nodo gratis (MIT) actualizado el 23 de diciembre de 2026 (v1.3.0) con 2 workflows de ejemplo listos para correr. Arma por ti el prompt estricto de 6 campos que pide MiniMax H3 desde diales de director (cámara, luz, estilo, lugar, acción…) y una 'Reference Bible' de elenco reutilizable. El modo CPU Tie corre con 0 VRAM y sin LLM; opcionalmente un LLM local (Ollama, llama.cpp, LM Studio, vLLM) escribe el prompt. Caveat: es un nodo nuevo y complejo; el render sigue necesitando los modelos H3 de serie y su licencia comunitaria con límites regionales.",
+    "modelos": "Para generar: MiniMax H3 Ref2VA int8 (minimax_h3_ref2va_int8_convrot) o FastH3 OmniRef, text encoder Qwen3-VL-32B nvfp4, VAE de video int8 y VAE de audio fp32, todo de Comfy-Org/MiniMax-H3. El nodo en sí no consume VRAM en modo prompt.",
+    "nodos": "El propio pack ComfyUI-SandTie-PromptRig (clonar en custom_nodes) y ComfyUI v0.38.0 o más nuevo. Sin dependencia de su motor mayor Hand-Tie-Clips.",
+    "logra": "Dirigir tomas H3 de 5–15 s con ritmo por beats, elenco y voces consistentes entre workflows, y convertir un video de referencia en beats de movimiento/cámara, sin teclear a mano el formato de prompt de H3.",
+    "agregado": "2026-12-24"
+  },
+  {
+    "id": "strataring",
+    "nombre": "StrataRing: modelos BF16 completos en GPUs de 8–12 GB",
+    "tipo": "workflow",
+    "autor": "alexeyvolkoff (Civitai / GitHub)",
+    "url": "https://civitai.com/models/3081627/strataring-run-full-26-40-gb-bf16-dit-models-on-8-12-gb-gpus-comfyui-node-starter-workflows",
+    "descripcion": "Nodo gratis y open source (Apache-2.0; uso personal/local) con 4 workflows de arranque en ZIP, actualizado a v0.1.8 esta semana. Transmite los bloques del modelo desde la RAM del sistema para correr DiTs BF16 de 26–40 GB sin artefactos de cuantización a 4 bits. Caveats honestos: pide mucha RAM del sistema (48–64 GB para modelos BF16 de 26–40 GB), es CUDA/NVIDIA, y cada modelo conserva su licencia (MiniMax H3 la suya, con límites regionales). Con tus 32 GB de VRAM te sirve para correr el BF16 completo sin bajar a int8/GGUF.",
+    "modelos": "Workflows incluidos: Krea 2 Turbo BF16, MiniMax H3 BF16 imagen-a-video con audio estéreo, MiniMax H3 con guía de audio (lip-sync) y Z-Image-Turbo BF16. Benchmarks del autor en 12 GB: H3 BF16 768p hasta 15 s con ~6.4–9.1 GB de VRAM pico; Krea 2 BF16 con 3.05 GB pico.",
+    "nodos": "ComfyUI-StrataRing desde ComfyUI-Manager (buscar StrataRing), comfy node install strataring o clonando el repo en custom_nodes. PyTorch + CUDA puros, sin dependencias Python extra. El nodo se pone después de los LoraLoader y antes del sampler en tus propios workflows.",
+    "logra": "Correr la versión BF16 completa y exacta de modelos grandes de imagen y video (Krea 2, MiniMax H3, Z-Image, Qwen-Image, Flux, Wan, LTX-2) en tarjetas normales, incluida una ruta de lip-sync guiada por audio con H3.",
+    "agregado": "2026-12-24"
   }
 ]
