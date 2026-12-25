@@ -346,5 +346,29 @@
     "nodos": "La mayoría usa solo nodos nativos de ComfyUI; cada carpeta lista los packs que su workflow necesita, si alguno.",
     "logra": "Una biblioteca única y verificada para edición de video (quitar persona, día a noche, alpha matte, character swap, relight, upscale/restauración SeedVR2, lip-sync InfiniteTalk) sin cazar workflows sueltos por Civitai.",
     "agregado": "2026-12-25"
+  },
+  {
+    "id": "pixrenderer",
+    "nombre": "PixRenderer: de greybox/depth a video terminado, con pase 4K",
+    "tipo": "workflow",
+    "autor": "Enderfga (GitHub / Hugging Face)",
+    "url": "https://github.com/Enderfga/PixRenderer",
+    "descripcion": "Código y pesos Apache 2.0 publicados el 25 de diciembre de 2026, con workflows de ComfyUI en la carpeta comfyui/ del repo y pesos en huggingface.co/Enderfga/PixRenderer. Convierte un video de estructura (greybox, mapa semántico, depth, dibujo, nube de puntos, esqueleto o body mesh) en video terminado guiado por prompt y primer frame o imagen de referencia, en streaming de 12 frames con memoria fija sin importar el largo. Caveats: requiere GPU CUDA, no genera audio, el motor tiempo-real de 2 GPU del paper no está en esta release y parte de los datos de entrenamiento no se redistribuye por términos de origen, aunque los pesos son Apache 2.0.",
+    "modelos": "Modelo 5B basado en Wan2.2-TI2V-5B sin VAE en inferencia (encoder de estructura 5.5M + readout 26.7M); refiner 4K basado en FlashVSR-v1.1 que lleva el clip a 3840x2112. VRAM: 24 GB en modo streaming, 32 GB para el modelo offline de mayor calidad (justo tu GPU); primera descarga ~10 GB de pesos + 11 GB del text encoder de Wan.",
+    "nodos": "Tres nodos propios: PixRenderer Loader, PixRenderer Render y PixRenderer 4K, con entrada/salida VIDEO de ComfyUI.",
+    "logra": "Motion control y previz serios: animar un personaje o escena desde un animatic, un esqueleto o un render gris de motor de juego manteniendo proporciones, y terminarlo en 4K.",
+    "agregado": "2026-12-25"
+  },
+  {
+    "id": "comfyui-video-stabilizer",
+    "nombre": "ComfyUI Video Stabilizer: estabilizar, restaurar el shake y outpaint de bordes",
+    "tipo": "workflow",
+    "autor": "nomadoor (GitHub)",
+    "url": "https://github.com/nomadoor/ComfyUI-Video-Stabilizer",
+    "descripcion": "Pack de nodos gratis (MIT) actualizado el 23 de diciembre de 2026, instalable por ComfyUI Manager, con workflows de ejemplo de outpainting con Wan2.1 VACE y Wan2.2 VACE-Fun. Estabiliza el shake de cámara, guarda el movimiento removido para reaplicarlo después de editar o regenerar el clip, añade shake artificial determinista y expone como máscara los bordes expuestos para que una IA los outpainte sin perder campo de visión. Caveat: las transiciones graduales (dissolves) no se detectan como cortes.",
+    "modelos": "El estabilizador en sí no usa modelos de difusión (tracking de rasgos u optical flow denso); los ejemplos de outpaint usan Wan2.1 VACE / Wan2.2 VACE-Fun, los mismos de la entrada Wan VACE de esta pestaña. VRAM del estabilizador no declarada en el README.",
+    "nodos": "Video Stabilizer Classic, Video Stabilizer Flow, Video Stabilizer Motion Apply y Video Stabilizer Shake Generator (más versión Manual con pan/tilt/roll/zoom).",
+    "logra": "Quitar el temblor para editar o regenerar un clip con IA y devolverle el movimiento natural de cámara al final, o darle feel handheld a una toma estática.",
+    "agregado": "2026-12-25"
   }
 ]
