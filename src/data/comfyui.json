@@ -250,5 +250,101 @@
     "nodos": "ComfyUI-StrataRing desde ComfyUI-Manager (buscar StrataRing), comfy node install strataring o clonando el repo en custom_nodes. PyTorch + CUDA puros, sin dependencias Python extra. El nodo se pone después de los LoraLoader y antes del sampler en tus propios workflows.",
     "logra": "Correr la versión BF16 completa y exacta de modelos grandes de imagen y video (Krea 2, MiniMax H3, Z-Image, Qwen-Image, Flux, Wan, LTX-2) en tarjetas normales, incluida una ruta de lip-sync guiada por audio con H3.",
     "agregado": "2026-12-24"
+  },
+  {
+    "id": "comfy-draftsman-mcp",
+    "nombre": "Comfy Draftsman MCP: que Claude Code arme tus workflows",
+    "tipo": "mcp",
+    "autor": "EnragedAntelope (Civitai / GitHub)",
+    "url": "https://civitai.com/models/3093074/never-wire-a-comfyui-workflow-again-make-your-ai-do-it-comfy-draftsman-mcp",
+    "descripcion": "Servidor MCP gratis y open source (MIT) publicado en Civitai el 24 de diciembre de 2026, con workflows de ejemplo para Krea 2, MiniMax H3 imagen/video y MOSS-Image. Se conecta a tu ComfyUI local para que Claude Code, Codex u otro agente inspeccione tus nodos y modelos instalados, construya y conecte el workflow, lo valide, lo corra de prueba y lo guarde; también repara workflows viejos, limpia workflows descargados y porta grafos entre familias de modelos. Caveats: el repo existe desde julio de 2026 (lo nuevo es la publicación en Civitai), corre local pero si tu agente vive en la nube ve lo conversado, y el ejemplo Kitchen Sink pide packs extra. Repo: github.com/EnragedAntelope/comfy-draftsman.",
+    "modelos": "Agnóstico: trabaja con cualquier modelo que tu ComfyUI pueda correr; la VRAM depende del modelo que uses, no del MCP.",
+    "nodos": "Python 3.11+ con uv o pip y una instancia de ComfyUI corriendo (por defecto http://127.0.0.1:8188). Instalación citada: claude mcp add comfy-draftsman -s user -e COMFYUI_URL=http://127.0.0.1:8188 -- uvx comfy-draftsman@latest. Los ejemplos simples usan nodos nativos; el Kitchen Sink necesita LoRA Manager, EA LM Studio, Impact Pack, Impact Subpack y SaveImageWithMetaDataUniversal.",
+    "logra": "Pedirle a tu agente de código que monte, repare o migre un workflow de ComfyUI por ti, validado contra tu instalación real, en vez de cablear nodos a mano.",
+    "agregado": "2026-12-25"
+  },
+  {
+    "id": "character-sheet-maker",
+    "nombre": "Character Sheet Maker: 8 vistas de tu personaje sin nodos custom",
+    "tipo": "workflow",
+    "autor": "Bravikron (Civitai)",
+    "url": "https://civitai.com/models/3093285/character-sheet-maker-or-8-views-your-lora-no-custom-nodes-or-krea-2-moss-image",
+    "descripcion": "Workflow JSON gratis publicado el 24 de diciembre de 2026, en versiones Krea 2 y MOSS-Image, usando solo nodos integrados de ComfyUI. Describes el personaje una vez y genera una hoja etiquetada con 4 vistas de cuerpo completo (frente, tres cuartos, lado y espalda) más 4 expresiones, cada vista también guardada como PNG separado, con slot opcional para tu propio LoRA de personaje. Caveats honestos del autor: marcas laterales y manos pueden fallar, sin LoRA la cara puede cambiar un poco entre vistas y a veces hay que rehacer una fila. Gratis también para trabajo comercial, pero no vender el workflow ni ponerlo tras paywall.",
+    "modelos": "Versión Krea 2: krea2_turbo_fp8_scaled, qwen3vl_4b_fp8_scaled y qwen_image_vae (ComfyUI 0.36+). Versión MOSS-Image: moss_image_base_bf16, qwen3.5_9b_int8_convrot y flux2-vae (ComfyUI 0.42+). Medido en una RTX 5060 Ti de 16 GB con pico de 15.3 GB de VRAM: con tus 32 GB vas sobrado. MOSS-Image es Apache 2.0; Krea 2 va bajo su licencia comunitaria.",
+    "nodos": "Ninguno custom: solo nodos nativos de ComfyUI.",
+    "logra": "Hojas de personaje consistentes para usar como referencias en video (MiniMax H3, Wan) o para entrenar/documentar un LoRA, en una sola corrida de ~90 segundos con Krea 2.",
+    "agregado": "2026-12-25"
+  },
+  {
+    "id": "minimax-h3-vfx-runcomfy",
+    "nombre": "MiniMax H3 VFX: editar un video con imagen de referencia y ControlNet",
+    "tipo": "workflow",
+    "autor": "Mickmumpitz (vía RunComfy)",
+    "url": "https://www.runcomfy.com/comfyui-workflows/minimax-h3-vfx-comfyui-workflow",
+    "descripcion": "Workflow de edición de video publicado el 23 de diciembre de 2026 en RunComfy (el JSON se descarga gratis sin cuenta; correrlo en su nube sí cuesta créditos). Combina los workflows H3-IMAGE, H3-VFX PREPROCESS y H3-VFX de Mickmumpitz en un solo canvas: una imagen de referencia guía el nuevo look y un pase de bordes, pose o depth vía ControlNet sigue las formas y el movimiento del video original, con máscara de control opcional para edición local y modo solo-prompt. Caveats: la página no declara VRAM (la ruta INT8 pruned es la que suele correr en 24–32 GB con offload, sin garantía) y MiniMax H3 tiene licencia comunitaria con límites regionales que excluyen EE. UU., UE, Reino Unido y Corea del Sur.",
+    "modelos": "MiniMax H3 Ref2VA pruned INT8 (minimax_h3_ref2va_pruned_int8_convrot), encoder qwen3vl_32b_minimax_h3_nvfp4_awq, VAEs de video y audio H3, MiniMax H3 Fun ControlNet Union INT8, LoRA Turbo v4 para el preset de 8 pasos, SDPose, Depth Anything 3 y SAM 3.1.",
+    "nodos": "KJNodes, ComfyUI-Mickmumpitz-Nodes, Comfyui-MMH3-UltimateUpscale, rgthree-comfy y Comfyui CoTracker Node; el resto es nativo.",
+    "logra": "Cambiar vestuario, diseño de producto o acabado en un clip ya grabado sin regrabar la escena, manteniendo cámara, movimiento, timing y aspecto del original.",
+    "agregado": "2026-12-25"
+  },
+  {
+    "id": "prefixstream-h3-long-video",
+    "nombre": "PrefixStream: tomas MiniMax H3 de 60+ segundos en una sola toma",
+    "tipo": "workflow",
+    "autor": "knoic (pack) / The AI Brief (workflow y tutorial)",
+    "url": "https://theaibriefyt.com/workflows/minimax-h3-long-video-prefixstream",
+    "descripcion": "Workflow gratis con JSON y ZIP descargables de la página, explicado en el tutorial de YouTube de The AI Brief del 23 de diciembre de 2026 (youtube.com/watch?v=Ln2B0PXg-Q8). Encadena clips H3 de 8 segundos reutilizando los últimos 39 frames del anterior como arranque del siguiente, con storyboard, ramas para tomas alternativas y export continuo; el autor logró tomas de 65 segundos en una GPU de 16 GB. El pack PrefixStream es MIT y va por v2.9.0, con mask edit experimental vía SAM 3.1. Caveats: puede haber deriva de rostro/ropa y pérdida de nitidez en tomas largas, y MiniMax H3 conserva su licencia comunitaria con límites regionales (excluye EE. UU.). Repo: github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream.",
+    "modelos": "MiniMax H3 Ref2VA pruned INT8 (minimax_h3_ref2va_pruned_int8_convrot, 21 GB), encoder qwen3vl_32b_minimax_h3_nvfp4_awq (15.7 GB), VAEs de video fp16 y audio fp32 de H3 y LoRA Pika H3 Flex. Probado en RTX 5070 Ti de 16 GB con 64 GB de RAM a 640x448 y 24 fps: cómodo en tus 32 GB.",
+    "nodos": "ComfyUI-MiniMaxH3-PrefixStream, KJNodes, VideoHelperSuite y LayerStyle; ComfyUI 0.48 o más nuevo.",
+    "logra": "Videos H3 largos con diálogo y sonido en una sola toma continua, rehaciendo solo el clip que salga mal sin perder el resto de la escena.",
+    "agregado": "2026-12-25"
+  },
+  {
+    "id": "pm-goat-director",
+    "nombre": "PM GOAT Director: storyboard por segmentos para películas MiniMax H3",
+    "tipo": "workflow",
+    "autor": "Prompt Mastery (GitHub)",
+    "url": "https://github.com/promptmastery/ComfyUI-PM-GOAT-Director",
+    "descripcion": "Workflow gratis y open source (MIT) con ejemplo incluido (example_workflows/PM_GOAT_Director.json), repo creado el 21 de diciembre de 2026 y tutorial V2 en YouTube esta semana (youtube.com/watch?v=erB8o27W9tQ). Es una mesa de storyboard para videos H3 largos en una toma: generas un segmento, lo revisas y lo retiras hasta aprobarlo, y el siguiente continúa desde el aprobado sin costura visible; soporta referencias de imagen y voz, lip-sync a una pista de audio, arreglar un segmento sin tocar el resto y construir la película final. Caveats: solo local, porque guarda latents entre segmentos, y MiniMax H3 tiene licencia comunitaria con límites regionales (excluye EE. UU.).",
+    "modelos": "Híbrido oficial FL2VA/Ref2VA de MiniMax H3 (minimax_h3_hybrid_fl2va_ref2va_b25-49-int8), encoder qwen3vl_32b_minimax_h3_int8_convrot, VAEs de video y audio H3, LoRA Pika Flex, LoRA DMD de 8 pasos y latent upscaler H3. VRAM recomendada 12–16 GB según el tutorial (8 GB debería funcionar): sobrado en tus 32 GB.",
+    "nodos": "PM GOAT Director + Audio Lock, ComfyUI con soporte MiniMax H3, ComfyUI-H3-Motion-Context 0.9.3+, Comfyui-MMH3-UltimateUpscale y KJNodes para el parche SageAttention del ejemplo.",
+    "logra": "Dirigir una película H3 segmento a segmento con aprobación por toma, en vez de generar el video entero a ciegas y descartarlo completo si una parte falla.",
+    "agregado": "2026-12-25"
+  },
+  {
+    "id": "wan21-vace-vram16",
+    "nombre": "Wan 2.1 VACE en 16 GB: V2V, copiar movimiento y outpainting",
+    "tipo": "workflow",
+    "autor": "VRAM16 (ullu-egg)",
+    "url": "https://vram16.ullu-egg.com/en/models/wan2-1-vace/",
+    "descripcion": "Workflows JSON gratis (UI y API, más PNG con el grafo) publicados y medidos el 24 de diciembre de 2026 en una RTX 5080 de 16 GB. Un solo modelo Wan 2.1 VACE 14B hace referencia imagen-a-video, copia de movimiento con bordes o depth, video-a-video, outpainting de clip cuadrado a panorámico y base para inpainting/pose. Todo Apache 2.0, uso comercial permitido con derechos sobre tus clips fuente. Caveats: el modelo es de mayo de 2025 (lo nuevo es la página con workflows probados), no genera audio, usa 17–25 GB de RAM del sistema (64 GB cómodo) y los bordes Canny con umbral bajo pueden quedarse como líneas en el video.",
+    "modelos": "Wan2.1_14B_VACE-Q4_K_M.gguf (10.8 GB), LoRA lightx2v de 4 pasos (0.63 GB), encoder umt5_xxl_fp8_e4m3fn_scaled (6.7 GB), wan_2.1_vae (0.25 GB) y Depth Anything 3 Base opcional (0.5 GB, Apache 2.0). Picos medidos: 13.1 GB de VRAM a 832x480, 13.6 GB copiando movimiento y 14.8 GB a 1280x720.",
+    "nodos": "ComfyUI-GGUF de city96; el resto nodos nativos, incluido WanVaceToVideo y el Depth Anything 3 nativo para el pase de depth.",
+    "logra": "Editar video con un modelo abierto y comercialmente seguro: rehacer un clip siguiendo su movimiento, extender el encuadre o animar desde una referencia, sin la licencia regional de MiniMax H3.",
+    "agregado": "2026-12-25"
+  },
+  {
+    "id": "sensenova-u16-motion-graphics",
+    "nombre": "SenseNova U1.6 Motion Graphics: texto exacto que se mueve",
+    "tipo": "workflow",
+    "autor": "The AI Brief",
+    "url": "https://theaibriefyt.com/workflows/sensenova-u16-motion-graphics",
+    "descripcion": "Workflow gratis con JSON, ZIP y paquete completo en Gumroad, del video de The AI Brief del 24 de diciembre de 2026. Dos etapas en un canvas: SenseNova U1.6 genera fotogramas con texto preciso (precios, títulos, infografías) y MiniMax H3 los convierte en clips motion-graphics de 15 segundos. Caveats honestos: el video fue patrocinado por SenseNova, un clip de 15 s tardó ~36 minutos en la máquina del autor (16 GB), y la etapa H3 sigue bajo la licencia comunitaria de MiniMax con límites regionales; SenseNova U1.6 sí es Apache 2.0.",
+    "modelos": "SenseNova U1.6 8B INT8 (sensenova_u1.6_8b_mot_int8_convrot, 17.6 GB) + LoRA Turbo de 8 pasos para las imágenes; MiniMax H3 Singularity Ref2VA v3 INT8, encoder qwen3vl_32b_minimax_h3_nvfp4_awq y VAEs H3 para los clips. Pico medido ~15.6 GB de VRAM en una RTX 5070 Ti de 16 GB con 64 GB de RAM (la guía de SenseNova pide 24 GB): entra en tus 32 GB.",
+    "nodos": "Etapa de imagen solo con nodos integrados; etapa de video con KJNodes y FearNworks (comfyui_fearnworksnodes). ComfyUI 0.46 o más nuevo.",
+    "logra": "Anuncios, títulos cinéticos e infografías animadas donde el texto en pantalla sale bien escrito, algo que los modelos de video solos suelen garabatear.",
+    "agregado": "2026-12-25"
+  },
+  {
+    "id": "the-frizzy1-workflows",
+    "nombre": "The_frizzy1 Workflows: 66 workflows gratis de baja VRAM auditados",
+    "tipo": "sitio",
+    "autor": "The_frizzy1 (GitHub)",
+    "url": "https://github.com/Thefrizzy1/The_frizzy1-Workflows",
+    "descripcion": "Colección gratis (MIT) de 66 workflows de ComfyUI de imagen, video, 3D y audio, auditada el 23 de diciembre de 2026: cada workflow trae carpeta con README, tabla de descargas verificada y su JSON, y los 419 enlaces de modelos fueron chequeados. No es un repo nuevo (existe desde julio de 2026); lo nuevo es la auditoría y actualización de esta semana. Caveats: 23 enlaces de modelos piden login en Hugging Face y aceptar licencia, y algunos modelos son no comerciales o con licencia regional (MiniMax H3 Image excluye EE. UU., FLUX.1 Krea dev es no comercial), marcados en el README.",
+    "modelos": "Workflows Ultimate de 12 GB con solo nodos core, probados en una RTX 3060, y versiones GGUF desde 4 GB de VRAM. Incluye MiniMax H3 Ultimate/Ultimate Max, LTX 2.5 Ultimate con LoRAs VFX, Wan 2.2 Animate, SeedVR2 e InfiniteTalk, entre otros. Todo corre de sobra en tus 32 GB.",
+    "nodos": "La mayoría usa solo nodos nativos de ComfyUI; cada carpeta lista los packs que su workflow necesita, si alguno.",
+    "logra": "Una biblioteca única y verificada para edición de video (quitar persona, día a noche, alpha matte, character swap, relight, upscale/restauración SeedVR2, lip-sync InfiniteTalk) sin cazar workflows sueltos por Civitai.",
+    "agregado": "2026-12-25"
   }
 ]
