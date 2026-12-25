@@ -415,7 +415,9 @@
     "id": "app-store-compliance",
     "instalacion": "git clone https://github.com/mjmirza/app-store-compliance ~/repositories/app-store-compliance\nbash ~/repositories/app-store-compliance/scripts/install.sh --tool claude-code",
     "nombre": "App Store Compliance Playbook",
-    "relacionada_con": [],
+    "relacionada_con": [
+      "paywall-expert"
+    ],
     "tipo": "skill",
     "url": "https://github.com/mjmirza/app-store-compliance"
   },
@@ -1283,7 +1285,8 @@
       "open-code-review",
       "openosint",
       "hexstrike-ai",
-      "claude-red"
+      "claude-red",
+      "gkpacker-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/cloudflare/security-audit-skill"
@@ -1408,7 +1411,8 @@
       "universal-modder",
       "clipy",
       "rea-video",
-      "davinci-resolve-mcp"
+      "davinci-resolve-mcp",
+      "creative-workshop-agents"
     ],
     "tipo": "skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill"
@@ -1732,7 +1736,8 @@
       "100x-engineer-skill",
       "fast-anything",
       "gstack",
-      "pdd-kit"
+      "pdd-kit",
+      "gkpacker-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/alibaba/open-code-review"
@@ -1853,10 +1858,10 @@
     },
     "descripcion": "Marketplace de 23 plugins (199 skills, 134 comandos, 57 agentes): hooks que fuerzan TDD, flujos de git y PR, desarrollo guiado por especificación, revisión de código, documentación y detección de slop, ciclo de vida del proyecto y delegación multi-LLM; se instala solo lo que necesites. Caveats: requiere Claude Code 2.1.16+ y Python 3.9+ para los hooks; los plugins pueden leer o editar tu repo, correr comandos y llamar servicios externos (algunas funciones de red vienen activas por defecto) — revisa cada plugin antes de instalarlo.",
     "ejemplo_uso": "«/attune:mission» para llevar una función de idea a especificación, plan y ejecución, y «/full-review» antes de empujar el PR.",
-    "estrellas": 359,
+    "estrellas": 364,
     "id": "claude-night-market",
-    "instalacion": "/plugin marketplace add athola/claude-night-market y luego /plugin install sanctum@claude-night-market (git), pensive@claude-night-market (revisión) o spec-kit@claude-night-market (spec-driven)",
-    "nombre": "Claude Night Market",
+    "instalacion": "/plugin marketplace add athola/night-market-flow y luego /plugin install sanctum@night-market-flow (git), pensive@night-market-flow (revisión) o spec-kit@night-market-flow (spec-driven)",
+    "nombre": "Night Market Flow (antes Claude Night Market)",
     "relacionada_con": [
       "superpowers",
       "compound-engineering",
@@ -1865,7 +1870,7 @@
       "harness"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/athola/claude-night-market"
+    "url": "https://github.com/athola/night-market-flow"
   },
   {
     "agregado": "2026-12-15",
@@ -2477,7 +2482,8 @@
     "relacionada_con": [
       "icon-design",
       "universal-modder",
-      "claude-video-effects"
+      "claude-video-effects",
+      "agent-sprite-forge"
     ],
     "tipo": "plugin",
     "url": "https://github.com/patch-gg/pixelfx"
@@ -2573,7 +2579,8 @@
       "teardown",
       "scenario-agent-skills",
       "mengto-skills",
-      "opentv"
+      "opentv",
+      "agent-sprite-forge"
     ],
     "tipo": "skill",
     "url": "https://github.com/nexu-io/opengame"
@@ -2889,7 +2896,8 @@
       "claude-video",
       "ffmpeg-skill",
       "rea-video",
-      "cinetic"
+      "cinetic",
+      "creative-workshop-agents"
     ],
     "tipo": "mcp",
     "url": "https://github.com/samuelgursky/davinci-resolve-mcp"
@@ -3040,143 +3048,150 @@
     "url": "https://github.com/githubnext/pdd-kit"
   },
   {
-    "id": "apple-design",
-    "nombre": "Apple Design",
-    "tipo": "skill",
-    "autor": "dickwu",
-    "url": "https://github.com/dickwu/apple-design-skill",
-    "descripcion": "Revisor de diseño UI/UX basado en las Human Interface Guidelines de Apple (123 páginas oficiales): audita y mejora pantallas móviles y de escritorio, y traduce el vocabulario de Apple a Flutter, React Native, Tauri, Electron y SwiftUI. Del reel de Nelson (@nels_ysng).",
-    "estrellas": 9338,
-    "relacionada_con": [
-      "swiftui-expert"
-    ],
-    "instalacion": "npx skills add dickwu/apple-design-skill",
-    "ejemplo_uso": "\"Revisa la pantalla principal de mi app Flutter contra las guías de Apple\" o /apple-design en Claude Code.",
     "agregado": "2026-12-22",
+    "autor": "dickwu",
     "categoria": "diseno",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Revisor de diseño UI/UX basado en las Human Interface Guidelines de Apple (123 páginas oficiales): audita y mejora pantallas móviles y de escritorio, y traduce el vocabulario de Apple a Flutter, React Native, Tauri, Electron y SwiftUI. Del reel de Nelson (@nels_ysng).",
+    "ejemplo_uso": "\"Revisa la pantalla principal de mi app Flutter contra las guías de Apple\" o /apple-design en Claude Code.",
+    "estrellas": 9338,
+    "id": "apple-design",
+    "instalacion": "npx skills add dickwu/apple-design-skill",
+    "nombre": "Apple Design",
+    "relacionada_con": [
+      "swiftui-expert"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/dickwu/apple-design-skill"
   },
   {
-    "id": "swiftui-expert",
-    "nombre": "SwiftUI Expert",
-    "tipo": "skill",
-    "autor": "AvdLee",
-    "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
-    "descripcion": "Enseña a tu agente a escribir SwiftUI como un desarrollador iOS experimentado: manejo de estado (@Observable), composición de vistas, rendimiento, animaciones, Liquid Glass y APIs modernas. Incluye scripts Python para grabar y analizar traces de Instruments. Del reel de Nelson (@nels_ysng).",
-    "estrellas": 3992,
-    "relacionada_con": [
-      "apple-design"
-    ],
-    "instalacion": "npx skills add https://github.com/avdlee/swiftui-agent-skill --skill swiftui-expert-skill",
-    "ejemplo_uso": "\"Usa el skill swiftui expert y revisa mi código SwiftUI buscando mejoras de estado y rendimiento\".",
     "agregado": "2026-12-22",
+    "autor": "AvdLee",
     "categoria": "programacion",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Enseña a tu agente a escribir SwiftUI como un desarrollador iOS experimentado: manejo de estado (@Observable), composición de vistas, rendimiento, animaciones, Liquid Glass y APIs modernas. Incluye scripts Python para grabar y analizar traces de Instruments. Del reel de Nelson (@nels_ysng).",
+    "ejemplo_uso": "\"Usa el skill swiftui expert y revisa mi código SwiftUI buscando mejoras de estado y rendimiento\".",
+    "estrellas": 3992,
+    "id": "swiftui-expert",
+    "instalacion": "npx skills add https://github.com/avdlee/swiftui-agent-skill --skill swiftui-expert-skill",
+    "nombre": "SwiftUI Expert",
+    "relacionada_con": [
+      "apple-design"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill"
   },
   {
-    "id": "sculta",
-    "nombre": "Sculta",
-    "tipo": "mcp",
+    "agregado": "2026-12-23",
     "autor": "wrong-nebula",
-    "url": "https://github.com/wrong-nebula/sculta",
+    "categoria": "imagenes",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Motor 3D en Rust puro (~1.7 MB) para agentes: modela piezas CAD con un lenguaje declarativo, exporta GLB/STEP/STL y rinde vistas previas sin GPU, vía MCP de 4 herramientas o CLI. Alternativa ligera a Blender headless para piezas paramétricas, no para escultura ni animación. Licencia GPL-3.0 y proyecto muy joven (creado el 2 dic 2026); usa --root para limitar dónde puede escribir.",
+    "ejemplo_uso": "\"Usa Sculta para modelar una brida de 80 mm con 4 agujeros y exportarla a STEP y GLB\".",
     "estrellas": 36556,
+    "id": "sculta",
+    "instalacion": "claude mcp add sculta -- npx -y -p sculta-3d sculta-mcp --root /ruta/de/tu/proyecto",
+    "nombre": "Sculta",
     "relacionada_con": [
       "baku",
       "blender-anything"
     ],
-    "instalacion": "claude mcp add sculta -- npx -y -p sculta-3d sculta-mcp --root /ruta/de/tu/proyecto",
-    "ejemplo_uso": "\"Usa Sculta para modelar una brida de 80 mm con 4 agujeros y exportarla a STEP y GLB\".",
-    "agregado": "2026-12-23",
-    "categoria": "imagenes",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "tipo": "mcp",
+    "url": "https://github.com/wrong-nebula/sculta"
   },
   {
-    "id": "deskdive",
-    "nombre": "DeskDive",
-    "tipo": "mcp",
+    "agregado": "2026-12-23",
     "autor": "lymvista",
-    "url": "https://github.com/lymvista/DeskDive",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Control de escritorio para agentes en un binario Rust de ~10-14 MB: observa la pantalla, mueve ratón y teclado y anota encima, vía MCP para Claude Code, Codex, OpenCode o Cursor. Tu entrada física pausa la automatización y las acciones riesgosas piden un clic local de confirmación. Creado el 15 dic 2026, muy joven; pruébalo primero en tareas sin datos sensibles.",
+    "ejemplo_uso": "\"Usa DeskDive para abrir la app, reproducir el error y dejarme una captura anotada\".",
     "estrellas": 5646,
+    "id": "deskdive",
+    "instalacion": "npx skills add lymvista/DeskDive  # o instala el binario y corre: deskdive connect claude-code",
+    "nombre": "DeskDive",
     "relacionada_con": [
       "playwright-mcp",
       "mobile-mcp"
     ],
-    "instalacion": "npx skills add lymvista/DeskDive  # o instala el binario y corre: deskdive connect claude-code",
-    "ejemplo_uso": "\"Usa DeskDive para abrir la app, reproducir el error y dejarme una captura anotada\".",
-    "agregado": "2026-12-23",
-    "categoria": "productividad",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "tipo": "mcp",
+    "url": "https://github.com/lymvista/DeskDive"
   },
   {
-    "id": "gflow-cli",
-    "nombre": "gflow (Google Flow)",
-    "tipo": "plugin",
+    "agregado": "2026-12-23",
     "autor": "ffroliva",
-    "url": "https://github.com/ffroliva/gflow-cli",
+    "categoria": "video",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Plugin + MCP + CLI para Google Flow: genera video Veo 3.1 y Omni e imágenes Nano Banana desde Claude Code, gastando los créditos de tu propia cuenta de Google. Proyecto independiente, no afiliado a Google; requiere iniciar sesión en Flow con tu navegador y cada generación consume créditos, así que revisa el costo antes de lanzar lotes.",
+    "ejemplo_uso": "\"Con gflow, genera un clip Veo de 8 segundos de una ola rompiendo al atardecer y dime cuántos créditos gastó\".",
     "estrellas": 2481,
+    "id": "gflow-cli",
+    "instalacion": "/plugin marketplace add ffroliva/gflow-cli  y luego  /plugin install gflow@gflow-cli",
+    "nombre": "gflow (Google Flow)",
     "relacionada_con": [
       "opentv",
       "scenario-agent-skills"
     ],
-    "instalacion": "/plugin marketplace add ffroliva/gflow-cli  y luego  /plugin install gflow@gflow-cli",
-    "ejemplo_uso": "\"Con gflow, genera un clip Veo de 8 segundos de una ola rompiendo al atardecer y dime cuántos créditos gastó\".",
+    "tipo": "plugin",
+    "url": "https://github.com/ffroliva/gflow-cli"
+  },
+  {
     "agregado": "2026-12-23",
+    "autor": "anomalyco",
     "categoria": "video",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
-  },
-  {
-    "id": "baku",
-    "nombre": "Baku",
-    "tipo": "mcp",
-    "autor": "anomalyco",
-    "url": "https://github.com/anomalyco/baku",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Blender headless pensado para agentes, del equipo de OpenCode: sesiones cálidas por documento, CLI + MCP y la API bpy en JavaScript confinado (Psychoscript), sin Python arbitrario, con snapshots y rollback exacto. Creado el 8 dic 2026; se instala con script curl|sh y su licencia se reporta como no estándar (GPL por enlazar Blender), revísala antes de redistribuir.",
+    "ejemplo_uso": "\"Usa Baku para crear una escena 3D corta, guardar el .blend y exportar un MP4\".",
     "estrellas": 1436,
+    "id": "baku",
+    "instalacion": "curl -fsSL https://anoma.ly/release/baku/cli/stable/install | sh  y luego agrega el MCP: ba mcp --session mi-escena",
+    "nombre": "Baku",
     "relacionada_con": [
       "sculta",
       "blender-anything"
     ],
-    "instalacion": "curl -fsSL https://anoma.ly/release/baku/cli/stable/install | sh  y luego agrega el MCP: ba mcp --session mi-escena",
-    "ejemplo_uso": "\"Usa Baku para crear una escena 3D corta, guardar el .blend y exportar un MP4\".",
-    "agregado": "2026-12-23",
-    "categoria": "video",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "tipo": "mcp",
+    "url": "https://github.com/anomalyco/baku"
   },
   {
-    "id": "mirabase",
-    "nombre": "Mirabase",
-    "tipo": "mcp",
+    "agregado": "2026-12-23",
     "autor": "mirabase",
-    "url": "https://github.com/mirabase/mirabase",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Sistema de contexto open source para agentes: archivos versionados, base de conocimiento y memoria larga en un mismo Space que comparten Claude Code, Codex y Cursor vía MCP, con paquetes de contexto citados y dentro de un presupuesto de tokens. Creado el 7 dic 2026 y subiendo rápido; el servicio hospedado pide cuenta, el motor se puede correr local.",
+    "ejemplo_uso": "\"Guarda esta decisión en Mirabase y mañana recupérala con sus fuentes antes de seguir\".",
     "estrellas": 1254,
+    "id": "mirabase",
+    "instalacion": "npx @mirabase/mcp install",
+    "nombre": "Mirabase",
     "relacionada_con": [
       "claude-mem",
       "hindsight",
@@ -3184,123 +3199,225 @@
       "notebooklm-py",
       "context-attachment-manager"
     ],
-    "instalacion": "npx @mirabase/mcp install",
-    "ejemplo_uso": "\"Guarda esta decisión en Mirabase y mañana recupérala con sus fuentes antes de seguir\".",
-    "agregado": "2026-12-23",
-    "categoria": "memoria",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "tipo": "mcp",
+    "url": "https://github.com/mirabase/mirabase"
   },
   {
-    "id": "open-design",
-    "nombre": "OpenDesign",
-    "tipo": "mcp",
+    "agregado": "2026-12-24",
     "autor": "nexu-io",
-    "url": "https://github.com/nexu-io/open-design",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
     "descripcion": "Workspace de diseño con agentes, local-first y Apache-2.0: prototipos, sitios, dashboards, presentaciones, imágenes y video con 100+ skills, plantillas y 151 sistemas de diseño (DESIGN.md). Se conecta a Claude Code como MCP sin abrir la interfaz. Ojo: es una app externa (escritorio macOS/Windows; en Linux desde el código fuente) y su nube/planes son de pago opcional con créditos; en local usas tus propias llaves.",
+    "ejemplo_uso": "\"Usa open-design para generar una landing con el sistema de diseño de Linear y déjame los archivos del proyecto\".",
     "estrellas": 113373,
+    "id": "open-design",
+    "instalacion": "od mcp install claude  # con la app de OpenDesign ya instalada",
+    "nombre": "OpenDesign",
     "relacionada_con": [
       "ui-ux-pro-max",
       "taste-skill",
       "hyperframes"
     ],
-    "instalacion": "od mcp install claude  # con la app de OpenDesign ya instalada",
-    "ejemplo_uso": "\"Usa open-design para generar una landing con el sistema de diseño de Linear y déjame los archivos del proyecto\".",
-    "agregado": "2026-12-24",
-    "categoria": "diseno",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "si"
-    }
+    "tipo": "mcp",
+    "url": "https://github.com/nexu-io/open-design"
   },
   {
-    "id": "notebooklm-py",
-    "nombre": "notebooklm-py (Gemini Notebook)",
-    "tipo": "skill",
+    "agregado": "2026-12-24",
     "autor": "teng-lin",
-    "url": "https://github.com/teng-lin/notebooklm-py",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "si"
+    },
     "descripcion": "Skill + API de Python no oficial para NotebookLM (hoy Gemini Notebook): importa fuentes en lote, pregunta con citas y genera/descarga podcasts, videos, decks, quizzes y mapas mentales desde Claude Code, sin gastar tokens en la síntesis. Ojo: usa APIs internas no documentadas de Google que pueden romperse o limitarte, y el login guarda cookies/token de tu cuenta: trátalo como una credencial y prefiere una cuenta dedicada.",
+    "ejemplo_uso": "\"Crea un notebook con estos 20 PDFs, pregúntale los temas clave con citas y genera un podcast de audio\".",
     "estrellas": 20650,
+    "id": "notebooklm-py",
+    "instalacion": "npx skills add teng-lin/notebooklm-py  # y el CLI: uv tool install \"notebooklm-py[browser]\"",
+    "nombre": "notebooklm-py (Gemini Notebook)",
     "relacionada_con": [
       "claude-obsidian",
       "mirabase"
     ],
-    "instalacion": "npx skills add teng-lin/notebooklm-py  # y el CLI: uv tool install \"notebooklm-py[browser]\"",
-    "ejemplo_uso": "\"Crea un notebook con estos 20 PDFs, pregúntale los temas clave con citas y genera un podcast de audio\".",
-    "agregado": "2026-12-24",
-    "categoria": "memoria",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+    "tipo": "skill",
+    "url": "https://github.com/teng-lin/notebooklm-py"
   },
   {
-    "id": "prompt-master",
-    "nombre": "Prompt Master",
-    "tipo": "skill",
-    "autor": "nidhinjs",
-    "url": "https://github.com/nidhinjs/prompt-master",
-    "descripcion": "Skill que escribe el prompt correcto para la herramienta destino (Claude Code, ComfyUI, Midjourney, Sora y 30+ perfiles): extrae la intención, hace máximo 3 preguntas si falta algo, elige plantilla y audita tokens para no re-promptear. MIT, solo Markdown. El autor recomienda subir el ZIP a claude.ai; en Claude Code se clona a ~/.claude/skills.",
-    "estrellas": 17404,
-    "relacionada_con": [],
-    "instalacion": "git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master",
-    "ejemplo_uso": "\"/prompt-master: necesito un prompt para ComfyUI que cambie el outfit de esta foto manteniendo la pose\".",
     "agregado": "2026-12-24",
+    "autor": "nidhinjs",
     "categoria": "productividad",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "si",
-      "hermes": "parcial"
-    }
+      "hermes": "parcial",
+      "opencode": "si"
+    },
+    "descripcion": "Skill que escribe el prompt correcto para la herramienta destino (Claude Code, ComfyUI, Midjourney, Sora y 30+ perfiles): extrae la intención, hace máximo 3 preguntas si falta algo, elige plantilla y audita tokens para no re-promptear. MIT, solo Markdown. El autor recomienda subir el ZIP a claude.ai; en Claude Code se clona a ~/.claude/skills.",
+    "ejemplo_uso": "\"/prompt-master: necesito un prompt para ComfyUI que cambie el outfit de esta foto manteniendo la pose\".",
+    "estrellas": 17404,
+    "id": "prompt-master",
+    "instalacion": "git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master",
+    "nombre": "Prompt Master",
+    "relacionada_con": [],
+    "tipo": "skill",
+    "url": "https://github.com/nidhinjs/prompt-master"
   },
   {
-    "id": "context-attachment-manager",
-    "nombre": "Context Attachment Manager (CAM)",
-    "tipo": "plugin",
+    "agregado": "2026-12-24",
     "autor": "chipfighter",
-    "url": "https://github.com/chipfighter/context-attachment-manager",
+    "categoria": "memoria",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Plugin que indexa localmente las imágenes de sesiones largas y deja IDs cortos en su lugar: tras la compactación, Claude Code recupera la captura o el borrador original que le describas, sin reenviar todo cada turno. Ojo: su proxy local puede leer cuerpos de petición y cabeceras de autenticación, se actualiza solo desde GitHub y en la prueba del autor costó ~20% más aunque usó menos tokens de entrada; revisa su guía de instalación y seguridad antes.",
+    "ejemplo_uso": "\"Vuelve al primer borrador de la pantalla, el que tenía el corazón donde estaba, y compáralo con el actual\".",
     "estrellas": 971,
+    "id": "context-attachment-manager",
+    "instalacion": "Pega en Claude Code: Install Context Attachment Manager using this guide. https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md",
+    "nombre": "Context Attachment Manager (CAM)",
     "relacionada_con": [
       "context-mode",
       "claude-mem",
       "mirabase"
     ],
-    "instalacion": "Pega en Claude Code: Install Context Attachment Manager using this guide. https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md",
-    "ejemplo_uso": "\"Vuelve al primer borrador de la pantalla, el que tenía el corazón donde estaba, y compáralo con el actual\".",
-    "agregado": "2026-12-24",
-    "categoria": "memoria",
-    "compatibilidad": {
-      "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+    "tipo": "plugin",
+    "url": "https://github.com/chipfighter/context-attachment-manager"
   },
   {
-    "id": "walk-in-skill",
-    "nombre": "Walk-In Skill",
-    "tipo": "plugin",
+    "agregado": "2026-12-24",
     "autor": "Motionsites-AI",
-    "url": "https://github.com/Motionsites-AI/walk-in-skill",
+    "categoria": "diseno",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
     "descripcion": "Plugin/skill para sitios web que se recorren al hacer scroll, como entrar caminando a un negocio (panadería, barbería, gym), con el film siguiendo el scroll cuadro a cuadro; trae 6 sitios open source completos con sus prompts. Creado el 21 dic 2026, solo 3 commits: muy joven, y el resultado depende de tu video/fotos del lugar; es también vitrina de las plantillas de MotionSites.",
+    "ejemplo_uso": "\"Haz un sitio walk-in para mi barbería: que al bajar el scroll entres por la puerta hasta la silla y puedas reservar\".",
     "estrellas": 239,
+    "id": "walk-in-skill",
+    "instalacion": "/plugin marketplace add Motionsites-AI/walk-in-skill  y luego  /plugin install walk-in@walk-in-skill",
+    "nombre": "Walk-In Skill",
     "relacionada_con": [
       "immersive-section",
       "transitions-dev"
     ],
-    "instalacion": "/plugin marketplace add Motionsites-AI/walk-in-skill  y luego  /plugin install walk-in@walk-in-skill",
-    "ejemplo_uso": "\"Haz un sitio walk-in para mi barbería: que al bajar el scroll entres por la puerta hasta la silla y puedas reservar\".",
-    "agregado": "2026-12-24",
-    "categoria": "diseno",
+    "tipo": "plugin",
+    "url": "https://github.com/Motionsites-AI/walk-in-skill"
+  },
+  {
+    "agregado": "2026-12-25",
+    "autor": "0x0funky",
+    "categoria": "imagenes",
     "compatibilidad": {
       "claude": "si",
-      "opencode": "parcial",
-      "hermes": "parcial"
-    }
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Plugin de skills para arte 2D de videojuegos: de una imagen maestra aprobada genera el set completo de sprites animados (idle, correr, atacar, saltar), mapas recorribles y hasta juegos jugables en el navegador, exportando a Godot, Aseprite, Tiled/LDtk y web. En Trending hoy (+127★). Ojo: necesita una ruta de imagen/video — llave API propia (OpenAI/Gemini/xAI/fal, con costo por generación) o tu CLI de Codex/Grok con sesión iniciada — más Python (numpy/Pillow/scipy) y ffmpeg 5.1+ para video; las exportaciones a editores aún no están verificadas abriéndolas en Godot/Aseprite.",
+    "ejemplo_uso": "\"Haz la imagen maestra de una espadachina de capa verde, vista lateral, y luego anímala: idle, correr, atacar y saltar, empaquetado para Godot y web\".",
+    "estrellas": 7211,
+    "id": "agent-sprite-forge",
+    "instalacion": "claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills  y luego  claude plugin install agent-sprite-forge@agent-sprite-forge",
+    "nombre": "Agent Sprite Forge",
+    "relacionada_con": [
+      "pixelfx",
+      "opengame"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
+    "agregado": "2026-12-25",
+    "autor": "zubair-trabzada",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Skill de SEO orientada a GEO (que ChatGPT, Claude, Perplexity y AI Overviews citen tu sitio): auditoría completa con 5 subagentes en paralelo, puntaje de citabilidad, acceso de crawlers de IA, menciones de marca, schema, llms.txt e informes PDF listos para cliente. MIT, Python 3.10+ en venv aislado. Ojo: el instalador recomendado es curl|bash (mejor clonar y leer install.sh antes), las cifras de mercado del README son del autor y empuja su comunidad de pago para vender el servicio.",
+    "ejemplo_uso": "\"/geo audit https://misitio.com\" para la auditoría GEO+SEO completa, o \"/geo quick\" para una foto de 60 segundos.",
+    "estrellas": 12476,
+    "id": "geo-seo-claude",
+    "instalacion": "git clone https://github.com/zubair-trabzada/geo-seo-claude.git && cd geo-seo-claude && ./install.sh",
+    "nombre": "GEO-SEO Claude",
+    "relacionada_con": [
+      "paywall-expert"
+    ],
+    "tipo": "skill",
+    "url": "https://github.com/zubair-trabzada/geo-seo-claude"
+  },
+  {
+    "agregado": "2026-12-25",
+    "autor": "adaptyteam",
+    "categoria": "productividad",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Plugin/skill nuevo (creado el 24 dic 2026) para decisiones de paywall y precios en apps de suscripción: audita tu paywall, decide si una prueba de precio se lanza, se aguanta o se revierte juzgando por ingreso neto por usuario (con calculadora Python, no de cabeza) y revisa riesgos de App Review. Ojo: solo 2 commits, los benchmarks son del informe de Adapty (solo App Store, conversión por región) y el repo dice ser independiente aunque vive en la org de Adapty; trátalos como cifra de vendedor.",
+    "ejemplo_uso": "\"/paywall-expert test viejo: 4,000 usuarios, 320 compradores a $6.99; nuevo: 4,100 usuarios, 290 a $8.99\".",
+    "estrellas": 1173,
+    "id": "paywall-expert",
+    "instalacion": "/plugin marketplace add adaptyteam/paywall-expert  y luego  /plugin install paywall-expert@paywall-expert  (o como skill: git clone https://github.com/adaptyteam/paywall-expert ~/.claude/skills/paywall-expert)",
+    "nombre": "Paywall Expert (Adapty)",
+    "relacionada_con": [
+      "app-store-compliance",
+      "geo-seo-claude"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/adaptyteam/paywall-expert"
+  },
+  {
+    "agregado": "2026-12-25",
+    "autor": "imagine-art",
+    "categoria": "imagenes",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "si",
+      "opencode": "si"
+    },
+    "descripcion": "MCP local y gratuito con 200+ herramientas creativas offline para agentes: quitar fondos, subtitular y recortar video, limpiar audio, OCR de PDF, convertir a SVG, reparar STL y fuentes, con recetas que combinan herramientas en un trabajo. Creado el 18 dic 2026, Apache-2.0. Ojo: muy joven y con pocas estrellas; el lanzador descarga Python y cada herramienta (y modelos, p. ej. para transcribir) la primera vez que la usas, y cada herramienta/modelo trae su propia licencia.",
+    "ejemplo_uso": "\"Quítale el fondo a esta foto de producto y déjame el recorte transparente con margen parejo\".",
+    "estrellas": 97,
+    "id": "creative-workshop-agents",
+    "instalacion": "npx skills add imagine-art/CreativeWorkshop-for-Agents --skill creative-workshop --agent claude-code --yes  # y conecta el MCP local siguiendo la guía MCP del repo",
+    "nombre": "CreativeWorkshop for Agents",
+    "relacionada_con": [
+      "ffmpeg-skill",
+      "davinci-resolve-mcp"
+    ],
+    "tipo": "mcp",
+    "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents"
+  },
+  {
+    "agregado": "2026-12-25",
+    "autor": "gkpacker",
+    "categoria": "programacion",
+    "compatibilidad": {
+      "claude": "si",
+      "hermes": "parcial",
+      "opencode": "parcial"
+    },
+    "descripcion": "Marketplace nuevo (creado el 24 dic 2026) con 124 skills de auditoría de código por tema — arquitectura/DDD, seguridad, datos, rendimiento, APIs, tests — más audit-tree para correr varias en paralelo, 6 de producto y extras de Elixir/Phoenix. Por defecto solo reporta, no edita. Ojo: 9 commits y pocas estrellas; cada descripción de skill gasta contexto en cada sesión, así que instala solo el grupo general (o las que necesites), y audit-tree con muchos agentes gasta tokens.",
+    "ejemplo_uso": "\"Usa domain-language-audit en el contexto de pedidos\" o corre audit-tree con pocas auditorías primero.",
+    "estrellas": 35,
+    "id": "gkpacker-skills",
+    "instalacion": "/plugin marketplace add gkpacker/skills  y luego  /plugin install general-code-audit@gkpacker-skills",
+    "nombre": "gkpacker Skills (auditorías)",
+    "relacionada_con": [
+      "security-audit-skill",
+      "open-code-review"
+    ],
+    "tipo": "plugin",
+    "url": "https://github.com/gkpacker/skills"
   }
 ]
