@@ -370,5 +370,65 @@
     "nodos": "Video Stabilizer Classic, Video Stabilizer Flow, Video Stabilizer Motion Apply y Video Stabilizer Shake Generator (más versión Manual con pan/tilt/roll/zoom).",
     "logra": "Quitar el temblor para editar o regenerar un clip con IA y devolverle el movimiento natural de cámara al final, o darle feel handheld a una toma estática.",
     "agregado": "2026-12-25"
+  },
+  {
+    "agregado": "2026-12-26",
+    "autor": "FrostCap Tech",
+    "descripcion": "Workflow gratis publicado el 24 de diciembre de 2026 (JSON descargable sin registro en su página, con tutorial en YouTube: youtube.com/watch?v=INYeiXU_lls). Le das una foto y un prompt con el cambio (traje, fondo, cuarto, acción, luz) y un identity lock fijo le pide al modelo mantener cara, edad, tono de piel y pelo; lo que no pides se queda igual. Genera en 8 pasos a ~4K y un switch hace upscale a 8K. Caveats: los ejemplos del autor usaron otro modelo basado en MiniMax H3, así que tu resultado puede variar; la licencia MiniMax H3 no cubre EE. UU., UE, Reino Unido ni Corea del Sur, y el upscaler 4x-UltraSharp es no comercial (CC BY-NC-SA, opcional).",
+    "id": "frostcap-edit-image",
+    "logra": "Cambiarle el outfit, el fondo o la escena a una foto de una modelo manteniendo su cara, en 4K u 8K y sin créditos: útil directo para tus ediciones de fotos y try-on.",
+    "modelos": "MiniMax H3 FL2VA pruned INT8 (19.5 GB, o versión w6a8 de 14.9 GB) + text encoder P-H3 Image INT8 (4.8 GB) + VAE P-H3 Image (2.9 GB) + LoRA P-H3 Edit (1.8 GB); ~29 GB en disco. Probado por el autor en una RTX 5080 de 16 GB (~50 s por imagen), así que corre de sobra en tus 32 GB.",
+    "nodos": "Ningún nodo custom: solo nodos nativos de un ComfyUI actualizado a la última versión.",
+    "nombre": "FrostCap Edit Image: editar una foto con un prompt sin cambiar la cara, hasta 8K",
+    "tipo": "workflow",
+    "url": "https://frostcaptech.com/software/frostcap-edit-image/"
+  },
+  {
+    "agregado": "2026-12-26",
+    "autor": "CCpt5 (GitHub), método de siraxe",
+    "descripcion": "Pack de nodos gratis (MIT) creado el 24 de diciembre de 2026, con workflow de ejemplo H3_Alt_Angle.json. Pone tu clip fijo en una mitad de un canvas doble y MiniMax H3 dibuja la otra mitad como una segunda cámara del mismo momento (reversa, órbita, perfil, close-up, cenital, over-the-shoulder), en sincronía con la acción y el sonido originales, sin LoRA ni modelo de cámara. Caveats: el autor lo comparte tal cual, sin mantenimiento activo prometido; funciona mejor con una sola toma continua (en clips con cortes la segunda cámara tiende a copiar la fuente); el canvas doble hace la corrida 3-4x más lenta; y aplica la licencia regional de MiniMax H3 (excluye EE. UU., UE, Reino Unido y Corea del Sur).",
+    "id": "h3-alt-angle",
+    "logra": "Coverage de edición que no grabaste: el contraplano de un diálogo o la órbita de una escena, generados desde el clip que ya tienes y sincronizados con su audio.",
+    "modelos": "Los 4 archivos estándar de MiniMax H3 de los templates de ComfyUI: modelo FL2VA, text encoder Qwen3-VL (tipo minimax), VAE de video y VAE de audio. VRAM no declarada en el README; con el canvas doble conviene clips cortos (5-12 s) en tus 32 GB.",
+    "nodos": "Tres nodos propios (H3 Alt Angle Setup, Prompt y Split Views) sobre el sampler nativo de ComfyUI; sin paquetes Python extra.",
+    "nombre": "ComfyUI-H3AltAngle: la segunda cámara que no grabaste, desde tu clip",
+    "tipo": "workflow",
+    "url": "https://github.com/CCpt5/ComfyUI-H3AltAngle"
+  },
+  {
+    "agregado": "2026-12-26",
+    "autor": "dimsp1369 (Civitai / GitHub)",
+    "descripcion": "Workflow gratis v3.1 publicado el 24 de diciembre de 2026 en Civitai (JSON descargable, pack MIT). Combina cuantas imágenes de referencia quieras, cada una con un rol (clothing, background, person, style, tattoo, object, details, interior_detail o custom), con MaskEditor por slot para recortar tatuajes, logos o accesorios, y presets de calidad que no upscalean recortes pequeños. Caveats: los pesos de Krea 2 están bajo la Krea 2 Community License, y la página pide los archivos BF16, que son pesados (ver modelos).",
+    "id": "krea2-multi-reference",
+    "logra": "Armar una imagen coherente desde referencias separadas: la persona de una foto, la ropa de otra, el fondo de otra y el estilo de otra, sin que se mezclen los roles.",
+    "modelos": "Krea 2 Turbo BF16 + Qwen3-VL 4B BF16 + VAE de Qwen Image (de Comfy-Org/Krea-2), con dos LoRAs recomendadas precableadas (Krea 2 Style Reference de ostris y TextFusion Refusal-Reduction de Capitan01R). VRAM no declarada en la página; en BF16 el conjunto ronda los 32 GB de pesos, así que en tu GPU toca offload a RAM o usar variantes cuantizadas FP8/NVFP4 si el workflow las acepta.",
+    "nodos": "Solo el pack propio ComfyUI-Krea2-MultiRef (nodos Krea2RefSlot y Krea2MultiRefEncode) más nodos core; sin dependencias pip extra.",
+    "nombre": "Krea 2 Multi-Reference: persona + ropa + fondo + estilo en una sola imagen",
+    "tipo": "workflow",
+    "url": "https://civitai.com/models/3092707/krea-2-multi-reference-workflow"
+  },
+  {
+    "agregado": "2026-12-26",
+    "autor": "BlackMixture (GitHub)",
+    "descripcion": "App local gratis y open source (GPL-3.0, 312 estrellas) que construye y envía grafos API a tu ComfyUI existente, actualizada a v1.3.1 el 25 de diciembre de 2026. Workspaces curados de imagen (Krea 2, FLUX.2 Klein, Qwen Image 2.1, edición multi-referencia con tokens @Image, prompting por regiones, inpaint/outpaint), video (MiniMax H3 texto/primer-último frame/referencias, LTX 2.5/2.3 con audio, Director, Face ID lip-sync, Wan Animate 2, SCAIL 2 motion transfer) y upscale SeedVR2, usable desde el teléfono en tu Wi-Fi o por Tailscale. Caveats: la versión standalone con motor incluido es beta de pago en Patreon (la gratis usa tu ComfyUI); Qwen Image 2.1 es solo investigación y MiniMax H3 tiene licencia regional; los prompts remotos opcionales pueden recibir tus prompts e imágenes si los activas.",
+    "id": "mix-studio",
+    "logra": "Usar los workflows fuertes de ComfyUI sin pelear con el grafo de nodos, y generar desde el teléfono mientras la PC hace el trabajo.",
+    "modelos": "Familias curadas Krea 2, FLUX.2 Klein, Qwen Image 2.1/Edit, MiniMax H3, LTX 2.3/2.5, Wan 2.2 y Wan Animate 2, con guía de descarga según tu hardware. Ruta mínima de 4 GB con offload; recomienda 16 GB para imagen y 24 GB para video grande, así que tus 32 GB cubren todo.",
+    "nodos": "No es un pack de nodos: es una interfaz web local que arma los grafos y detecta tu instalación, modelos y nodos de ComfyUI, guiándote en los archivos que falten.",
+    "nombre": "Mix Studio: interfaz limpia sobre tu ComfyUI, desde la PC o el teléfono",
+    "tipo": "sitio",
+    "url": "https://github.com/BlackMixture/Mix-Studio"
+  },
+  {
+    "agregado": "2026-12-26",
+    "autor": "KadoBOT (GitHub)",
+    "descripcion": "Pack de nodos gratis (MIT, 245 estrellas) actualizado esta semana con su v3: timeline dentro de ComfyUI para autorar, editar y renderizar secuencias MiniMax H3 multi-toma, con memoria visual que trae momentos de clips anteriores a una toma nueva aunque cambie el ángulo, mapa de escena cenital, parches visuales y de audio sobre rangos [In, Out] de un clip ya renderizado, trim/split no destructivo, comping de takes y escritor de historia local o por endpoint compatible con OpenAI. Trae workflow de referencia con sus 25 nodos y un adaptador MCP (65 herramientas) para manejar el Studio desde Claude Code o Codex. Caveats: es un sistema grande con curva de aprendizaje; los ejemplos no descargan modelos solos; y aplica la licencia regional de MiniMax H3.",
+    "id": "h3-continuity-studio",
+    "logra": "Cortos multi-toma con continuidad real de personajes y lugar entre escenas y ángulos, y corregir un pedazo de un clip sin re-renderizarlo entero.",
+    "modelos": "MiniMax H3 estándar: modelo de difusión, text encoder, VAE de video y VAE de audio de tu instalación, más LoRA opcional. VRAM no declarada en el README (depende del modelo H3 que elijas); con tus 32 GB y clips cortos por toma debe correr.",
+    "nodos": "25 nodos propios H3C_* (Timeline, Story, memoria visual, DiskCache, FaceRefiner) más TinyVAE de Kijai para preview en tiempo real en el workflow de referencia.",
+    "nombre": "H3 Continuity Studio: timeline multi-toma con memoria visual y edición por parches",
+    "tipo": "workflow",
+    "url": "https://github.com/KadoBOT/ComfyUI-H3-Continuity-Studio"
   }
 ]
