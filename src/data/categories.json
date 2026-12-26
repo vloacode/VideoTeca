@@ -89,5 +89,12 @@
     "descripcion": "Proyectos de construcción, cemento y acabados.",
     "icono": "ti-building",
     "color": "#b45309"
+  },
+  {
+    "id": "diseno-3d",
+    "nombre": "Diseño 3D",
+    "descripcion": "Blender, modelado, assets e impresión 3D.",
+    "icono": "ti-cube",
+    "color": "#6366f1"
   }
 ]
