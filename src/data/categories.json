@@ -110,5 +110,12 @@
     "descripcion": "Highlights, memes y momentos de baseball, baloncesto y más.",
     "icono": "ti-ball-baseball",
     "color": "#0891b2"
+  },
+  {
+    "id": "amor-fe",
+    "nombre": "Amor y fe",
+    "descripcion": "Frases, relaciones y mensajes de fe que guardaste.",
+    "icono": "ti-hearts",
+    "color": "#c026d3"
   }
 ]
