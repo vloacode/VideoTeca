@@ -1022,7 +1022,8 @@
     "instalacion": "/plugin marketplace add blader/humanizer y luego /plugin install humanizer@humanizer",
     "nombre": "Humanizer",
     "relacionada_con": [
-      "academic-research-skills"
+      "academic-research-skills",
+      "linkedin-skills"
     ],
     "tipo": "plugin",
     "url": "https://github.com/blader/humanizer"
@@ -1066,7 +1067,8 @@
     "relacionada_con": [
       "superpowers",
       "compound-engineering",
-      "jeffallan-claude-skills"
+      "jeffallan-claude-skills",
+      "prompt-agent-engineering"
     ],
     "tipo": "skill",
     "url": "https://github.com/addyosmani/agent-skills"
@@ -1961,7 +1963,8 @@
     "nombre": "Apify MCP Server",
     "relacionada_con": [
       "last30days-skill",
-      "opencli"
+      "opencli",
+      "magic-scraper"
     ],
     "tipo": "mcp",
     "url": "https://github.com/apify/apify-mcp-server"
@@ -2580,7 +2583,8 @@
       "scenario-agent-skills",
       "mengto-skills",
       "opentv",
-      "agent-sprite-forge"
+      "agent-sprite-forge",
+      "claude-code-game-development"
     ],
     "tipo": "skill",
     "url": "https://github.com/nexu-io/opengame"
@@ -3262,7 +3266,9 @@
     "id": "prompt-master",
     "instalacion": "git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master",
     "nombre": "Prompt Master",
-    "relacionada_con": [],
+    "relacionada_con": [
+      "prompt-agent-engineering"
+    ],
     "tipo": "skill",
     "url": "https://github.com/nidhinjs/prompt-master"
   },
@@ -3328,7 +3334,8 @@
     "nombre": "Agent Sprite Forge",
     "relacionada_con": [
       "pixelfx",
-      "opengame"
+      "opengame",
+      "claude-code-game-development"
     ],
     "tipo": "plugin",
     "url": "https://github.com/0x0funky/agent-sprite-forge"
@@ -3349,7 +3356,8 @@
     "instalacion": "git clone https://github.com/zubair-trabzada/geo-seo-claude.git && cd geo-seo-claude && ./install.sh",
     "nombre": "GEO-SEO Claude",
     "relacionada_con": [
-      "paywall-expert"
+      "paywall-expert",
+      "linkedin-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/zubair-trabzada/geo-seo-claude"
@@ -3419,5 +3427,111 @@
     ],
     "tipo": "plugin",
     "url": "https://github.com/gkpacker/skills"
+  },
+  {
+    "id": "linkedin-skills",
+    "nombre": "LinkedIn Skills",
+    "tipo": "plugin",
+    "autor": "sergebulaev",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "estrellas": 6945,
+    "categoria": "productividad",
+    "descripcion": "12 skills de marketing en LinkedIn: redactar posts y comentarios en tu voz, quitar rastros de IA, planificar la semana, optimizar el perfil y monitorear interacciones. Cada skill muestra el borrador y espera tu aprobación antes de publicar. Ojo: las funciones opcionales de leer datos y auto-publicar usan servicios externos (Apify, Publora, Pixfaro) con costo, y la variable LINKEDIN_SKILLS_CUSTOM_POSTER ejecuta el comando que pongas en ella: déjala sin definir.",
+    "instalacion": "/plugin marketplace add sergebulaev/linkedin-skills  y luego  /plugin install linkedin-skills@linkedin-skills",
+    "ejemplo_uso": "\"Escríbeme un post de LinkedIn sobre lo que aprendí lanzando mi app\" o \"Audita este borrador antes de publicarlo\".",
+    "relacionada_con": [
+      "humanizer",
+      "geo-seo-claude"
+    ],
+    "agregado": "2026-12-26",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "magic-scraper",
+    "nombre": "Magic Scraper",
+    "tipo": "mcp",
+    "autor": "Abomination81",
+    "url": "https://github.com/Abomination81/magic-scraper",
+    "estrellas": 575,
+    "categoria": "datos",
+    "descripcion": "Scraper local en Python (creado el 24 dic 2026) que convierte páginas, APIs y documentos en JSON/CSV, traza de dónde salió cada campo (precio, SKU) y reanuda colecciones interrumpidas. Corre sin API key ni navegador para páginas normales; las dinámicas piden Chromium. Ojo: es v3 alpha con 1 commit pese a las estrellas rápidas, y scrapea solo sitios que tengas permiso de leer.",
+    "instalacion": "Clona el repo, instálalo con python -m pip install . y agrega en mcpServers: \"magic-scraper\": {\"command\": \"magic-scraper-mcp\", \"args\": [\"--compact\"]}",
+    "ejemplo_uso": "\"Recoge el catálogo de esta tienda en JSON y dime qué filas no tienen precio\".",
+    "relacionada_con": [
+      "apify-mcp-server"
+    ],
+    "agregado": "2026-12-26",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "prompt-agent-engineering",
+    "nombre": "Prompt & Agent Engineering (O2eg)",
+    "tipo": "skill",
+    "autor": "O2eg",
+    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+    "estrellas": 1539,
+    "categoria": "programacion",
+    "descripcion": "Guía práctica de prompt engineering y desarrollo con agentes (también en español) con 16 skills de proceso: auditar tests, entrar a un código desconocido, revisar si conviene seguir con una función, y revisar una skill/MCP de terceros antes de instalarla. Creado el 10 dic 2026 y subiendo rápido. Ojo: instala solo las skills que uses; las 16 descripciones gastan contexto en cada sesión.",
+    "instalacion": "npx skills add O2eg/prompt-and-agent-engineering",
+    "ejemplo_uso": "\"/test-audit revisa qué errores se le escapan a mis tests\" o pide project-onboarding en un repo nuevo.",
+    "relacionada_con": [
+      "prompt-master",
+      "addyosmani-agent-skills"
+    ],
+    "agregado": "2026-12-26",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "wifi-optimizer",
+    "nombre": "Wi-Fi Optimizer",
+    "tipo": "skill",
+    "autor": "zemul",
+    "url": "https://github.com/zemul/wifi-optimizer",
+    "estrellas": 257,
+    "categoria": "productividad",
+    "descripcion": "Diagnóstico profundo de Wi-Fi en macOS/Windows: primero recoge datos en solo lectura, busca la causa raíz (canal, ancho, AWDL/AirDrop, VPN, DNS) y propone el cambio mínimo con retest antes/después. Enmascara SSID, MAC e IPs al citar la salida y pide tu consentimiento antes de tocar ajustes. Ojo: no cubre Linux y su último push fue hace unas 3 semanas.",
+    "instalacion": "npx skills add zemul/wifi-optimizer",
+    "ejemplo_uso": "\"/wifi-optimizer la videollamada se corta cada tarde, revisa qué pasa\".",
+    "relacionada_con": [],
+    "agregado": "2026-12-26",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "claude-code-game-development",
+    "nombre": "Claude Code Game Development",
+    "tipo": "plugin",
+    "autor": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus/claude-code-game-development",
+    "estrellas": 92,
+    "categoria": "programacion",
+    "descripcion": "Marketplace de 88 plugins, 23 de videojuegos (Godot, Unity, Unreal, Phaser 3, Three.js, multijugador, shaders, playtesting), cada uno con agente, comando y skill, más un manual de desarrollo de juegos. Recibió su primera actualización grande en 82 días el 25-26 dic. Ojo: instala solo el plugin de tu motor, no los 88 (contexto y hooks); el release formal sigue siendo v2.1.0 de septiembre y lo nuevo vive en main sin release.",
+    "instalacion": "/plugin marketplace add HermeticOrmus/claude-code-game-development  y luego  /plugin install godot-development@claude-code-game-development",
+    "ejemplo_uso": "Instala web-game-development y pide \"hazme un Pong jugable en el navegador con Phaser\".",
+    "relacionada_con": [
+      "opengame",
+      "agent-sprite-forge"
+    ],
+    "agregado": "2026-12-26",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   }
 ]
