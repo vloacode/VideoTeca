@@ -347,24 +347,6 @@
     "guardado": "2026-11-22"
   },
   {
-    "titulo": "Apilado de enfoque para fotos macro de relojes",
-    "autor": "Theo",
-    "usuario": "@theomaurand",
-    "url": "https://www.instagram.com/reel/DK7c7LCizMx/",
-    "plataforma": "Instagram",
-    "formato": "Reel",
-    "categoria": "fotografia",
-    "descripcion": "Un creador prueba el apilado de enfoque por primera vez: toma 80 fotos de un reloj y las combina en Photoshop para una nitidez total.",
-    "herramientas": [
-      "Photoshop",
-      "Focus bracketing",
-      "Cámara"
-    ],
-    "portada": "Reloj de lujo sobre un escritorio con luces LED, nítido de punta a punta.",
-    "estado": "publicado",
-    "guardado": "2026-11-22"
-  },
-  {
     "titulo": "Mejora fotos borrosas con la IA de Lupa",
     "autor": "Lupa Ai",
     "usuario": "@lupaupscaler",
@@ -5671,20 +5653,6 @@
     "guardado": "2026-11-25"
   },
   {
-    "titulo": "El secreto para armar la caja infinita",
-    "autor": "Cris Ramos",
-    "usuario": "@crisramoscom",
-    "url": "https://www.instagram.com/reel/DP7PlYXkq8O/",
-    "plataforma": "Instagram",
-    "formato": "Reel",
-    "categoria": "manualidades",
-    "descripcion": "Tutorial para armar una caja infinita decorativa, paso a paso.",
-    "herramientas": [],
-    "portada": "Caja infinita decorada con rosas abriéndose en capas.",
-    "estado": "publicado",
-    "guardado": "2026-11-25"
-  },
-  {
     "titulo": "Textura Dholpuri en pared con pintura Berger",
     "autor": "Vinod Kumar Varma",
     "usuario": "@varma.vinodkumar",
@@ -6086,5 +6054,982 @@
     "portada": "Ingeniero de Anthropic en charla con el esquema del enjambre de agentes en pantalla.",
     "estado": "publicado",
     "guardado": "2026-12-10"
+  },
+  {
+    "titulo": "Corazón de fiera, alma de madre: episodio 7 de la novela con animales",
+    "autor": "TAJO | Dramas",
+    "usuario": "@tajo.dramas",
+    "url": "https://www.instagram.com/reel/DhRSoghDBQI/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "entretenimiento",
+    "descripcion": "Episodio de una miniserie dramática con animales generada con IA: Damián descubre el valor de una familia mientras Mónica desata la furia de Vera.",
+    "herramientas": [
+      "Inteligencia artificial"
+    ],
+    "portada": "Animales protagonistas de una novela dramática con texto del episodio.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Thor era digno: edición cinematográfica de Marvel",
+    "autor": "Caraxes",
+    "usuario": "@caraxes.edits",
+    "url": "https://www.instagram.com/reel/DhM4iSvI8r3/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "entretenimiento",
+    "descripcion": "Edición de fan que compila escenas de Thor y Capitán América en un montaje cinematográfico sobre ser digno.",
+    "herramientas": [
+      "Edición de video"
+    ],
+    "portada": "Thor en luz de niebla en una escena de Marvel.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Puerto Rico entre los mercados de mayor crecimiento en gasto en IA",
+    "autor": "kels",
+    "usuario": "@22_kels",
+    "url": "https://www.instagram.com/reel/DhBs00fhOYG/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Según el estudio AI Builders de Visa citado en el video, Puerto Rico está entre los mercados con crecimiento más rápido en gasto mensual en herramientas de IA y servicios para negocios.",
+    "herramientas": [
+      "Visa AI Builders"
+    ],
+    "portada": "Creador hablando a cámara con el informe de Visa en pantalla.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Fábrica de reels gratis con Google Antigravity",
+    "autor": "R2e2 | AI Agents & Automations",
+    "usuario": "@r2e2.ai",
+    "url": "https://www.instagram.com/reel/Dg3B2wgRuZQ/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Tutorial en español para montar un estudio de reels sin costo con el plan gratuito de Google Antigravity, en cuatro pasos.",
+    "herramientas": [
+      "Google Antigravity"
+    ],
+    "portada": "Pantalla del tutorial con la carpeta de trabajo de reels.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Centro de datos en un dormitorio con 99.99% de disponibilidad",
+    "autor": "Aiden Johnston",
+    "usuario": "@aidendjohnston",
+    "url": "https://www.instagram.com/reel/Dg2E3GvTKAo/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Día 138 de su centro de datos casero: explica los arreglos que mantienen su servidor Linux en línea aunque él esté de viaje, incluido un script watchdog que vigila el Wi-Fi.",
+    "herramientas": [
+      "Linux",
+      "Script watchdog"
+    ],
+    "portada": "Joven en su cuarto con diagramas de su servidor casero.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Cinco documentos antes de lanzar tu app vibe-coded",
+    "autor": "Michael Kocher | AI Automation",
+    "usuario": "@michaelpkocher",
+    "url": "https://www.instagram.com/reel/DgyH-vUpukz/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Advierte que una app vibe-coded puede filtrar datos de clientes y lista cinco documentos: reglas de seguridad, de acceso, de datos, mapa de amenazas y checklist de lanzamiento.",
+    "herramientas": [
+      "Seguridad de aplicaciones"
+    ],
+    "portada": "Creador hablando a cámara frente a fondo oscuro.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Sellbird: un agente de Claude que busca clientes 24/7",
+    "autor": "Jorge Morcuende | Inteligencia Artificial",
+    "usuario": "@jorgemorcuende.ai",
+    "url": "https://www.instagram.com/reel/DgnLzdrKc-0/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Presenta Sellbird, un agente gratuito y de código abierto que busca negocios que encajen con tu cliente ideal y revisa sus webs para encontrar prospectos.",
+    "herramientas": [
+      "Claude",
+      "Sellbird"
+    ],
+    "portada": "Creador en su escritorio con gráficos del agente Sellbird.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "20 cosas que pedirle a Claude para que no demanden tu web",
+    "autor": "Niki Aroca",
+    "usuario": "@niki.aroca",
+    "url": "https://www.instagram.com/reel/DfqOgGco3yg/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Lista de 20 peticiones para Claude o ChatGPT antes de publicar un proyecto vibe-coded, pensada para evitar problemas legales y de seguridad.",
+    "herramientas": [
+      "Claude",
+      "ChatGPT"
+    ],
+    "portada": "Creador con la lista numerada sobreimpresa en pantalla.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Personajes únicos en Blender con el add-on Character DNA",
+    "autor": "Creative 3D ART",
+    "usuario": "@creative.3d.art",
+    "url": "https://www.instagram.com/reel/DgeYLOnss7U/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "diseno-3d",
+    "descripcion": "Muestra Character DNA, un add-on gratuito de Blender para crear personajes 3D con rasgos y expresiones propias sin modelar desde cero.",
+    "herramientas": [
+      "Blender",
+      "Character DNA"
+    ],
+    "portada": "Personaje 3D de piel verde haciendo expresiones faciales.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Quixel Megascans: biblioteca gratuita de assets 3D para Blender",
+    "autor": "Creative 3D ART",
+    "usuario": "@creative.3d.art",
+    "url": "https://www.instagram.com/reel/DgWeE9bT2K1/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "diseno-3d",
+    "descripcion": "Presenta Quixel Megascans, una biblioteca enorme de modelos, texturas y materiales fotorrealistas para dejar de modelar todo desde cero.",
+    "herramientas": [
+      "Blender",
+      "Quixel Megascans"
+    ],
+    "portada": "Assets 3D de rocas, madera y cactus flotando sobre fondo negro.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Claude Code hace cortometrajes sin modelo de video",
+    "autor": "",
+    "usuario": "@fablesam.ai",
+    "url": "https://www.instagram.com/reel/DgR4k8kxg_5/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "El plugin Lemo-Opuscar permite que Claude Code escriba el guion, dibuje cada plano con código y componga la música, con 99 estilos listos.",
+    "herramientas": [
+      "Claude Code",
+      "Lemo-Opuscar"
+    ],
+    "portada": "Planos de un cortometraje generado con código.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Quixel Megascans vuelve a ser gratis en Fab",
+    "autor": "Agniv Duarah | CGI & VFX",
+    "usuario": "@renderrides",
+    "url": "https://www.instagram.com/reel/DfsU5Q2OrYb/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "diseno-3d",
+    "descripcion": "Explica que Epic volvió a hacer gratuita en Fab la biblioteca completa de Quixel Megascans, con más de 23,000 assets escaneados.",
+    "herramientas": [
+      "Quixel Megascans",
+      "Fab"
+    ],
+    "portada": "Presentador frente a micrófono explicando la noticia de Epic.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Texturas realistas en impresiones 3D sin modelarlas",
+    "autor": "Control 3D",
+    "usuario": "@control_3d",
+    "url": "https://www.instagram.com/reel/Dd6FzfIoSbn/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "diseno-3d",
+    "descripcion": "Tutorial para añadir texturas, como acabado de madera, a piezas impresas en 3D usando una app en vez de modelar la textura en Blender.",
+    "herramientas": [
+      "Impresión 3D",
+      "Filamento de madera"
+    ],
+    "portada": "Bloque impreso en 3D con apariencia de madera.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "El coro Voces del Sol crea una tormenta con el cuerpo",
+    "autor": "Voces del Sol",
+    "usuario": "@corovocesdelsol",
+    "url": "https://www.instagram.com/reel/Dcw8y7PtRvR/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "entretenimiento",
+    "descripcion": "Ensayo del espectáculo América: un coro grande de niños y jóvenes crea el efecto sonoro de una tormenta usando solo el cuerpo.",
+    "herramientas": [],
+    "portada": "Directora guiando al coro en una sala amplia de ensayo.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Add-ons de Blender para construir una ciudad más rápido",
+    "autor": "bowski.",
+    "usuario": "@bowskiverse",
+    "url": "https://www.instagram.com/reel/Da2IrJlPDh-/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "diseno-3d",
+    "descripcion": "Cuatro herramientas de Blender que aceleran construir edificios y ciudades completas en 3D.",
+    "herramientas": [
+      "Blender"
+    ],
+    "portada": "Mano con stylus sobre una tableta mostrando un edificio en Blender.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Comedia: la amiga no invitada al viaje a Cancún",
+    "autor": "Andreas Polychronis",
+    "usuario": "@andreaspoly_",
+    "url": "https://www.instagram.com/reel/DMWXmZOuNOL/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "entretenimiento",
+    "descripcion": "Sketch cómico en POV: una joven llora porque sus amigas reservaron un viaje a Cancún sin invitarla y su hermano decide intervenir.",
+    "herramientas": [],
+    "portada": "Escena cómica de la historia del viaje a Cancún.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "25 plugins gratuitos de Claude Code en GitHub",
+    "autor": "Nick Saraev",
+    "usuario": "@nick_saraev",
+    "url": "https://www.instagram.com/reel/DgP6f32vdxA/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Recorre una lista de 25 plugins gratuitos de Claude Code y detalla los primeros cinco, empezando por Ponytail.",
+    "herramientas": [
+      "Claude Code",
+      "GitHub"
+    ],
+    "portada": "Presentador con capturas de los plugins en pantalla.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Que no hackeen tu web vibe-coded: checklist de seguridad",
+    "autor": "Swaraj Bachu",
+    "usuario": "@swaraj.human",
+    "url": "https://www.instagram.com/reel/DgPJZqIJ_Pm/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Petición modelo para Claude: esconder claves API, añadir autenticación, límites de velocidad y cabeceras de seguridad, sanear formularios y auditar el proyecto.",
+    "herramientas": [
+      "Claude",
+      "Seguridad web"
+    ],
+    "portada": "Interfaz animada de seguridad vibe-code sobre el creador.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Lo que un hacker prueba en tu app vibe-coded",
+    "autor": "Ryan Naghibzadeh - App Marketing & Growth",
+    "usuario": "@ryannaghib",
+    "url": "https://www.instagram.com/reel/DgEnfQmuViz/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Lista rápida de vulnerabilidades comunes en apps vibe-coded, como páginas /admin accesibles y IDs de cuenta manipulables en la URL.",
+    "herramientas": [
+      "Seguridad de aplicaciones"
+    ],
+    "portada": "Creador de noche con ejemplos de vulnerabilidades sobreimpresos.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Mejores webs con Claude: una configuración en cuatro partes",
+    "autor": "Nate Herk",
+    "usuario": "@nateherkai",
+    "url": "https://www.instagram.com/reel/DgDaC_BjwGM/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Explica por qué pedirle a Claude una web sin más da resultados genéricos y propone una configuración en cuatro partes, empezando por Taste Skill.",
+    "herramientas": [
+      "Claude",
+      "Taste Skill"
+    ],
+    "portada": "Presentador en su oficina en casa explicando la configuración.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Cómo roban apps con un OAuth de Google mal implementado",
+    "autor": "Kema Sambondu | AI engineer",
+    "usuario": "@kema_the_engineer",
+    "url": "https://www.instagram.com/reel/De5cnFuok6H/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Explica el flujo normal de acceso con Google y el hueco cuando no se valida la URL de redirección, que permite robar la sesión de la app.",
+    "herramientas": [
+      "Google OAuth"
+    ],
+    "portada": "Creador explicando el flujo de acceso con Google.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Que tu app no parezca vibe-coded: temas de diseñadores reales",
+    "autor": "Ray Fernando",
+    "usuario": "@rayfernando1337",
+    "url": "https://www.instagram.com/reel/Dez5qiDD3kp/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Recomienda partir de un tema de Lexington Themes y que un agente escriba un archivo de diseño para mantener ese estilo en el resto de tus apps.",
+    "herramientas": [
+      "Lexington Themes",
+      "Agentes de IA"
+    ],
+    "portada": "Creador en su escritorio mostrando temas de diseño.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Animaciones con las skills de diseño de Apple",
+    "autor": "Jesse Rurka",
+    "usuario": "@jesserurka",
+    "url": "https://www.instagram.com/reel/DeW9hxyAMHi/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Dos personas convirtieron las 123 páginas de guías de diseño de Apple y sus charlas de WWDC en skills de Claude para animar interfaces.",
+    "herramientas": [
+      "Claude",
+      "Apple Design"
+    ],
+    "portada": "Creador con MacBook y gráficos de diseño en pantalla dividida.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Que no te demanden por tu app vibe-coded",
+    "autor": "Chris Gravitas",
+    "usuario": "@gravitasai.xyz",
+    "url": "https://www.instagram.com/reel/DeR5U-2uj88/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Advertencia sobre demandas contra apps vibe-coded y tres pasos previos a lanzar un producto para reducir el riesgo.",
+    "herramientas": [
+      "Vibe coding"
+    ],
+    "portada": "Creador con una taza hablando a cámara en su oficina.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Contra el AI slop en webs hechas con IA",
+    "autor": "AI with Remy",
+    "usuario": "@aiwithremy",
+    "url": "https://www.instagram.com/reel/DeO1JDpx2Lc/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Critica el aspecto genérico de muchas webs hechas con IA, con gradientes morados y botones brillantes, y cómo evitarlo.",
+    "herramientas": [
+      "Diseño web con IA"
+    ],
+    "portada": "Creador en un apartamento explicando el problema del AI slop.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Textura de denim sin costuras en Photoshop",
+    "autor": "Smart Graphics | Photoshop Tutorials",
+    "usuario": "@smart.graphicss",
+    "url": "https://www.instagram.com/reel/DgNIc9oMtvK/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "edicion",
+    "descripcion": "Tutorial paso a paso para crear una textura de tela vaquera repetible en Photoshop con capas, modo de fusión y filtro de paso alto.",
+    "herramientas": [
+      "Photoshop"
+    ],
+    "portada": "Muestra de denim azul en primer plano en Photoshop.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Brillos naturales para la piel en tus fotos",
+    "autor": "Lucero Trejo | Fashion Editorial Photographer",
+    "usuario": "@trejolucero",
+    "url": "https://www.instagram.com/reel/DgIhtyTJEMt/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "edicion",
+    "descripcion": "Técnica de Photoshop para crear brillos luminosos y naturales en la piel al retocar retratos, con antes y después.",
+    "herramientas": [
+      "Photoshop"
+    ],
+    "portada": "Retrato antes y después con brillos en la piel.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Cambiar el blanco a cualquier color en Photoshop",
+    "autor": "Mahsa Zabihi",
+    "usuario": "@themzcreative",
+    "url": "https://www.instagram.com/reel/DgDZAS4O88R/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "edicion",
+    "descripcion": "Técnica profesional de reemplazo de color para cambiar una prenda blanca a otro color en Photoshop.",
+    "herramientas": [
+      "Photoshop"
+    ],
+    "portada": "Mujer con vestido blanco en estudio antes del cambio de color.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Retoque de retrato: de RAW a acabado pulido",
+    "autor": "Krixi Nguyen Retoucher",
+    "usuario": "@krixi.nguyen.retoucher_",
+    "url": "https://www.instagram.com/reel/DejNEa0zjxM/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "edicion",
+    "descripcion": "Muestra la diferencia que hace el retoque en un retrato, con piel natural y detalle limpio, usando herramientas de Photoshop como Puppet Warp.",
+    "herramientas": [
+      "Photoshop"
+    ],
+    "portada": "Retrato de joven en Photoshop durante el retoque.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Raíz de árbol con luces LED que pulsan",
+    "autor": "Andrew Shibanov",
+    "usuario": "@psywhisper",
+    "url": "https://www.instagram.com/reel/Dg5C5KMiGZR/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "manualidades",
+    "descripcion": "Una pieza de madera retorcida con pequeñas luces LED azules incrustadas que pulsan como si el árbol pensara.",
+    "herramientas": [
+      "LED",
+      "Madera"
+    ],
+    "portada": "Raíz nudosa con luces LED sobre un banco de taller.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Puertas de gabinete con diseño geométrico",
+    "autor": "CHON PLANEJADOS",
+    "usuario": "@choncreate",
+    "url": "https://www.instagram.com/reel/Dg2YCuLRMEr/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ebanisteria",
+    "descripcion": "Prototipo de mueble fino: el carpintero arma puertas de gabinete con paneles y cortes diagonales marcados a mano.",
+    "herramientas": [
+      "Carpintería"
+    ],
+    "portada": "Carpintero marcando cortes diagonales en paneles verdes.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Zafacón cuadrado de piedra negra con vetas doradas",
+    "autor": "Baba Ceramica",
+    "usuario": "@baba.ceramica",
+    "url": "https://www.instagram.com/reel/Dd4TktkRdG9/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "manualidades",
+    "descripcion": "Construcción paso a paso de un zafacón de piedra negra con vetas doradas y tapa basculante.",
+    "herramientas": [
+      "Piedra",
+      "Adhesivo"
+    ],
+    "portada": "Zafacón negro terminado mostrando su tapa basculante.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Lámpara de PVC de Spider-Man con Dremel",
+    "autor": "Faça sem Segredo",
+    "usuario": "@facasemsegredo",
+    "url": "https://www.instagram.com/reel/DRDoUKnEco4/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "manualidades",
+    "descripcion": "Hace una lámpara personalizada en un tubo de PVC pegando una plantilla de Spider-Man y recortándola con una herramienta rotativa Dremel.",
+    "herramientas": [
+      "PVC",
+      "Dremel"
+    ],
+    "portada": "Tubo de PVC con plantilla de Spider-Man siendo recortado.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Cómo se hacen los espejos",
+    "autor": "Jacob Barfield",
+    "usuario": "@jbarts_official",
+    "url": "https://www.instagram.com/reel/DQvOMg9jWTw/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "manualidades",
+    "descripcion": "Explica cómo se fabrica un espejo aplicando una capa fina de metal sobre vidrio, en un taller de arte.",
+    "herramientas": [
+      "Vidrio",
+      "Metal"
+    ],
+    "portada": "Creador con gafas de seguridad en su taller.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Impresiones 3D que levitan y brillan",
+    "autor": "Eleazar Álvarez Salazar",
+    "usuario": "@3dinplastic",
+    "url": "https://www.instagram.com/reel/DQUfVdZAue7/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "diseno-3d",
+    "descripcion": "Muestra una figura impresa en 3D diseñada para levitar y emitir luz, y explica cómo lo logró.",
+    "herramientas": [
+      "Impresión 3D"
+    ],
+    "portada": "Gato blanco impreso en 3D con disfraz de fantasma levitando.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Cuadro manga iluminado en 3D",
+    "autor": "Glowing Gallery",
+    "usuario": "@glowinggallery_official",
+    "url": "https://www.instagram.com/reel/DOizwFkCJzl/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "manualidades",
+    "descripcion": "Marco iluminado con una ilustración manga en blanco y negro que gana profundidad al encenderse.",
+    "herramientas": [
+      "LED",
+      "Marco iluminado"
+    ],
+    "portada": "Cuadro manga encendido en una sala con pared azul.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Code Red: arte tridimensional de bloques rojos",
+    "autor": "Yann Crenn",
+    "usuario": "@yanncrenn.art",
+    "url": "https://www.instagram.com/reel/DOeABN7jCx-/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "manualidades",
+    "descripcion": "Obra contemporánea formada por cientos de bloques rojos en forma de L entrelazados como un laberinto tridimensional.",
+    "herramientas": [
+      "Arte 3D"
+    ],
+    "portada": "Panel cuadrado de bloques rojos entrelazados.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Timbre con escultura de puño de madera tallada",
+    "autor": "Jakob Grosse-Ophoff",
+    "usuario": "@ja.ko.mo",
+    "url": "https://www.instagram.com/reel/DMNCDssNJTk/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ebanisteria",
+    "descripcion": "Una puerta minimalista con una escultura de antebrazo y puño tallados en madera junto a un botón de latón.",
+    "herramientas": [
+      "Madera tallada"
+    ],
+    "portada": "Puerta blanca con puño de madera tallada y botón de latón.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Arte en papel iluminado con rayos de sol",
+    "autor": "babaksaz",
+    "usuario": "@babaksaz",
+    "url": "https://www.instagram.com/reel/DL75XvsIEXy/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "manualidades",
+    "descripcion": "Cuadro de papel en capas dentro de una caja de sombras que, al iluminarse, muestra rayos de sol entrando en una habitación dibujada.",
+    "herramientas": [
+      "Papel",
+      "LED"
+    ],
+    "portada": "Cuadro iluminado con una habitación y rayos de sol.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Parque temático con 40 millones de luces",
+    "autor": "Travelwithjuniors",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1157216563688453/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "viajes",
+    "descripcion": "Parque temático iluminado con 40 millones de luces, juegos de carnaval, desfile navideño y fuegos artificiales, pensado para ir con niños.",
+    "herramientas": [],
+    "portada": "Parque temático de noche cubierto de luces.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Reciclar vidrio mezclándolo con cemento: terrazo",
+    "autor": "La Artesanía Industrial",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1064863706554796/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "construccion",
+    "descripcion": "Proyecto DIY de terrazo: mezclar vidrio reciclado con cemento para crear una superficie decorativa.",
+    "herramientas": [
+      "Cemento",
+      "Vidrio reciclado"
+    ],
+    "portada": "Mezcla de vidrio y cemento para terrazo.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Batida de guineo caramelizado",
+    "autor": "Carl Ol'Boy",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1772387420528554/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Receta de batida de guineo caramelizado en sartén con mantequilla y azúcar morena, leche y helado de vainilla.",
+    "herramientas": [
+      "Sartén"
+    ],
+    "portada": "Guineos caramelizándose en una sartén.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Herramientas para monitorizar tus aplicaciones",
+    "autor": "Jose Ramón Montes Hermida",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1820162052645978/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Repaso de herramientas para monitorizar aplicaciones web, en el contexto de JavaScript y desarrollo web.",
+    "herramientas": [
+      "JavaScript"
+    ],
+    "portada": "Creador presentando herramientas de monitorización.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Agua de coco con piña, pepino, limón y aceite de oliva",
+    "autor": "recetas y cuidado p",
+    "usuario": "",
+    "url": "https://facebook.com/reel/2259948751626961/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "salud",
+    "descripcion": "Mezcla casera de agua de coco con piña, pepino, limón y aceite de oliva, presentada como remedio natural.",
+    "herramientas": [],
+    "portada": "Ingredientes frescos de la mezcla de coco y piña.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Paneles de pared y materiales de construcción",
+    "autor": "Carterabel.material",
+    "usuario": "",
+    "url": "https://facebook.com/reel/4630870037145387/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "construccion",
+    "descripcion": "Colección de materiales y paneles decorativos de pared para diseño de interiores y arquitectura.",
+    "herramientas": [
+      "Paneles de pared"
+    ],
+    "portada": "Muestras de paneles decorativos de pared.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Restaurante de robots en Europa: pides con LEGO",
+    "autor": "Viajandonuestravida",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1785516265853381/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "restaurantes",
+    "descripcion": "En este restaurante europeo construyes tu pedido con una figura de LEGO, la metes en una máquina y unos robots te sirven la comida.",
+    "herramientas": [
+      "LEGO"
+    ],
+    "portada": "Robots sirviendo en un restaurante europeo.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "BraxCode para revisar tu app vibe-coded",
+    "autor": "Braxton Bruzzy",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1686755149624976/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Reel que apunta a braxcode.com, la herramienta de Braxton Bruzzy para revisar la seguridad de aplicaciones hechas con vibe coding.",
+    "herramientas": [
+      "BraxCode"
+    ],
+    "portada": "Creador señalando el sitio braxcode.com.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Truco con tubo de PVC para la cocina",
+    "autor": "Alex Demuner",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1050839828033080/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "hogar",
+    "descripcion": "Idea casera con un tubo de PVC que promete cambiar cómo organizas o usas la cocina.",
+    "herramientas": [
+      "PVC"
+    ],
+    "portada": "Tubo de PVC en una cocina.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Clipy: grabador de pantalla local para agentes de IA",
+    "autor": "Nadeem Khan",
+    "usuario": "",
+    "url": "https://facebook.com/reel/29335337429461049/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Clipy es un grabador de pantalla de código abierto y local que convierte grabaciones en transcripciones y fotogramas para agentes como Claude Code.",
+    "herramientas": [
+      "Clipy",
+      "Claude Code"
+    ],
+    "portada": "Pantalla de Clipy grabando y transcribiendo.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Luz de escalera con PVC por $10, sin electricista",
+    "autor": "Man vs DIY",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1124293943767586/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "hogar",
+    "descripcion": "Truco económico para iluminar los escalones usando tubo de PVC, sin contratar electricista.",
+    "herramientas": [
+      "PVC",
+      "LED"
+    ],
+    "portada": "Escalera iluminada con el truco de PVC.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "94 skills de Blender para agentes por MCP",
+    "autor": "Repo Radar AI",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1566273935334196/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "diseno-3d",
+    "descripcion": "Blender-skills reúne 94 skills especializadas para que agentes de código ejecuten tareas en Blender vía MCP, del modelado a la animación.",
+    "herramientas": [
+      "Blender",
+      "MCP",
+      "Claude Code"
+    ],
+    "portada": "Interfaz de Blender controlada por un agente.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Idea con una cubeta vieja y un poco de cemento",
+    "autor": "Alex Demuner",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1830429078167079/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "construccion",
+    "descripcion": "Proyecto casero que reutiliza una cubeta vieja con cemento para crear una pieza útil para la casa o el patio.",
+    "herramientas": [
+      "Cemento",
+      "Cubeta"
+    ],
+    "portada": "Cubeta vieja con cemento en un proyecto DIY.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Sofás a medida: del armazón al cojín",
+    "autor": "Gainsville Furniture",
+    "usuario": "",
+    "url": "https://facebook.com/reel/877830715353862/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "ebanisteria",
+    "descripcion": "Taller que fabrica sofás personalizados combinando armazón sólido, cojines de alta gama y diseño atemporal.",
+    "herramientas": [
+      "Tapicería"
+    ],
+    "portada": "Sofá a medida terminado en un taller de muebles.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Cortó un tubo de PVC por la mitad e hizo algo ingenioso",
+    "autor": "Alex Demuner",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1144241904999096/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "manualidades",
+    "descripcion": "Proyecto DIY que parte de cortar un tubo de PVC por la mitad para convertirlo en un objeto útil.",
+    "herramientas": [
+      "PVC"
+    ],
+    "portada": "Tubo de PVC cortado por la mitad en un taller.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Lámparas globo de crochet hechas a mano",
+    "autor": "Grabthatidea",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1439159915064570/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "manualidades",
+    "descripcion": "Mujeres que convirtieron el crochet en negocio creando lámparas en forma de globo aerostático tejidas a mano con luz suave.",
+    "herramientas": [
+      "Crochet"
+    ],
+    "portada": "Lámparas de crochet en forma de globo aerostático.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Macetas biodegradables de cartón para semilleros",
+    "autor": "Homistry",
+    "usuario": "",
+    "url": "https://facebook.com/reel/2644301629348290/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "hogar",
+    "descripcion": "Truco de jardinería: convertir cartón en macetas biodegradables para sembrar en casa ahorrando dinero y residuos.",
+    "herramientas": [
+      "Cartón"
+    ],
+    "portada": "Macetas de cartón con semilleros verdes.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Composta casera con 15 cm de PVC y cáscaras",
+    "autor": "Mr Crack",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1444450563680065/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "hogar",
+    "descripcion": "Con un tubo corto de PVC y cáscaras de cocina hace abono orgánico en casa para el huerto y el jardín.",
+    "herramientas": [
+      "PVC",
+      "Composta"
+    ],
+    "portada": "Tubo de PVC con cáscaras para composta casera.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Instalar frentes de gaveta de gabinete",
+    "autor": "Diy Montreal",
+    "usuario": "",
+    "url": "https://facebook.com/reel/2400483373691344/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "ebanisteria",
+    "descripcion": "Instalación de frentes de gaveta en gabinetes de madera, de su serie de mejores proyectos de carpintería.",
+    "herramientas": [
+      "Carpintería"
+    ],
+    "portada": "Frente de gaveta siendo instalado en un gabinete.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "La milpa: maíz, frijol y calabaza en el mismo hoyo",
+    "autor": "Cómo Construye",
+    "usuario": "",
+    "url": "https://facebook.com/reel/2677763589349569/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "hogar",
+    "descripcion": "El sistema mesoamericano de las tres hermanas: sembrar maíz, frijol y calabaza juntos para que se ayuden entre sí en la huerta.",
+    "herramientas": [],
+    "portada": "Plantas de maíz, frijol y calabaza creciendo juntas.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
+  },
+  {
+    "titulo": "Instalar un gato hidráulico en carpintería",
+    "autor": "ARTE rústico DH",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1993443047995620/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "ebanisteria",
+    "descripcion": "Muestra cómo instalar fácilmente un gato hidráulico en un proyecto de madera rústica.",
+    "herramientas": [
+      "Gato hidráulico",
+      "Madera"
+    ],
+    "portada": "Gato hidráulico instalado en una pieza de madera.",
+    "estado": "publicado",
+    "guardado": "2026-12-25"
   }
 ]
