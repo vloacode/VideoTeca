@@ -238,7 +238,8 @@
       "terminal-browser",
       "reanimate",
       "reverse-api-engineer",
-      "deskdive"
+      "deskdive",
+      "obscura"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -340,7 +341,8 @@
       "artex-cc",
       "openosint",
       "hexstrike-ai",
-      "claude-red"
+      "claude-red",
+      "cve-mcp-server"
     ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter"
@@ -491,7 +493,8 @@
       "cinematic-deck",
       "explainer-video",
       "cinetic",
-      "rea-video"
+      "rea-video",
+      "youtube-agent-skill"
     ],
     "tipo": "skill",
     "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
@@ -1288,7 +1291,8 @@
       "openosint",
       "hexstrike-ai",
       "claude-red",
-      "gkpacker-skills"
+      "gkpacker-skills",
+      "cve-mcp-server"
     ],
     "tipo": "skill",
     "url": "https://github.com/cloudflare/security-audit-skill"
@@ -1380,7 +1384,8 @@
       "frontend-stack",
       "scenario-agent-skills",
       "opentv",
-      "open-design"
+      "open-design",
+      "orkas-videostudio"
     ],
     "tipo": "skill",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -1414,7 +1419,8 @@
       "clipy",
       "rea-video",
       "davinci-resolve-mcp",
-      "creative-workshop-agents"
+      "creative-workshop-agents",
+      "orkas-videostudio"
     ],
     "tipo": "skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill"
@@ -1446,7 +1452,8 @@
       "rea-video",
       "scenario-agent-skills",
       "davinci-resolve-mcp",
-      "opentv"
+      "opentv",
+      "flow-mcp"
     ],
     "tipo": "plugin",
     "url": "https://github.com/bradautomates/claude-video"
@@ -3441,7 +3448,8 @@
     "ejemplo_uso": "\"Escríbeme un post de LinkedIn sobre lo que aprendí lanzando mi app\" o \"Audita este borrador antes de publicarlo\".",
     "relacionada_con": [
       "humanizer",
-      "geo-seo-claude"
+      "geo-seo-claude",
+      "youtube-agent-skill"
     ],
     "agregado": "2026-12-26",
     "compatibilidad": {
@@ -3462,7 +3470,8 @@
     "instalacion": "Clona el repo, instálalo con python -m pip install . y agrega en mcpServers: \"magic-scraper\": {\"command\": \"magic-scraper-mcp\", \"args\": [\"--compact\"]}",
     "ejemplo_uso": "\"Recoge el catálogo de esta tienda en JSON y dime qué filas no tienen precio\".",
     "relacionada_con": [
-      "apify-mcp-server"
+      "apify-mcp-server",
+      "obscura"
     ],
     "agregado": "2026-12-26",
     "compatibilidad": {
@@ -3531,6 +3540,117 @@
     "compatibilidad": {
       "claude": "si",
       "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "youtube-agent-skill",
+    "nombre": "YouTube Agent Skill",
+    "tipo": "plugin",
+    "autor": "Jakeschincariol",
+    "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+    "estrellas": 11927,
+    "categoria": "video",
+    "descripcion": "11 skills para llevar un canal de YouTube: guion desde 21 fórmulas de hook con puntuación, título y miniatura revisados como pareja, lista de edición desde la transcripción, lector de retención, buscador de Shorts dentro de un video largo y auditoría del canal. Trae 6 herramientas Python sin dependencias. Ojo: tiene 1 solo commit pese a las estrellas, no publica nada (tú subes el video) y la puntuación del hook es una heurística, no una predicción de vistas.",
+    "instalacion": "/plugin marketplace add Jakeschincariol/youtube-agent-skill  y luego  /plugin install youtube-agent",
+    "ejemplo_uso": "\"/yt-script idea: cómo instalé paneles solares en San Juan\" o \"/yt-retention\" con tu CSV de retención exportado.",
+    "relacionada_con": [
+      "linkedin-skills",
+      "awesome-claude-video-skills"
+    ],
+    "agregado": "2026-12-27",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "obscura",
+    "nombre": "Obscura",
+    "tipo": "mcp",
+    "autor": "h4ckf0r0day",
+    "url": "https://github.com/h4ckf0r0day/obscura",
+    "estrellas": 45297,
+    "categoria": "datos",
+    "descripcion": "Navegador headless en Rust para agentes y scraping, sin proceso Chromium: renderiza JS, saca screenshots/PDF, expone CDP para Playwright/Puppeteer y trae servidor MCP con 14 herramientas de navegador. Apache-2.0, con binarios para Linux/macOS/Windows y Docker. Ojo: es un motor propio en evolución (CSS y APIs web pueden diferir de Chrome), el modo stealth es para sitios que tengas permiso de leer, y la versión cloud hospedada será de pago.",
+    "instalacion": "Descarga el binario de Releases (o Docker) y luego: claude mcp add obscura -- obscura mcp",
+    "ejemplo_uso": "\"Abre esta página con Obscura, dime el título y saca una captura\" o scrapea una lista de URLs a JSON.",
+    "relacionada_con": [
+      "playwright-mcp",
+      "magic-scraper"
+    ],
+    "agregado": "2026-12-27",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "cve-mcp-server",
+    "nombre": "CVE MCP Server",
+    "tipo": "mcp",
+    "autor": "mukul975",
+    "url": "https://github.com/mukul975/cve-mcp-server",
+    "estrellas": 2167,
+    "categoria": "seguridad",
+    "descripcion": "Servidor MCP de inteligencia de seguridad: 28 herramientas sobre NVD, EPSS, CISA KEV, MITRE ATT&CK, Shodan y VirusTotal, con un orquestador triage_cve que cruza todo y da un puntaje de riesgo con recomendación de parcheo. Las consultas básicas funcionan sin llaves. Ojo: las fuentes avanzadas piden llaves API (varias gratis) y cada consulta sale a esas APIs externas; el repo además promociona una encuesta académica del autor.",
+    "instalacion": "git clone https://github.com/mukul975/cve-mcp-server.git, pip install -e . y luego: claude mcp add cve-mcp -- python -m cve_mcp.server",
+    "ejemplo_uso": "\"¿Debo parchear CVE-2021-44228 de inmediato?\" o \"Escanea estas dependencias de Python por vulnerabilidades\".",
+    "relacionada_con": [
+      "claude-bughunter",
+      "security-audit-skill"
+    ],
+    "agregado": "2026-12-27",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "flow-mcp",
+    "nombre": "flow-mcp (Google Flow)",
+    "tipo": "mcp",
+    "autor": "GTAI-1",
+    "url": "https://github.com/GTAI-1/flow-mcp",
+    "estrellas": 1715,
+    "categoria": "video",
+    "descripcion": "Maneja Google Flow desde Claude Code usando los créditos de tu cuenta de Google (50 gratis al día) en vez de la API de video por uso: personajes consistentes, fotogramas, clips encadenados, narración, subtítulos y corte final, con panel local opcional. Ojo: solo macOS/Windows (Windows sin probar en PC real según el autor), abre su propio Chrome con tu sesión iniciada y la pantalla debe quedarse despierta; automatizar tu sesión es bajo tu riesgo frente a los términos de Google.",
+    "instalacion": "git clone https://github.com/GTAI-1/flow-mcp.git, npm install, npm run build, npm run login y luego: claude mcp add --scope user flow -- node /ruta/a/flow-mcp/dist/index.js",
+    "ejemplo_uso": "\"Revisa mi sesión de Flow\" y luego \"Haz tres tomas de 10 segundos de este personaje, máximo 10 créditos cada una\".",
+    "relacionada_con": [
+      "orkas-videostudio",
+      "claude-video"
+    ],
+    "agregado": "2026-12-27",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "orkas-videostudio",
+    "nombre": "Orkas VideoStudio",
+    "tipo": "skill",
+    "autor": "Orkas-AI",
+    "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+    "estrellas": 841,
+    "categoria": "video",
+    "descripcion": "Editor de video para agentes: Claude Code edita tu material, hace motion graphics en HTML/CSS, agrega narración y subtítulos y entrega un MP4 revisado, con línea de tiempo editable en archivos y canvas en el navegador. Editar y subtitular no pide llaves. Ojo: necesita Node 22+ y ffmpeg; generar tomas, imágenes o voz usa tus propias llaves de proveedor y cuesta, y la versión web usa créditos de Orkas.",
+    "instalacion": "npm install -g @orkas-ai/video-studio  y luego  ovs skills --install --target claude  (o npx skills add orkas-ai/orkas-videostudio)",
+    "ejemplo_uso": "\"Haz un anuncio vertical de 20 segundos para esta lámpara con estas fotos y muéstrame un fotograma de cada escena antes de renderizar\".",
+    "relacionada_con": [
+      "hyperframes",
+      "ffmpeg-skill",
+      "flow-mcp"
+    ],
+    "agregado": "2026-12-27",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
       "hermes": "parcial"
     }
   }
