@@ -35,7 +35,8 @@
       "rederive",
       "project-blueprint",
       "jeffallan-claude-skills",
-      "pdd-kit"
+      "pdd-kit",
+      "claude-code-workflows"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers"
@@ -167,7 +168,8 @@
       "codebase-memory-mcp",
       "claude-obsidian",
       "mirabase",
-      "context-attachment-manager"
+      "context-attachment-manager",
+      "second-brain-cloudflare"
     ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem"
@@ -239,7 +241,8 @@
       "reanimate",
       "reverse-api-engineer",
       "deskdive",
-      "obscura"
+      "obscura",
+      "blood-browser"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -342,7 +345,8 @@
       "openosint",
       "hexstrike-ai",
       "claude-red",
-      "cve-mcp-server"
+      "cve-mcp-server",
+      "claude-code-hooks"
     ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter"
@@ -792,7 +796,8 @@
       "modern-web-guidance",
       "mobile-mcp",
       "terminal-browser",
-      "reverse-api-engineer"
+      "reverse-api-engineer",
+      "blood-browser"
     ],
     "tipo": "mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
@@ -867,7 +872,8 @@
       "100x-engineer-skill",
       "claude-night-market",
       "gstack",
-      "bmad-method"
+      "bmad-method",
+      "claude-code-workflows"
     ],
     "tipo": "plugin",
     "url": "https://github.com/EveryInc/compound-engineering-plugin"
@@ -1165,7 +1171,8 @@
     "relacionada_con": [
       "claude-bughunter",
       "security-audit-skill",
-      "artex-cc"
+      "artex-cc",
+      "claude-code-hooks"
     ],
     "tipo": "mcp",
     "url": "https://github.com/NVIDIA/SkillSpector"
@@ -1292,7 +1299,8 @@
       "hexstrike-ai",
       "claude-red",
       "gkpacker-skills",
-      "cve-mcp-server"
+      "cve-mcp-server",
+      "claude-code-hooks"
     ],
     "tipo": "skill",
     "url": "https://github.com/cloudflare/security-audit-skill"
@@ -1316,7 +1324,8 @@
       "claude-mem",
       "planning-with-files",
       "claude-obsidian",
-      "mirabase"
+      "mirabase",
+      "second-brain-cloudflare"
     ],
     "tipo": "mcp",
     "url": "https://github.com/hindsightai/hindsight"
@@ -1347,7 +1356,8 @@
       "bmad-method",
       "aris-auto-research",
       "project-blueprint",
-      "claude-obsidian"
+      "claude-obsidian",
+      "claude-code-workflows"
     ],
     "tipo": "skill",
     "url": "https://github.com/OthmanAdi/planning-with-files"
@@ -1579,7 +1589,9 @@
     "id": "sf-skills",
     "instalacion": "npx skills add forcedotcom/sf-skills",
     "nombre": "Salesforce Skills",
-    "relacionada_con": [],
+    "relacionada_con": [
+      "azure-skills"
+    ],
     "tipo": "skill",
     "url": "https://github.com/forcedotcom/sf-skills"
   },
@@ -2883,7 +2895,8 @@
       "hindsight",
       "planning-with-files",
       "graphify",
-      "notebooklm-py"
+      "notebooklm-py",
+      "second-brain-cloudflare"
     ],
     "tipo": "plugin",
     "url": "https://github.com/AgriciDaniel/claude-obsidian"
@@ -2958,7 +2971,8 @@
     "relacionada_con": [
       "anthropic-skills",
       "stitch-skills",
-      "vercel-agent-skills"
+      "vercel-agent-skills",
+      "azure-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/google/skills"
@@ -3208,7 +3222,8 @@
       "hindsight",
       "context-mode",
       "notebooklm-py",
-      "context-attachment-manager"
+      "context-attachment-manager",
+      "second-brain-cloudflare"
     ],
     "tipo": "mcp",
     "url": "https://github.com/mirabase/mirabase"
@@ -3578,7 +3593,8 @@
     "ejemplo_uso": "\"Abre esta página con Obscura, dime el título y saca una captura\" o scrapea una lista de URLs a JSON.",
     "relacionada_con": [
       "playwright-mcp",
-      "magic-scraper"
+      "magic-scraper",
+      "blood-browser"
     ],
     "agregado": "2026-12-27",
     "compatibilidad": {
@@ -3651,6 +3667,121 @@
     "compatibilidad": {
       "claude": "si",
       "opencode": "si",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "blood-browser",
+    "nombre": "Blood Browser",
+    "tipo": "mcp",
+    "autor": "context-dot-dev",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "estrellas": 3860,
+    "categoria": "programacion",
+    "descripcion": "Navegador headless escrito desde cero en un solo archivo de 26 MB (sin Chromium): HTML, Markdown, capturas, PDF y scraping, compatible con Playwright, Puppeteer y Selenium, con servidor MCP integrado para que Claude Code navegue. Creado el 25 dic 2026 y ya con 3,860 estrellas. Ojo: es muy nuevo, no ha tenido auditoría de seguridad (no abras páginas no confiables en una máquina con secretos), no reproduce audio/video, los sitios que bloquean bots lo bloquean igual y las apps web muy pesadas pueden ir lentas; Windows x64 es experimental.",
+    "instalacion": "/plugin install blood-browser --marketplace context-dot-dev/blood-browser  (o, con el binario instalado: claude mcp add blood-browser -- \"$(command -v blood-browser)\" mcp)",
+    "ejemplo_uso": "\"Abre esta página, dame el Markdown limpio y una captura completa\" o \"Corre mi script de Playwright contra Blood Browser en vez de Chromium\".",
+    "relacionada_con": [
+      "playwright-mcp",
+      "chrome-devtools-mcp",
+      "obscura"
+    ],
+    "agregado": "2026-12-28",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "claude-code-hooks",
+    "nombre": "Claude Code Hooks",
+    "tipo": "plugin",
+    "autor": "karanb192",
+    "url": "https://github.com/karanb192/claude-code-hooks",
+    "estrellas": 609,
+    "categoria": "seguridad",
+    "descripcion": "Marketplace de 22 plugins de hooks que ponen guardas fuera del modelo: bloquean lectura de secretos, comandos peligrosos, borrado de tests y operaciones destructivas de Git, además de registro de sesiones, costo y observabilidad. Empieza con guard-pack. Ojo: cada hook corre código Node en tu máquina (Node 18+ en el PATH; sin Node, Claude Code rechaza las llamadas cubiertas), los patrones no son un sandbox y config-guard también bloquea instalar plugins si no lo permites para esa llamada.",
+    "instalacion": "/plugin marketplace add karanb192/claude-code-hooks  y luego  /plugin install guard-pack@claude-code-hooks  (reinicia Claude Code)",
+    "ejemplo_uso": "Instala guard-pack y pide \"Intenta leer el .env\" para ver el bloqueo, o instala context-hogs para ver qué archivos gastan más contexto.",
+    "relacionada_con": [
+      "skillspector",
+      "security-audit-skill",
+      "claude-bughunter"
+    ],
+    "agregado": "2026-12-28",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "claude-code-workflows",
+    "nombre": "Claude Code Workflows",
+    "tipo": "plugin",
+    "autor": "shinpr",
+    "url": "https://github.com/shinpr/claude-code-workflows",
+    "estrellas": 729,
+    "categoria": "programacion",
+    "descripcion": "Flujos de desarrollo por etapas (backend, frontend o full-stack) que acuerdan el resultado y las exclusiones antes de diseñar, verifican cada tarea antes del commit y revisan la implementación terminada de forma independiente, para que la exploración no se desvíe del objetivo. README también en español y modo lite con menos chequeos. Ojo: añade llamadas de agente y artefactos, así que gasta más uso; para cambios claros y pequeños conviene Claude Code directo, e instala solo un plugin de flujo (el full-stack ya trae los otros dos).",
+    "instalacion": "/plugin marketplace add shinpr/claude-code-workflows  y luego  /plugin install dev-workflows@claude-code-workflows",
+    "ejemplo_uso": "/recipe-implement \"Agrega rate limiting a la API pública\"  o  /recipe-diagnose para investigar antes de elegir el arreglo.",
+    "relacionada_con": [
+      "superpowers",
+      "compound-engineering",
+      "planning-with-files"
+    ],
+    "agregado": "2026-12-28",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "second-brain-cloudflare",
+    "nombre": "Second Brain (Cloudflare)",
+    "tipo": "mcp",
+    "autor": "rahilp",
+    "url": "https://github.com/rahilp/second-brain-cloudflare",
+    "estrellas": 1066,
+    "categoria": "memoria",
+    "descripcion": "Una sola memoria persistente para Claude, ChatGPT, Cursor, Codex y cualquier cliente MCP, autoalojada en tu propia cuenta de Cloudflare (Workers, D1, Vectorize) en el plan gratis: guarda una vez y recuerda por significado, con proyectos, fechas de vigencia, panel web y capa personal + compartida de equipo. Ojo: tus memorias viven en Cloudflare (no es local), el token de acceso es la llave de todo y hay que cuidarlo, y los embeddings de fábrica leen mejor en inglés (la app de escritorio permite cambiar a lectura multilingüe).",
+    "instalacion": "Despliega con el botón Deploy to Cloudflare del README (o la app de escritorio) y conecta el cliente MCP a https://TU-WORKER/mcp con OAuth o Authorization: Bearer <tu token>",
+    "ejemplo_uso": "\"Recuerda que decidimos usar PostgreSQL para las estadísticas\" y en otra herramienta: \"¿Qué decidimos sobre las estadísticas de la app?\"",
+    "relacionada_con": [
+      "claude-mem",
+      "hindsight",
+      "mirabase",
+      "claude-obsidian"
+    ],
+    "agregado": "2026-12-28",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "azure-skills",
+    "nombre": "Azure Skills Plugin",
+    "tipo": "plugin",
+    "autor": "microsoft",
+    "url": "https://github.com/microsoft/azure-skills",
+    "estrellas": 1732,
+    "categoria": "programacion",
+    "descripcion": "Plugin oficial de Microsoft para Azure: skills curadas (preparar, validar, desplegar, diagnósticos, costos, RBAC, Foundry) más el Azure MCP Server con 200+ herramientas sobre 40+ servicios y Foundry MCP para modelos y agentes. Útil si trabajas con Azure o Foundry, también de cara a la certificación MCP. Ojo: requiere cuenta/suscripción de Azure, Node 18+, Azure CLI autenticado (az login) y azd para despliegues; las herramientas MCP actúan sobre recursos reales de tu suscripción.",
+    "instalacion": "/plugin install azure@claude-plugins-official",
+    "ejemplo_uso": "\"Prepara esta app para desplegarla en Azure y dime qué servicio conviene y cuánto costaría\" o \"Busca recursos huérfanos en mi suscripción\".",
+    "relacionada_con": [
+      "google-skills",
+      "sf-skills"
+    ],
+    "agregado": "2026-12-28",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
       "hermes": "parcial"
     }
   }
