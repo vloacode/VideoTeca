@@ -466,5 +466,53 @@
     "nombre": "MiniMax H3 Sparse Attention: de 493 s a 62 s por clip con LoRA de 4 pasos",
     "tipo": "workflow",
     "url": "https://github.com/grawwww-studio/comfyui-minimax-h3-sparse-attention"
+  },
+  {
+    "agregado": "2026-12-28",
+    "autor": "subash (Hugging Face)",
+    "descripcion": "LoRA gratis para MiniMax H3 publicada el 27 de diciembre de 2026, con workflow JSON descargable y 14 clips de ejemplo antes/después. Escribes una frase tipo «Remove the red smoke» y quita personas, animales, objetos, cuerdas, humo, nieve, burbujas o confeti sin dibujar máscara ni dar un frame limpio; el fondo detrás lo inventa el modelo. Caveats honestos: el autor solo lo probó en una tarjeta de 96 GB (tarjetas menores sin probar, y el workflow trae el modelo BF16, pesado para tus 32 GB; bajar resolución a 672x384–1024x576 y clips cortos de 39–73 frames es lo recomendado), a fuerza 2.0 puede quitar de más y cambiar textos pequeños, y aplica la licencia regional de MiniMax H3 (excluye EE. UU., UE, Reino Unido y Corea del Sur; si publicas resultados hay que decir que son generados por máquina).",
+    "id": "h3-vanish-anything",
+    "logra": "Limpiar una toma ya grabada quitando lo que nombres con una frase — gente, cables, humo, nieve — sin rotoscopiar máscaras ni regrabar, útil para edición V2V rápida.",
+    "modelos": "MiniMax H3 Ref2VA pruned BF16 (minimax_h3_ref2va_pruned_bf16; solo funciona con el modelo de referencia, no con text-to-video) + encoder qwen3vl_32b_minimax_h3_nvfp4_awq + VAE de video fp16 + LoRA h3_vanish_anything (620 MB, fuerza 1.6 de inicio, 2.0 para humo/nieve gruesos). VRAM no probada por debajo de 96 GB; en tus 32 GB sería a probar con resolución baja, sin garantía.",
+    "nodos": "Nodos core de MiniMax H3 en ComfyUI + ComfyUI-VideoHelperSuite solo para guardar el video final. El clip entra dos veces: al encoder de texto y como guía de frames; deja ambas conexiones.",
+    "nombre": "H3 Vanish Anything: borrar lo que nombres de un video, sin máscara",
+    "tipo": "workflow",
+    "url": "https://huggingface.co/subash/H3-Vanish-Anything"
+  },
+  {
+    "agregado": "2026-12-28",
+    "autor": "Rvage (RvTools, Civitai)",
+    "descripcion": "Workflow JSON gratis publicado en Civitai el 27 de diciembre de 2026. Le das un retrato y una foto del outfit, apruebas cara y ropa extraída, planeas escena y poses (automático, lista manual o referencias de pose) y genera varias tomas con takes comparables; eliges las favoritas y pasan por etapas de acabado opcionales (refinado MOSS, detalle de boca con Florence, detalle de ojos con Qwen3-VL) y exporta PNG con TXT de tags de entrenamiento si quieres. Caveats: VRAM no declarada en la página, el paquete no trae pesos ni fotos (los modelos los pones tú, con nombres exactos listados), y para la primera prueba conviene apagar las 5 etapas de acabado y trabajar solo con Qwen Image 2.1.",
+    "id": "character-studio-qwen21",
+    "logra": "Vestir a tu modelo con un outfit específico y producir una serie completa de fotos con poses y escena consistentes, eligiendo el mejor take de cada toma — como una sesión de fotos virtual, más allá del try-on de una sola imagen.",
+    "modelos": "Qwen Image 2.1 INT8 (REDQW21-UNLOCKED-v1-INT8C) + encoder qwen3-vl-8b-heretic INT8 + VAE qwen_image_2.1_vae_bf16 para las tomas; opcionales para acabado: MOSS INT8 (Jib_Mix_Moss_V4) + encoder qwen3.5-vl-9b INT8 + VAE Flux2, Florence-2-large-ft (boca), WD14-eva02-large-v3 (tags) y face_yolov8n (detección de cara, o recorte manual). VRAM no declarada; al ser INT8 debería caber en tus 32 GB, sin cifra oficial.",
+    "nodos": "ComfyUI-RvTools (el estudio: personaje, poses, galería de takes y exportación) + ComfyUI-KJNodes (Set/Get y Smart Folder). El resto es core.",
+    "nombre": "Character Studio Qwen 2.1: de un retrato y un outfit a una serie de tomas",
+    "tipo": "workflow",
+    "url": "https://civitai.com/models/3095599/character-studio-qwen-21"
+  },
+  {
+    "agregado": "2026-12-28",
+    "autor": "Rvage (RvTools, Civitai)",
+    "descripcion": "Workflow JSON gratis publicado en Civitai el 27 de diciembre de 2026. Empiezas con un retrato de frente y unos 5 segundos de voz: escuchas la grabación contra la imagen, marcas los cortes en el editor de línea de tiempo, revisas el prompt y recién ahí animas con lip-sync de MiniMax H3; si una parte sale mal, la reemplazas sin rehacer todo el video. El mismo grafo trae rutas opcionales para H3 nativo/V2V, Wan InfiniteTalk, LTX Union Control, Wan VACE y SCAIL. Caveats honestos: VRAM no declarada, la ficha no muestra un video terminado de ejemplo (solo imágenes), los 4 archivos de modelo los pones tú, y la licencia de la ficha no permite redistribuir el workflow modificado; aplica además la licencia regional de MiniMax H3.",
+    "id": "h3-timeline-creator-rvtools",
+    "logra": "Hacer un video hablado con lip-sync como si editaras en un editor de video: cortas el audio primero, generas después y corriges solo el segmento que falló.",
+    "modelos": "Preset inicial MiniMaxH3_LipSync: minimax_h3_fl2va_pruned_int8_convrot + encoder qwen3-vl-32b-minimax-h3 INT8 + VAE de video fp16 + VAE de audio fp32 (4 pasos, CFG 1, Euler/simple; lienzo por defecto 896x1600 vertical a 24 fps, baja la resolución para probar). VRAM no declarada en la página; con INT8 en tus 32 GB es razonable probarlo, sin cifra oficial.",
+    "nodos": "ComfyUI-RvTools (editor de línea de tiempo, loader, revisión de prompt y exportación) + ComfyUI-KJNodes (Set/Get entre grupos), sobre un ComfyUI con nodos nativos de MiniMax H3, audio y sparse attention (probado por el autor en ComfyUI 0.48.0).",
+    "nombre": "MiniMax H3 Timeline Creator: lip-sync editando cortes en una línea de tiempo",
+    "tipo": "workflow",
+    "url": "https://civitai.com/models/3094518/minimaxh3-timeline-creator-flirtv2va"
+  },
+  {
+    "agregado": "2026-12-28",
+    "autor": "ein95charly (GitHub)",
+    "descripcion": "Release gratis v2.0 del 26 de diciembre de 2026 en GitHub (pack ZIP con workflow JSON MultiTrack_ContinuumEZ_3LoRA_Community.json y tutorial en YouTube: https://www.youtube.com/watch?v=1TDoq3iW6z4, con showcase de un video musical de 1m45s). Línea de tiempo multi-toma con continuidad H3 Director de 39 frames que pasa latentes de video y audio sin re-codificar por VAE, para que color e identidad no se laven pasados los 45–90 segundos; cola secuencial toma por toma con ensamblado en vivo, re-take de un solo segmento, bloqueo de audio vocal para lip-sync de cantante en tomas de 15 s e interfaz en español. Caveats: VRAM no declarada en el release, la instalación de dependencias es con un .bat (orientado a Windows), solapa en parte con H3 Continuity Studio y PM GOAT Director ya en esta pestaña, y aplica la licencia regional de MiniMax H3.",
+    "id": "h3-multitrack-continuum-v2",
+    "logra": "Armar un corto o video musical completo de varios minutos, toma por toma en una línea de tiempo, corrigiendo solo la toma que salió mal y manteniendo cara, color y lip-sync consistentes.",
+    "modelos": "Cualquier checkpoint MiniMax H3 sin recablear: oficial BF16/FP8/INT8/NVFP4, Singularity V1/V2/V3 o FastH3 OmniRef 8 pasos (con bypass automático del LoRA Turbo en modelos ya destilados) + cualquier Qwen3-VL + VAE de video oficial o CrispVAE. VRAM no declarada; con un checkpoint INT8 en tus 32 GB es el camino razonable.",
+    "nodos": "Pack ComfyUI-H3-MultiTrack-ContinuumEZ y sus dependencias (H3 Director/Context, EasyCache, Sol-Attn H3, Sage Attention) que instala el propio pack; interfaz de estudio oscura con cambio de idioma EN/FR/中文/ES en vivo.",
+    "nombre": "H3 MultiTrack Studio v2.0: películas y videos musicales multi-toma sin lavado de color",
+    "tipo": "workflow",
+    "url": "https://github.com/ein95charly/ComfyUI-H3-MultiTrack-ContinuumEZ-Pack/releases/tag/v2.0.0"
   }
 ]
