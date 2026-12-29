@@ -7,6 +7,7 @@ import herramientas from './data/herramientas.json'
 import certificacionMcp from './data/certificacion-mcp.json'
 import cursosAi from './data/cursos-ai.json'
 import comfyui from './data/comfyui.json'
+import prompts from './data/prompts.json'
 import AppSidebar from './components/AppSidebar.vue'
 import Carrusel from './components/Carrusel.vue'
 import CalendarPanel from './components/CalendarPanel.vue'
@@ -19,7 +20,7 @@ const plataformaActiva = ref('todas')
 const busqueda = ref('')
 const detalle = ref(null)
 
-// Sección visible: videos (por defecto), herramientas, certificación, cursos o comfyui.
+// Sección visible: videos (por defecto), herramientas, certificación, cursos, comfyui o prompts.
 const seccionActiva = ref('videos')
 
 function setSeccion(id) {
@@ -137,6 +138,11 @@ const cursosFiltrados = computed(() =>
   cursosAi.filter((c) => coincide([c.nombre, c.autor, c.descripcion, c.idioma, c.duracion, c.modulos])),
 )
 const tipoComfyui = (tipo) => (tipo === 'mcp' ? 'MCP' : tipo === 'sitio' ? 'Sitio' : 'Workflow')
+
+// Prompts guardados por Wil, filtrados por la misma búsqueda.
+const promptsFiltrados = computed(() =>
+  prompts.filter((p) => coincide([p.nombre, p.autor, p.descripcion, p.categoria, p.uso, ...(p.pasos || [])])),
+)
 const enlaceComfyui = (tipo) => (tipo === 'workflow' ? 'Ver el workflow' : 'Ir al sitio')
 
 const publicados = computed(() => videos.filter((v) => v.estado === 'publicado').length)
@@ -231,6 +237,7 @@ function setPlataforma(nombre) {
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'certificacion' ? 'true' : 'false'" @click="setSeccion('certificacion')">Certificación MCP</button>
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'cursos' ? 'true' : 'false'" @click="setSeccion('cursos')">Cursos de AI <small>{{ termino ? cursosFiltrados.length : cursosAi.length }}</small></button>
           <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'comfyui' ? 'true' : 'false'" @click="setSeccion('comfyui')">ComfyUI <small>{{ termino ? comfyuiFiltrados.length : comfyui.length }}</small></button>
+          <button type="button" class="vt-tab" role="tab" :aria-selected="seccionActiva === 'prompts' ? 'true' : 'false'" @click="setSeccion('prompts')">Prompts <small>{{ termino ? promptsFiltrados.length : prompts.length }}</small></button>
         </div>
       </nav>
 
@@ -485,6 +492,36 @@ function setPlataforma(nombre) {
               <p class="vt-tool-ejemplo"><b>Nodos que necesita:</b> {{ c.nodos }}</p>
               <p class="vt-tool-ejemplo"><b>Qué logras:</b> {{ c.logra }}</p>
               <a class="vt-btn vt-btn-line vt-tool-link" :href="c.url" target="_blank" rel="noopener">{{ enlaceComfyui(c.tipo) }} <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section v-show="seccionActiva === 'prompts'" id="prompts" class="vt-section" aria-labelledby="prompts-title">
+        <div class="vt-sec-head">
+          <div>
+            <h2 id="prompts-title" class="vt-sec-title">Prompts</h2>
+            <p class="vt-result-line">Prompts y series de prompts guardados para reutilizar, con el enlace a la fuente para copiarlos.</p>
+          </div>
+        </div>
+        <div class="vt-groups">
+          <div class="vt-group">
+            <div class="vt-col-head">
+              <b>Prompts guardados</b>
+              <span class="vt-col-count">{{ promptsFiltrados.length }}</span>
+            </div>
+            <article v-for="p in promptsFiltrados" :key="p.id" class="vt-tool">
+              <div class="vt-tool-top">
+                <b>{{ p.nombre }}</b>
+                <span class="vt-tool-badge">{{ p.categoria }}</span>
+              </div>
+              <p class="vt-tool-desc">{{ p.descripcion }}</p>
+              <p class="vt-tool-meta">por {{ p.autor }} · agregado {{ p.agregado }}</p>
+              <ol v-if="p.pasos?.length" class="vt-prompt-pasos">
+                <li v-for="paso in p.pasos" :key="paso">{{ paso }}</li>
+              </ol>
+              <p class="vt-tool-ejemplo"><b>Cómo usarlo:</b> {{ p.uso }}</p>
+              <a class="vt-btn vt-btn-line vt-tool-link" :href="p.url" target="_blank" rel="noopener">Ver los prompts <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
             </article>
           </div>
         </div>
