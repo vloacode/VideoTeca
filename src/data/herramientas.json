@@ -39,7 +39,13 @@
       "claude-code-workflows"
     ],
     "tipo": "skill",
-    "url": "https://github.com/obra/superpowers"
+    "url": "https://github.com/obra/superpowers",
+    "tags": [
+      "programacion",
+      "testing",
+      "planificacion",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -63,7 +69,14 @@
       "claude-for-legal"
     ],
     "tipo": "skill",
-    "url": "https://github.com/anthropics/skills"
+    "url": "https://github.com/anthropics/skills",
+    "tags": [
+      "mcp",
+      "documentos",
+      "productividad",
+      "audio",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -102,7 +115,14 @@
       "open-design"
     ],
     "tipo": "skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "marketing",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -142,7 +162,14 @@
       "open-design"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Leonxlnx/taste-skill"
+    "url": "https://github.com/Leonxlnx/taste-skill",
+    "tags": [
+      "diseno",
+      "agentes",
+      "navegador",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -173,7 +200,16 @@
       "second-brain-cloudflare"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/thedotmack/claude-mem"
+    "url": "https://github.com/thedotmack/claude-mem",
+    "tags": [
+      "agentes",
+      "memoria",
+      "contexto",
+      "productividad",
+      "notas",
+      "plugin",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -205,7 +241,14 @@
       "google-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/vercel-labs/agent-skills"
+    "url": "https://github.com/vercel-labs/agent-skills",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "devops",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -246,7 +289,17 @@
       "blood-browser"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/microsoft/playwright-mcp"
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "tags": [
+      "diseno",
+      "testing",
+      "mcp",
+      "navegador",
+      "azure",
+      "programacion",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -268,7 +321,12 @@
       "claude-for-legal"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/anthropics/skills"
+    "url": "https://github.com/anthropics/skills",
+    "tags": [
+      "documentos",
+      "productividad",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -289,7 +347,12 @@
       "anthropic-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/anthropics/skills"
+    "url": "https://github.com/anthropics/skills",
+    "tags": [
+      "productividad",
+      "audio",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -322,7 +385,17 @@
       "teardown"
     ],
     "tipo": "skill",
-    "url": "https://github.com/cathrynlavery/diagram-design"
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "arquitectura",
+      "datos",
+      "base de datos",
+      "backend",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -352,7 +425,12 @@
       "trail-of-bits-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "tags": [
+      "seguridad",
+      "pentesting",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -374,7 +452,15 @@
       "apify-mcp-server"
     ],
     "tipo": "skill",
-    "url": "https://github.com/mvanhorn/last30days-skill"
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "tags": [
+      "video",
+      "youtube",
+      "datos",
+      "investigacion",
+      "google",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -407,7 +493,17 @@
       "google-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/google-labs-code/stitch-skills"
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "tags": [
+      "diseno",
+      "programacion",
+      "mcp",
+      "google",
+      "escritura",
+      "api",
+      "pago",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -428,7 +524,15 @@
       "paywall-expert"
     ],
     "tipo": "skill",
-    "url": "https://github.com/mjmirza/app-store-compliance"
+    "url": "https://github.com/mjmirza/app-store-compliance",
+    "tags": [
+      "legal",
+      "google",
+      "apple",
+      "movil",
+      "programacion",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -450,7 +554,12 @@
       "cinematic-deck"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/makevoid/claude-make-an-anime"
+    "url": "https://github.com/makevoid/claude-make-an-anime",
+    "tags": [
+      "video",
+      "audio",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -471,7 +580,16 @@
       "claude-make-an-anime"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/open-daemon/opendaemon-comfyui-mcp"
+    "url": "https://github.com/open-daemon/opendaemon-comfyui-mcp",
+    "tags": [
+      "video",
+      "comfyui",
+      "imagenes",
+      "mcp",
+      "local",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -504,7 +622,14 @@
       "youtube-agent-skill"
     ],
     "tipo": "skill",
-    "url": "https://github.com/zhuyansen/awesome-claude-video-skills"
+    "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+    "tags": [
+      "video",
+      "animacion",
+      "testing",
+      "seguridad",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-03",
@@ -525,7 +650,14 @@
       "ruflo"
     ],
     "tipo": "skill",
-    "url": "https://github.com/multica-ai/multica"
+    "url": "https://github.com/multica-ai/multica",
+    "tags": [
+      "agentes",
+      "productividad",
+      "devops",
+      "local",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -549,7 +681,14 @@
       "cinematic-deck"
     ],
     "tipo": "skill",
-    "url": "https://github.com/vincentsch/explainroo"
+    "url": "https://github.com/vincentsch/explainroo",
+    "tags": [
+      "video",
+      "agentes",
+      "audio",
+      "local",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -578,7 +717,16 @@
       "explainer-video"
     ],
     "tipo": "skill",
-    "url": "https://github.com/feitangyuan/onetake"
+    "url": "https://github.com/feitangyuan/onetake",
+    "tags": [
+      "edicion de video",
+      "video",
+      "diseno ui",
+      "gratis",
+      "pago",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -611,7 +759,15 @@
       "rea-video"
     ],
     "tipo": "skill",
-    "url": "https://github.com/remotion-dev/skills"
+    "url": "https://github.com/remotion-dev/skills",
+    "tags": [
+      "video",
+      "diseno",
+      "programacion",
+      "agentes",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -637,7 +793,15 @@
       "jeffallan-claude-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/affaan-m/ECC"
+    "url": "https://github.com/affaan-m/ECC",
+    "tags": [
+      "programacion",
+      "planificacion",
+      "memoria",
+      "investigacion",
+      "seguridad",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -659,7 +823,11 @@
       "ponytail"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/multica-ai/andrej-karpathy-skills"
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "tags": [
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -685,7 +853,15 @@
       "claude-obsidian"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Graphify-Labs/graphify"
+    "url": "https://github.com/Graphify-Labs/graphify",
+    "tags": [
+      "programacion",
+      "memoria",
+      "datos",
+      "base de datos",
+      "notas",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -720,7 +896,13 @@
       "frontend-stack"
     ],
     "tipo": "skill",
-    "url": "https://github.com/pbakaus/impeccable"
+    "url": "https://github.com/pbakaus/impeccable",
+    "tags": [
+      "diseno",
+      "agentes",
+      "ventas",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -741,7 +923,12 @@
       "multica"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/ruvnet/ruflo"
+    "url": "https://github.com/ruvnet/ruflo",
+    "tags": [
+      "subagentes",
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -776,7 +963,14 @@
       "transitions-dev"
     ],
     "tipo": "skill",
-    "url": "https://github.com/nutlope/hallmark"
+    "url": "https://github.com/nutlope/hallmark",
+    "tags": [
+      "diseno",
+      "navegador",
+      "seguridad",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -803,7 +997,15 @@
       "blood-browser"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "tags": [
+      "programacion",
+      "agentes",
+      "mcp",
+      "navegador",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -828,7 +1030,14 @@
       "context-attachment-manager"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/mksglu/context-mode"
+    "url": "https://github.com/mksglu/context-mode",
+    "tags": [
+      "memoria",
+      "contexto",
+      "gratis",
+      "local",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -849,7 +1058,12 @@
       "context-mode"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/jarrodwatts/claude-hud"
+    "url": "https://github.com/jarrodwatts/claude-hud",
+    "tags": [
+      "contexto",
+      "productividad",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -879,7 +1093,12 @@
       "claude-code-workflows"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/EveryInc/compound-engineering-plugin"
+    "url": "https://github.com/EveryInc/compound-engineering-plugin",
+    "tags": [
+      "planificacion",
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -901,7 +1120,17 @@
       "cinematic-deck"
     ],
     "tipo": "skill",
-    "url": "https://github.com/kaomei/stickman-video-director"
+    "url": "https://github.com/kaomei/stickman-video-director",
+    "tags": [
+      "video",
+      "youtube",
+      "agentes",
+      "google",
+      "audio",
+      "pago",
+      "local",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-04",
@@ -923,7 +1152,15 @@
       "cinematic-deck"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Moh4696/cinematic-skill"
+    "url": "https://github.com/Moh4696/cinematic-skill",
+    "tags": [
+      "video",
+      "programacion",
+      "agentes",
+      "audio",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-05",
@@ -946,7 +1183,12 @@
       "fast-anything"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/DietrichGebert/ponytail"
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "tags": [
+      "programacion",
+      "agentes",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-05",
@@ -970,7 +1212,16 @@
       "hexstrike-ai"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/morluto/rea"
+    "url": "https://github.com/morluto/rea",
+    "tags": [
+      "programacion",
+      "agentes",
+      "mcp",
+      "seguridad",
+      "azure",
+      "escritorio",
+      "local"
+    ]
   },
   {
     "agregado": "2026-12-05",
@@ -992,7 +1243,14 @@
       "archify"
     ],
     "tipo": "skill",
-    "url": "https://github.com/wheresryan22/anatomy"
+    "url": "https://github.com/wheresryan22/anatomy",
+    "tags": [
+      "3d",
+      "api",
+      "imagenes",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-05",
@@ -1016,7 +1274,13 @@
       "cinematic-deck"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/lemomo-ai/lemo-opuscar"
+    "url": "https://github.com/lemomo-ai/lemo-opuscar",
+    "tags": [
+      "video",
+      "programacion",
+      "prompts",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-05",
@@ -1038,7 +1302,12 @@
       "linkedin-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/blader/humanizer"
+    "url": "https://github.com/blader/humanizer",
+    "tags": [
+      "productividad",
+      "escritura",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-05",
@@ -1059,7 +1328,13 @@
       "context-mode"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/ayghri/i-have-adhd"
+    "url": "https://github.com/ayghri/i-have-adhd",
+    "tags": [
+      "agentes",
+      "productividad",
+      "comunicacion",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-05",
@@ -1083,7 +1358,15 @@
       "prompt-agent-engineering"
     ],
     "tipo": "skill",
-    "url": "https://github.com/addyosmani/agent-skills"
+    "url": "https://github.com/addyosmani/agent-skills",
+    "tags": [
+      "programacion",
+      "revision de codigo",
+      "testing",
+      "planificacion",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-06",
@@ -1104,7 +1387,17 @@
       "context-mode"
     ],
     "tipo": "skill",
-    "url": "https://github.com/JuliusBrussee/caveman"
+    "url": "https://github.com/JuliusBrussee/caveman",
+    "tags": [
+      "agentes",
+      "contexto",
+      "datos",
+      "productividad",
+      "escritorio",
+      "audio",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-06",
@@ -1129,7 +1422,14 @@
       "project-blueprint"
     ],
     "tipo": "skill",
-    "url": "https://github.com/RinDig/icm-architect"
+    "url": "https://github.com/RinDig/icm-architect",
+    "tags": [
+      "arquitectura",
+      "agentes",
+      "productividad",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-07",
@@ -1154,7 +1454,16 @@
       "atlas"
     ],
     "tipo": "skill",
-    "url": "https://github.com/tt-a1i/archify"
+    "url": "https://github.com/tt-a1i/archify",
+    "tags": [
+      "diseno",
+      "arquitectura",
+      "planificacion",
+      "navegador",
+      "api",
+      "github",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-07",
@@ -1178,7 +1487,15 @@
       "claude-code-hooks"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/NVIDIA/SkillSpector"
+    "url": "https://github.com/NVIDIA/SkillSpector",
+    "tags": [
+      "mcp",
+      "datos",
+      "seguridad",
+      "llm",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-07",
@@ -1203,7 +1520,17 @@
       "reverse-api-engineer"
     ],
     "tipo": "skill",
-    "url": "https://github.com/jackwener/OpenCLI"
+    "url": "https://github.com/jackwener/OpenCLI",
+    "tags": [
+      "agentes",
+      "datos",
+      "navegador",
+      "escritorio",
+      "github",
+      "programacion",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-07",
@@ -1234,7 +1561,14 @@
       "design-extract"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/meta/astryx"
+    "url": "https://github.com/meta/astryx",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "mcp",
+      "escritorio",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-08",
@@ -1253,7 +1587,16 @@
     "nombre": "Autofit",
     "relacionada_con": [],
     "tipo": "plugin",
-    "url": "https://github.com/PriorLabs/autofit"
+    "url": "https://github.com/PriorLabs/autofit",
+    "tags": [
+      "agentes",
+      "datos",
+      "marketing",
+      "ventas",
+      "api",
+      "local",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-08",
@@ -1276,7 +1619,17 @@
       "claude-night-market"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/gupsammy/Claudest"
+    "url": "https://github.com/gupsammy/Claudest",
+    "tags": [
+      "video",
+      "youtube",
+      "memoria",
+      "investigacion",
+      "productividad",
+      "google",
+      "escritura",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-08",
@@ -1307,7 +1660,14 @@
       "trail-of-bits-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/cloudflare/security-audit-skill"
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "tags": [
+      "agentes",
+      "seguridad",
+      "cloudflare",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-09",
@@ -1332,7 +1692,15 @@
       "second-brain-cloudflare"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/hindsightai/hindsight"
+    "url": "https://github.com/hindsightai/hindsight",
+    "tags": [
+      "agentes",
+      "mcp",
+      "memoria",
+      "llm",
+      "devops",
+      "pago"
+    ]
   },
   {
     "agregado": "2026-12-09",
@@ -1364,7 +1732,15 @@
       "claude-code-workflows"
     ],
     "tipo": "skill",
-    "url": "https://github.com/OthmanAdi/planning-with-files"
+    "url": "https://github.com/OthmanAdi/planning-with-files",
+    "tags": [
+      "planificacion",
+      "agentes",
+      "contexto",
+      "productividad",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-09",
@@ -1402,7 +1778,17 @@
       "orkas-videostudio"
     ],
     "tipo": "skill",
-    "url": "https://github.com/heygen-com/hyperframes"
+    "url": "https://github.com/heygen-com/hyperframes",
+    "tags": [
+      "video",
+      "imagenes",
+      "programacion",
+      "audio",
+      "gratis",
+      "pago",
+      "local",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-09",
@@ -1437,7 +1823,15 @@
       "orkas-videostudio"
     ],
     "tipo": "skill",
-    "url": "https://github.com/kajisho5/ffmpeg-skill"
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "tags": [
+      "video",
+      "mcp",
+      "legal",
+      "api",
+      "local",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-09",
@@ -1470,7 +1864,16 @@
       "flow-mcp"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/bradautomates/claude-video"
+    "url": "https://github.com/bradautomates/claude-video",
+    "tags": [
+      "video",
+      "youtube",
+      "google",
+      "audio",
+      "gratis",
+      "local",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-09",
@@ -1495,7 +1898,14 @@
       "context7"
     ],
     "tipo": "skill",
-    "url": "https://github.com/GoogleChrome/modern-web-guidance"
+    "url": "https://github.com/GoogleChrome/modern-web-guidance",
+    "tags": [
+      "diseno ui",
+      "agentes",
+      "navegador",
+      "programacion",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-09",
@@ -1518,7 +1928,15 @@
       "100x-engineer-skill"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/google/elephant-goldfish-model"
+    "url": "https://github.com/google/elephant-goldfish-model",
+    "tags": [
+      "diseno",
+      "programacion",
+      "memoria",
+      "contexto",
+      "google",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-10",
@@ -1550,7 +1968,14 @@
       "design-extract"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/heydamir/unslop"
+    "url": "https://github.com/heydamir/unslop",
+    "tags": [
+      "video",
+      "diseno ui",
+      "diseno",
+      "pago",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-10",
@@ -1577,7 +2002,17 @@
       "trail-of-bits-skills"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/SREsAreHumanToo/ARTEX-CC"
+    "url": "https://github.com/SREsAreHumanToo/ARTEX-CC",
+    "tags": [
+      "agentes",
+      "mcp",
+      "seguridad",
+      "pentesting",
+      "ventas",
+      "api",
+      "devops",
+      "pago"
+    ]
   },
   {
     "agregado": "2026-12-10",
@@ -1598,7 +2033,13 @@
       "azure-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/forcedotcom/sf-skills"
+    "url": "https://github.com/forcedotcom/sf-skills",
+    "tags": [
+      "devops",
+      "programacion",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-11",
@@ -1620,7 +2061,17 @@
       "planning-with-files"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/KKKKhazix/khazix-skills"
+    "url": "https://github.com/KKKKhazix/khazix-skills",
+    "tags": [
+      "planificacion",
+      "agentes",
+      "memoria",
+      "investigacion",
+      "navegador",
+      "documentos",
+      "productividad",
+      "google"
+    ]
   },
   {
     "agregado": "2026-12-11",
@@ -1648,7 +2099,16 @@
       "pixelfx"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Vibha-Ramprakash/claude-video-effects"
+    "url": "https://github.com/Vibha-Ramprakash/claude-video-effects",
+    "tags": [
+      "video",
+      "legal",
+      "audio",
+      "gratis",
+      "pago",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-12",
@@ -1680,7 +2140,15 @@
       "pixelfx"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Jaksenc/icon-design"
+    "url": "https://github.com/Jaksenc/icon-design",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "escritura",
+      "local",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-13",
@@ -1713,7 +2181,17 @@
       "teardown"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/romanticamaj/cinematic-deck"
+    "url": "https://github.com/romanticamaj/cinematic-deck",
+    "tags": [
+      "video",
+      "3d",
+      "documentos",
+      "productividad",
+      "notas",
+      "escritorio",
+      "local",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-14",
@@ -1738,7 +2216,17 @@
       "jane-street-agent-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/Imbad0202/academic-research-skills"
+    "url": "https://github.com/Imbad0202/academic-research-skills",
+    "tags": [
+      "planificacion",
+      "automatizacion",
+      "investigacion",
+      "legal",
+      "productividad",
+      "escritura",
+      "api",
+      "pago"
+    ]
   },
   {
     "agregado": "2026-12-14",
@@ -1766,7 +2254,17 @@
       "gkpacker-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/alibaba/open-code-review"
+    "url": "https://github.com/alibaba/open-code-review",
+    "tags": [
+      "programacion",
+      "revision de codigo",
+      "agentes",
+      "automatizacion",
+      "base de datos",
+      "ventas",
+      "escritorio",
+      "llm"
+    ]
   },
   {
     "agregado": "2026-12-14",
@@ -1789,7 +2287,17 @@
       "100x-engineer-skill"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/EL4CTEO/fast-anything"
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "tags": [
+      "mcp",
+      "memoria",
+      "datos",
+      "escritorio",
+      "github",
+      "programacion",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-14",
@@ -1815,7 +2323,15 @@
       "pdd-kit"
     ],
     "tipo": "skill",
-    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "tags": [
+      "testing",
+      "navegador",
+      "escritorio",
+      "programacion",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-14",
@@ -1842,7 +2358,14 @@
       "scrolltide-ai-studio"
     ],
     "tipo": "skill",
-    "url": "https://github.com/mankidev/antialgorithm"
+    "url": "https://github.com/mankidev/antialgorithm",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "audio",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-14",
@@ -1871,7 +2394,17 @@
       "transitions-dev"
     ],
     "tipo": "skill",
-    "url": "https://github.com/scrolltide/ai-studio-skill"
+    "url": "https://github.com/scrolltide/ai-studio-skill",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "programacion",
+      "testing",
+      "mcp",
+      "navegador",
+      "marketing",
+      "escritorio"
+    ]
   },
   {
     "agregado": "2026-12-14",
@@ -1896,7 +2429,17 @@
       "harness"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/athola/night-market-flow"
+    "url": "https://github.com/athola/night-market-flow",
+    "tags": [
+      "programacion",
+      "revision de codigo",
+      "testing",
+      "planificacion",
+      "automatizacion",
+      "llm",
+      "github",
+      "hooks"
+    ]
   },
   {
     "agregado": "2026-12-15",
@@ -1919,7 +2462,16 @@
       "microsoft-learn-mcp"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/upstash/context7"
+    "url": "https://github.com/upstash/context7",
+    "tags": [
+      "programacion",
+      "agentes",
+      "mcp",
+      "memoria",
+      "api",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-15",
@@ -1943,7 +2495,14 @@
       "pg-aiguide"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/oraios/serena"
+    "url": "https://github.com/oraios/serena",
+    "tags": [
+      "programacion",
+      "agentes",
+      "mcp",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-15",
@@ -1969,7 +2528,15 @@
       "atlas"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/DeusData/codebase-memory-mcp"
+    "url": "https://github.com/DeusData/codebase-memory-mcp",
+    "tags": [
+      "programacion",
+      "mcp",
+      "devops",
+      "local",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-15",
@@ -1992,7 +2559,16 @@
       "magic-scraper"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/apify/apify-mcp-server"
+    "url": "https://github.com/apify/apify-mcp-server",
+    "tags": [
+      "mcp",
+      "datos",
+      "scraping",
+      "redes sociales",
+      "pago",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-15",
@@ -2015,7 +2591,17 @@
       "deskdive"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/mobile-next/mobile-mcp"
+    "url": "https://github.com/mobile-next/mobile-mcp",
+    "tags": [
+      "agentes",
+      "mcp",
+      "apple",
+      "movil",
+      "escritorio",
+      "programacion",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-15",
@@ -2047,7 +2633,15 @@
       "popost"
     ],
     "tipo": "skill",
-    "url": "https://github.com/doorlessai/explainer-video"
+    "url": "https://github.com/doorlessai/explainer-video",
+    "tags": [
+      "video",
+      "youtube",
+      "programacion",
+      "google",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-16",
@@ -2072,7 +2666,17 @@
       "playwright-mcp"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/garrytan/gstack"
+    "url": "https://github.com/garrytan/gstack",
+    "tags": [
+      "testing",
+      "automatizacion",
+      "navegador",
+      "escritorio",
+      "github",
+      "hooks",
+      "pago",
+      "local"
+    ]
   },
   {
     "agregado": "2026-12-16",
@@ -2098,7 +2702,13 @@
       "rederive"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/KnowifyLab/Understand-Anything"
+    "url": "https://github.com/KnowifyLab/Understand-Anything",
+    "tags": [
+      "contexto",
+      "notas",
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-16",
@@ -2117,7 +2727,16 @@
     "nombre": "career-ops",
     "relacionada_con": [],
     "tipo": "plugin",
-    "url": "https://github.com/career-ops-hq/career-ops"
+    "url": "https://github.com/career-ops-hq/career-ops",
+    "tags": [
+      "testing",
+      "agentes",
+      "navegador",
+      "documentos",
+      "productividad",
+      "local",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-16",
@@ -2143,7 +2762,16 @@
       "project-blueprint"
     ],
     "tipo": "skill",
-    "url": "https://github.com/bmad-code-org/BMAD-METHOD"
+    "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+    "tags": [
+      "diseno ui",
+      "agentes",
+      "contexto",
+      "github",
+      "programacion",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-16",
@@ -2168,7 +2796,16 @@
       "cinetic"
     ],
     "tipo": "skill",
-    "url": "https://github.com/latent-spaces/brag"
+    "url": "https://github.com/latent-spaces/brag",
+    "tags": [
+      "video",
+      "programacion",
+      "escritorio",
+      "audio",
+      "escritura",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-16",
@@ -2192,7 +2829,17 @@
       "opengame"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/rehan-remade/universal-modder"
+    "url": "https://github.com/rehan-remade/universal-modder",
+    "tags": [
+      "3d",
+      "juegos",
+      "programacion",
+      "agentes",
+      "mcp",
+      "productividad",
+      "notas",
+      "escritorio"
+    ]
   },
   {
     "agregado": "2026-12-16",
@@ -2216,7 +2863,14 @@
       "claude-night-market"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/revfactory/harness"
+    "url": "https://github.com/revfactory/harness",
+    "tags": [
+      "subagentes",
+      "agentes",
+      "productividad",
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-16",
@@ -2244,7 +2898,17 @@
       "21st-claude-code-plugin"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/Manavarya09/design-extract"
+    "url": "https://github.com/Manavarya09/design-extract",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "testing",
+      "agentes",
+      "mcp",
+      "contexto",
+      "navegador",
+      "pago"
+    ]
   },
   {
     "agregado": "2026-12-16",
@@ -2268,7 +2932,15 @@
       "reanimate"
     ],
     "tipo": "skill",
-    "url": "https://github.com/StarKnightt/world-taste"
+    "url": "https://github.com/StarKnightt/world-taste",
+    "tags": [
+      "diseno",
+      "3d",
+      "testing",
+      "navegador",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-17",
@@ -2291,7 +2963,17 @@
       "superpowers"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
+    "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "tags": [
+      "programacion",
+      "planificacion",
+      "datos",
+      "base de datos",
+      "investigacion",
+      "productividad",
+      "escritura",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-17",
@@ -2314,7 +2996,17 @@
       "opencli"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/zenbu-labs/terminal-browser"
+    "url": "https://github.com/zenbu-labs/terminal-browser",
+    "tags": [
+      "agentes",
+      "automatizacion",
+      "navegador",
+      "escritorio",
+      "hooks",
+      "local",
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-17",
@@ -2337,7 +3029,17 @@
       "hyperframes"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/clipy-recorder/clipy"
+    "url": "https://github.com/clipy-recorder/clipy",
+    "tags": [
+      "video",
+      "youtube",
+      "google",
+      "apple",
+      "escritorio",
+      "audio",
+      "gratis",
+      "local"
+    ]
   },
   {
     "agregado": "2026-12-17",
@@ -2361,7 +3063,17 @@
       "hexstrike-ai"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/OpenOSINT/OpenOSINT"
+    "url": "https://github.com/OpenOSINT/OpenOSINT",
+    "tags": [
+      "agentes",
+      "mcp",
+      "investigacion",
+      "seguridad",
+      "productividad",
+      "gratis",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-17",
@@ -2384,7 +3096,16 @@
       "codebase-memory-mcp"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/timescale/pg-aiguide"
+    "url": "https://github.com/timescale/pg-aiguide",
+    "tags": [
+      "agentes",
+      "mcp",
+      "datos",
+      "base de datos",
+      "rag",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-17",
@@ -2409,7 +3130,13 @@
       "baku"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/TiElixir/blender-anything"
+    "url": "https://github.com/TiElixir/blender-anything",
+    "tags": [
+      "video",
+      "3d",
+      "agentes",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-18",
@@ -2438,7 +3165,17 @@
       "popost"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Leonxlnx/cinetic"
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "tags": [
+      "video",
+      "animacion",
+      "programacion",
+      "agentes",
+      "audio",
+      "local",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-18",
@@ -2462,7 +3199,16 @@
       "archify"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/papapitufo/atlas"
+    "url": "https://github.com/papapitufo/atlas",
+    "tags": [
+      "programacion",
+      "automatizacion",
+      "backend",
+      "github",
+      "hooks",
+      "local",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-18",
@@ -2490,7 +3236,16 @@
       "popost"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/JuneYaooo/rea-video"
+    "url": "https://github.com/JuneYaooo/rea-video",
+    "tags": [
+      "video",
+      "programacion",
+      "agentes",
+      "documentos",
+      "google",
+      "prompts",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-18",
@@ -2514,7 +3269,16 @@
       "agent-sprite-forge"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/patch-gg/pixelfx"
+    "url": "https://github.com/patch-gg/pixelfx",
+    "tags": [
+      "imagenes",
+      "diseno ui",
+      "juegos",
+      "programacion",
+      "legal",
+      "api",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-18",
@@ -2540,7 +3304,17 @@
       "mengto-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/elvarofficial/teardown"
+    "url": "https://github.com/elvarofficial/teardown",
+    "tags": [
+      "video",
+      "3d",
+      "testing",
+      "navegador",
+      "audio",
+      "local",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-18",
@@ -2566,7 +3340,16 @@
       "transitions-dev"
     ],
     "tipo": "skill",
-    "url": "https://github.com/NiazMorshed2007/reanimate"
+    "url": "https://github.com/NiazMorshed2007/reanimate",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "animacion",
+      "apple",
+      "escritorio",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-18",
@@ -2585,7 +3368,16 @@
     "nombre": "n8n-MCP",
     "relacionada_con": [],
     "tipo": "mcp",
-    "url": "https://github.com/czlonkowski/n8n-mcp"
+    "url": "https://github.com/czlonkowski/n8n-mcp",
+    "tags": [
+      "automatizacion",
+      "mcp",
+      "productividad",
+      "notas",
+      "api",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-19",
@@ -2612,7 +3404,17 @@
       "claude-code-game-development"
     ],
     "tipo": "skill",
-    "url": "https://github.com/nexu-io/opengame"
+    "url": "https://github.com/nexu-io/opengame",
+    "tags": [
+      "3d",
+      "juegos",
+      "programacion",
+      "testing",
+      "agentes",
+      "mcp",
+      "github",
+      "local"
+    ]
   },
   {
     "agregado": "2026-12-19",
@@ -2635,7 +3437,14 @@
       "jane-street-agent-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/EricJujianZou/rederive"
+    "url": "https://github.com/EricJujianZou/rederive",
+    "tags": [
+      "diseno",
+      "programacion",
+      "github",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-19",
@@ -2661,7 +3470,16 @@
       "walk-in-skill"
     ],
     "tipo": "skill",
-    "url": "https://github.com/DanteboIz420/immersive-section-skill"
+    "url": "https://github.com/DanteboIz420/immersive-section-skill",
+    "tags": [
+      "imagenes",
+      "diseno",
+      "3d",
+      "legal",
+      "github",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-19",
@@ -2687,7 +3505,15 @@
       "claude-red"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/0x4m4/hexstrike-ai"
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "tags": [
+      "agentes",
+      "mcp",
+      "seguridad",
+      "local",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-19",
@@ -2711,7 +3537,15 @@
       "icm-architect"
     ],
     "tipo": "skill",
-    "url": "https://github.com/ZeeMaicee/project-blueprint"
+    "url": "https://github.com/ZeeMaicee/project-blueprint",
+    "tags": [
+      "programacion",
+      "arquitectura",
+      "planificacion",
+      "seguridad",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-20",
@@ -2734,7 +3568,15 @@
       "security-audit-skill"
     ],
     "tipo": "skill",
-    "url": "https://github.com/SnailSploit/Claude-Red"
+    "url": "https://github.com/SnailSploit/Claude-Red",
+    "tags": [
+      "investigacion",
+      "seguridad",
+      "pentesting",
+      "github",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-20",
@@ -2757,7 +3599,17 @@
       "ecc"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/Jeffallan/claude-skills"
+    "url": "https://github.com/Jeffallan/claude-skills",
+    "tags": [
+      "diseno ui",
+      "planificacion",
+      "automatizacion",
+      "contexto",
+      "datos",
+      "seguridad",
+      "api",
+      "backend"
+    ]
   },
   {
     "agregado": "2026-12-20",
@@ -2779,7 +3631,15 @@
       "rederive"
     ],
     "tipo": "skill",
-    "url": "https://github.com/janestreet/agent_skills"
+    "url": "https://github.com/janestreet/agent_skills",
+    "tags": [
+      "agentes",
+      "mcp",
+      "productividad",
+      "escritura",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-20",
@@ -2803,7 +3663,16 @@
       "design-extract"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/21st-dev/claude-code-plugin"
+    "url": "https://github.com/21st-dev/claude-code-plugin",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "programacion",
+      "mcp",
+      "ventas",
+      "gratis",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-20",
@@ -2828,7 +3697,16 @@
       "hyperframes"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/JaimeJunr/claude-code-frontend-skills"
+    "url": "https://github.com/JaimeJunr/claude-code-frontend-skills",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "legal",
+      "marketing",
+      "ventas",
+      "pago",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-21",
@@ -2854,7 +3732,17 @@
       "gflow-cli"
     ],
     "tipo": "skill",
-    "url": "https://github.com/scenario-labs/skills"
+    "url": "https://github.com/scenario-labs/skills",
+    "tags": [
+      "video",
+      "3d",
+      "juegos",
+      "agentes",
+      "mcp",
+      "audio",
+      "api",
+      "pago"
+    ]
   },
   {
     "agregado": "2026-12-21",
@@ -2879,7 +3767,17 @@
       "opengame"
     ],
     "tipo": "skill",
-    "url": "https://github.com/MengTo/Skills"
+    "url": "https://github.com/MengTo/Skills",
+    "tags": [
+      "edicion de video",
+      "video",
+      "imagenes",
+      "diseno ui",
+      "diseno",
+      "3d",
+      "programacion",
+      "agentes"
+    ]
   },
   {
     "agregado": "2026-12-21",
@@ -2905,7 +3803,17 @@
       "second-brain-cloudflare"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/AgriciDaniel/claude-obsidian"
+    "url": "https://github.com/AgriciDaniel/claude-obsidian",
+    "tags": [
+      "mcp",
+      "memoria",
+      "investigacion",
+      "productividad",
+      "notas",
+      "escritorio",
+      "llm",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-21",
@@ -2930,7 +3838,17 @@
       "creative-workshop-agents"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/samuelgursky/davinci-resolve-mcp"
+    "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+    "tags": [
+      "edicion de video",
+      "video",
+      "davinci resolve",
+      "diseno",
+      "agentes",
+      "mcp",
+      "productividad",
+      "api"
+    ]
   },
   {
     "agregado": "2026-12-21",
@@ -2957,7 +3875,17 @@
       "gflow-cli"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/nexu-io/opentv"
+    "url": "https://github.com/nexu-io/opentv",
+    "tags": [
+      "video",
+      "animacion",
+      "agentes",
+      "mcp",
+      "ventas",
+      "pago",
+      "local",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-22",
@@ -2981,7 +3909,16 @@
       "azure-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/google/skills"
+    "url": "https://github.com/google/skills",
+    "tags": [
+      "arquitectura",
+      "legal",
+      "google",
+      "github",
+      "programacion",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-22",
@@ -3004,7 +3941,17 @@
       "opencli"
     ],
     "tipo": "skill",
-    "url": "https://github.com/kalil0321/reverse-api-engineer"
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "tags": [
+      "agentes",
+      "mcp",
+      "navegador",
+      "legal",
+      "api",
+      "programacion",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-22",
@@ -3029,7 +3976,17 @@
       "walk-in-skill"
     ],
     "tipo": "skill",
-    "url": "https://github.com/Jakubantalik/transitions.dev"
+    "url": "https://github.com/Jakubantalik/transitions.dev",
+    "tags": [
+      "diseno ui",
+      "diseno",
+      "animacion",
+      "agentes",
+      "navegador",
+      "legal",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-22",
@@ -3053,7 +4010,17 @@
       "opentv"
     ],
     "tipo": "skill",
-    "url": "https://github.com/PopostAI/popost"
+    "url": "https://github.com/PopostAI/popost",
+    "tags": [
+      "video",
+      "youtube",
+      "navegador",
+      "legal",
+      "redes sociales",
+      "google",
+      "pago",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-22",
@@ -3076,7 +4043,17 @@
       "open-code-review"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/githubnext/pdd-kit"
+    "url": "https://github.com/githubnext/pdd-kit",
+    "tags": [
+      "programacion",
+      "testing",
+      "agentes",
+      "investigacion",
+      "azure",
+      "github",
+      "plugin",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-22",
@@ -3097,7 +4074,17 @@
       "swiftui-expert"
     ],
     "tipo": "skill",
-    "url": "https://github.com/dickwu/apple-design-skill"
+    "url": "https://github.com/dickwu/apple-design-skill",
+    "tags": [
+      "video",
+      "diseno ui",
+      "diseno",
+      "apple",
+      "movil",
+      "escritorio",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-22",
@@ -3118,7 +4105,16 @@
       "apple-design"
     ],
     "tipo": "skill",
-    "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill"
+    "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
+    "tags": [
+      "video",
+      "programacion",
+      "agentes",
+      "apple",
+      "movil",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-23",
@@ -3140,7 +4136,17 @@
       "blender-anything"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/wrong-nebula/sculta"
+    "url": "https://github.com/wrong-nebula/sculta",
+    "tags": [
+      "animacion",
+      "3d",
+      "mcp",
+      "legal",
+      "escritorio",
+      "imagenes",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-23",
@@ -3162,7 +4168,16 @@
       "mobile-mcp"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/lymvista/DeskDive"
+    "url": "https://github.com/lymvista/DeskDive",
+    "tags": [
+      "mcp",
+      "datos",
+      "productividad",
+      "escritorio",
+      "local",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "agregado": "2026-12-23",
@@ -3184,7 +4199,17 @@
       "scenario-agent-skills"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/ffroliva/gflow-cli"
+    "url": "https://github.com/ffroliva/gflow-cli",
+    "tags": [
+      "video",
+      "generacion de imagenes",
+      "mcp",
+      "navegador",
+      "google",
+      "escritorio",
+      "pago",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-23",
@@ -3206,7 +4231,17 @@
       "blender-anything"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/anomalyco/baku"
+    "url": "https://github.com/anomalyco/baku",
+    "tags": [
+      "video",
+      "3d",
+      "mcp",
+      "legal",
+      "documentos",
+      "escritorio",
+      "api",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-23",
@@ -3232,7 +4267,17 @@
       "second-brain-cloudflare"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/mirabase/mirabase"
+    "url": "https://github.com/mirabase/mirabase",
+    "tags": [
+      "mcp",
+      "memoria",
+      "contexto",
+      "investigacion",
+      "notas",
+      "gratis",
+      "local",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-24",
@@ -3255,7 +4300,17 @@
       "hyperframes"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/nexu-io/open-design"
+    "url": "https://github.com/nexu-io/open-design",
+    "tags": [
+      "video",
+      "diseno ui",
+      "diseno",
+      "programacion",
+      "mcp",
+      "marketing",
+      "apple",
+      "escritorio"
+    ]
   },
   {
     "agregado": "2026-12-24",
@@ -3277,7 +4332,17 @@
       "mirabase"
     ],
     "tipo": "skill",
-    "url": "https://github.com/teng-lin/notebooklm-py"
+    "url": "https://github.com/teng-lin/notebooklm-py",
+    "tags": [
+      "memoria",
+      "contexto",
+      "investigacion",
+      "google",
+      "audio",
+      "api",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-24",
@@ -3298,7 +4363,17 @@
       "prompt-agent-engineering"
     ],
     "tipo": "skill",
-    "url": "https://github.com/nidhinjs/prompt-master"
+    "url": "https://github.com/nidhinjs/prompt-master",
+    "tags": [
+      "comfyui",
+      "generacion de imagenes",
+      "imagenes",
+      "contexto",
+      "productividad",
+      "prompts",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "agregado": "2026-12-24",
@@ -3321,7 +4396,16 @@
       "mirabase"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/chipfighter/context-attachment-manager"
+    "url": "https://github.com/chipfighter/context-attachment-manager",
+    "tags": [
+      "memoria",
+      "contexto",
+      "seguridad",
+      "backend",
+      "github",
+      "local",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-24",
@@ -3343,7 +4427,13 @@
       "transitions-dev"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/Motionsites-AI/walk-in-skill"
+    "url": "https://github.com/Motionsites-AI/walk-in-skill",
+    "tags": [
+      "video",
+      "diseno",
+      "gratis",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-25",
@@ -3367,7 +4457,17 @@
       "nb3-pixel-craft"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/0x0funky/agent-sprite-forge"
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "tags": [
+      "video",
+      "imagenes",
+      "juegos",
+      "navegador",
+      "google",
+      "escritorio",
+      "api",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-25",
@@ -3389,7 +4489,16 @@
       "linkedin-skills"
     ],
     "tipo": "skill",
-    "url": "https://github.com/zubair-trabzada/geo-seo-claude"
+    "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+    "tags": [
+      "imagenes",
+      "seguridad",
+      "documentos",
+      "marketing",
+      "productividad",
+      "pago",
+      "skill"
+    ]
   },
   {
     "agregado": "2026-12-25",
@@ -3411,7 +4520,15 @@
       "geo-seo-claude"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/adaptyteam/paywall-expert"
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "tags": [
+      "testing",
+      "marketing",
+      "ventas",
+      "productividad",
+      "pago",
+      "plugin"
+    ]
   },
   {
     "agregado": "2026-12-25",
@@ -3433,7 +4550,17 @@
       "davinci-resolve-mcp"
     ],
     "tipo": "mcp",
-    "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents"
+    "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+    "tags": [
+      "video",
+      "imagenes",
+      "mcp",
+      "investigacion",
+      "legal",
+      "documentos",
+      "audio",
+      "gratis"
+    ]
   },
   {
     "agregado": "2026-12-25",
@@ -3455,7 +4582,16 @@
       "open-code-review"
     ],
     "tipo": "plugin",
-    "url": "https://github.com/gkpacker/skills"
+    "url": "https://github.com/gkpacker/skills",
+    "tags": [
+      "programacion",
+      "revision de codigo",
+      "arquitectura",
+      "contexto",
+      "datos",
+      "seguridad",
+      "plugin"
+    ]
   },
   {
     "id": "linkedin-skills",
@@ -3478,7 +4614,16 @@
       "claude": "si",
       "opencode": "parcial",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "planificacion",
+      "datos",
+      "marketing",
+      "redes sociales",
+      "productividad",
+      "audio",
+      "plugin"
+    ]
   },
   {
     "id": "magic-scraper",
@@ -3500,7 +4645,17 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "si"
-    }
+    },
+    "tags": [
+      "mcp",
+      "datos",
+      "scraping",
+      "navegador",
+      "ventas",
+      "api",
+      "pago",
+      "local"
+    ]
   },
   {
     "id": "prompt-agent-engineering",
@@ -3522,7 +4677,16 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "programacion",
+      "testing",
+      "mcp",
+      "contexto",
+      "prompts",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "id": "wifi-optimizer",
@@ -3541,7 +4705,15 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "datos",
+      "productividad",
+      "apple",
+      "escritorio",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "id": "claude-code-game-development",
@@ -3564,7 +4736,17 @@
       "claude": "si",
       "opencode": "parcial",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "juegos",
+      "agentes",
+      "automatizacion",
+      "contexto",
+      "navegador",
+      "hooks",
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "id": "youtube-agent-skill",
@@ -3586,7 +4768,17 @@
       "claude": "si",
       "opencode": "parcial",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "video",
+      "youtube",
+      "datos",
+      "seguridad",
+      "google",
+      "audio",
+      "hooks",
+      "plugin"
+    ]
   },
   {
     "id": "obscura",
@@ -3609,7 +4801,17 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "si"
-    }
+    },
+    "tags": [
+      "diseno ui",
+      "testing",
+      "mcp",
+      "datos",
+      "scraping",
+      "navegador",
+      "documentos",
+      "apple"
+    ]
   },
   {
     "id": "cve-mcp-server",
@@ -3631,7 +4833,16 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "si"
-    }
+    },
+    "tags": [
+      "mcp",
+      "investigacion",
+      "seguridad",
+      "api",
+      "gratis",
+      "opencode",
+      "hermes"
+    ]
   },
   {
     "id": "flow-mcp",
@@ -3653,7 +4864,17 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "si"
-    }
+    },
+    "tags": [
+      "video",
+      "mcp",
+      "navegador",
+      "legal",
+      "google",
+      "apple",
+      "escritorio",
+      "api"
+    ]
   },
   {
     "id": "orkas-videostudio",
@@ -3676,7 +4897,17 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "video",
+      "diseno ui",
+      "animacion",
+      "navegador",
+      "audio",
+      "pago",
+      "skill",
+      "opencode"
+    ]
   },
   {
     "id": "blood-browser",
@@ -3699,7 +4930,17 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "si"
-    }
+    },
+    "tags": [
+      "video",
+      "testing",
+      "mcp",
+      "scraping",
+      "navegador",
+      "seguridad",
+      "documentos",
+      "escritorio"
+    ]
   },
   {
     "id": "claude-code-hooks",
@@ -3722,7 +4963,17 @@
       "claude": "si",
       "opencode": "parcial",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "programacion",
+      "automatizacion",
+      "contexto",
+      "seguridad",
+      "github",
+      "hooks",
+      "local",
+      "plugin"
+    ]
   },
   {
     "id": "claude-code-workflows",
@@ -3745,7 +4996,15 @@
       "claude": "si",
       "opencode": "parcial",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "diseno ui",
+      "agentes",
+      "api",
+      "backend",
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "id": "second-brain-cloudflare",
@@ -3770,7 +5029,17 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "si"
-    }
+    },
+    "tags": [
+      "planificacion",
+      "mcp",
+      "memoria",
+      "cloudflare",
+      "escritorio",
+      "rag",
+      "gratis",
+      "local"
+    ]
   },
   {
     "id": "azure-skills",
@@ -3794,7 +5063,17 @@
       "claude": "si",
       "opencode": "parcial",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "mcp",
+      "ventas",
+      "azure",
+      "escritorio",
+      "pago",
+      "certificacion mcp",
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "id": "trail-of-bits-skills",
@@ -3817,7 +5096,14 @@
       "claude": "si",
       "opencode": "parcial",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "programacion",
+      "revision de codigo",
+      "seguridad",
+      "legal",
+      "plugin"
+    ]
   },
   {
     "id": "claude-for-legal",
@@ -3839,7 +5125,15 @@
       "claude": "si",
       "opencode": "parcial",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "mcp",
+      "legal",
+      "ventas",
+      "productividad",
+      "pago",
+      "plugin"
+    ]
   },
   {
     "id": "cloudflare-skills",
@@ -3861,7 +5155,16 @@
       "claude": "si",
       "opencode": "parcial",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "mcp",
+      "productividad",
+      "cloudflare",
+      "api",
+      "local",
+      "programacion",
+      "plugin"
+    ]
   },
   {
     "id": "microsoft-learn-mcp",
@@ -3883,7 +5186,17 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "si"
-    }
+    },
+    "tags": [
+      "programacion",
+      "agentes",
+      "mcp",
+      "investigacion",
+      "azure",
+      "escritorio",
+      "gratis",
+      "certificacion mcp"
+    ]
   },
   {
     "id": "nb3-pixel-craft",
@@ -3905,6 +5218,15 @@
       "claude": "si",
       "opencode": "si",
       "hermes": "parcial"
-    }
+    },
+    "tags": [
+      "generacion de imagenes",
+      "imagenes",
+      "3d",
+      "juegos",
+      "pago",
+      "skill",
+      "opencode"
+    ]
   }
 ]
