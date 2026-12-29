@@ -1,0 +1,24 @@
+[
+  {
+    "id": "10-prompts-app-profesional-claude",
+    "nombre": "10 prompts para una app profesional con Claude",
+    "autor": "Wida (KLYP)",
+    "url": "https://klyp.pe/pantalla",
+    "descripcion": "Serie de 10 prompts para pegar uno por uno en Claude o Claude Code y llevar una pantalla de app de simple a profesional: jerarquía visual, cuadrícula de 8 puntos, escala tipográfica, imagen a pantalla completa, vidrio en capas y luz ambiental, más extras para generar la imagen, aplicar el método a tu propia app y la revisión final.",
+    "categoria": "Diseño de apps",
+    "uso": "Pega un prompt por vez, mira la app antes de seguir y corrige con captura si algo falla. Los prompts completos para copiar están en el enlace original.",
+    "pasos": [
+      "La app base",
+      "Jerarquía visual",
+      "Cuadrícula de 8 puntos",
+      "Escala tipográfica",
+      "Imagen a pantalla completa",
+      "Vidrio en capas",
+      "Luz ambiental",
+      "Extra: la imagen del edificio",
+      "Extra: para tu propia app",
+      "Extra: la revisión final"
+    ],
+    "agregado": "2026-12-29"
+  }
+]
