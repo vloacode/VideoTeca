@@ -15228,5 +15228,31 @@
     "portada": "Freidora de aire negra en cocina luminosa.",
     "estado": "publicado",
     "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "19 repos de GitHub para que ChatGPT deje de hacerte la misma web",
+    "autor": "Leo Hartman Gen AI Lab",
+    "usuario": "",
+    "url": "https://facebook.com/reel/1159316953533023/",
+    "plataforma": "Facebook",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Lista de 19 repos de diseño web para darle gusto a la IA: unslop e impeccable para rediseñar con criterio, shadcn/ui, GSAP y three.js, efectos como liquid-glass, canvas-ui, css-doodle y spectral.js, y piezas visuales como tegaki, hairline, ascii, pixelcore y cloud-lab. Los enlaces están en el caption del reel; unslop, impeccable y anatomy ya están en Skills y plugins.",
+    "herramientas": [
+      "unslop",
+      "impeccable",
+      "shadcn/ui",
+      "GSAP",
+      "three.js",
+      "liquid-glass",
+      "canvas-ui",
+      "css-doodle",
+      "spectral.js",
+      "tegaki",
+      "anatomy"
+    ],
+    "portada": "Reel enumerando 19 repos de GitHub de diseño web con ejemplos visuales de cada efecto.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
   }
 ]
