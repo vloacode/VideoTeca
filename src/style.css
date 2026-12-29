@@ -458,3 +458,7 @@ button{font-family:inherit}
 .vt-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 .vt-prompt-pasos{margin:0;padding-left:1.2rem;font-size:.86rem;line-height:1.6;color:var(--ink-2)}
+
+.vt-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.vt-tag-chip{border:1px solid var(--border, #ddd);background:var(--surface-2);color:var(--ink-2);border-radius:999px;padding:3px 10px;font:inherit;font-size:.74rem;font-weight:600;cursor:pointer}
+.vt-tag-chip:hover{color:var(--ink)}
