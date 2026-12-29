@@ -14654,5 +14654,579 @@
     "portada": "Parque temático de Mario con bloques de colores.",
     "estado": "publicado",
     "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Tostada de aguacate con ensalada de huevo y bacon",
+    "autor": "Bayashi_バヤシ",
+    "usuario": "@bayashi_tv",
+    "url": "https://www.instagram.com/reel/CkiKzyfLqpH/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Tostada cargada estilo ASMR con ensalada de huevo, bacon y cebolla, ajo rallado, salsas y yema cruda encima.",
+    "herramientas": [],
+    "portada": "Tostada de aguacate con huevo y bacon encima.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Mini pancakes de guineo con mantequilla de maní",
+    "autor": "EVELYN ARGUELLES",
+    "usuario": "@evelynarguelles_",
+    "url": "https://www.instagram.com/reel/CkdnpkNATR2/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Mini pancakes virales de guineo con un toque de mantequilla de maní, servidos con frutas y sirope.",
+    "herramientas": [],
+    "portada": "Bowl de mini pancakes con guineo y berries.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Glamping en contenedor con vista a Manhattan",
+    "autor": "Brenda Pérez",
+    "usuario": "@brenandarez",
+    "url": "https://www.instagram.com/reel/Cj9KcNEpO0a/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "viajes",
+    "descripcion": "Hospedaje tipo glamping en Brooklyn con vista al skyline de Manhattan, cine al aire libre y amenidades de hotel.",
+    "herramientas": [],
+    "portada": "Cama frente a ventanal con vista a Manhattan.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Losas de cemento para patio hechas en casa",
+    "autor": "Stylish Professional Mom",
+    "usuario": "@rosanariverra",
+    "url": "https://www.instagram.com/reel/Cj9H0BkJIgX/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "construccion",
+    "descripcion": "Paso a paso para fabricar losas de cemento tipo pavers para el patio, más suaves que las compradas y sin costo de entrega.",
+    "herramientas": [
+      "Cemento Ponce"
+    ],
+    "portada": "Camino de losas grises de cemento en patio.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Pinwheels de steak a la parrilla con pesto",
+    "autor": "Derek Wolf",
+    "usuario": "@overthefirecooking",
+    "url": "https://www.instagram.com/reel/Cj3p4-2DzE5/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Skirt steak enrollado con prosciutto, provolone y pesto de albahaca, terminado con gremolata de cebollín carbonizado.",
+    "herramientas": [
+      "Parrilla de carbón"
+    ],
+    "portada": "Rollitos de steak cortados en pinwheels.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Edit de One Piece: Luffy en acción",
+    "autor": "Luis Fernando Flores O",
+    "usuario": "@delao_lf",
+    "url": "https://www.instagram.com/reel/CjhbIzxPSNd/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "entretenimiento",
+    "descripcion": "Edición animada de One Piece centrada en Luffy y la película Red.",
+    "herramientas": [],
+    "portada": "Luffy en escena animada de One Piece.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Dispensador de bebidas en bloque de vidrio y madera",
+    "autor": "Tamer Kalaleh",
+    "usuario": "@thkhandvaerk",
+    "url": "https://www.instagram.com/reel/CjVyM5CA7_1/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ebanisteria",
+    "descripcion": "Bloque de vidrio perforado con grifo dorado y base de madera artesanal convertido en dispensador de bebidas.",
+    "herramientas": [
+      "Taladro"
+    ],
+    "portada": "Bloque de vidrio con grifo sobre base de madera.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Quitar manchas de óxido del acero inoxidable",
+    "autor": "Stylish Professional Mom",
+    "usuario": "@rosanariverra",
+    "url": "https://www.instagram.com/reel/CjRW2kcrEDK/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "hogar",
+    "descripcion": "Limpiar con Bar Keepers Friend y paño de microfibra siguiendo la veta, y sellar con lubricante a base de aceite.",
+    "herramientas": [
+      "Bar Keepers Friend",
+      "CRC 6-56"
+    ],
+    "portada": "Electrodoméstico de acero inoxidable en cocina.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Patio de lujo renderizado: piscina y fogata",
+    "autor": "STYLARC | Luxury Architecture",
+    "usuario": "@stylarc",
+    "url": "https://www.instagram.com/reel/ChpMOh8AUgl/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "hogar",
+    "descripcion": "Render fotorrealista de patio trasero con piscina, lounge con fogata, terraza techada y columpios para un lote vacío.",
+    "herramientas": [],
+    "portada": "Render de patio de lujo con piscina al atardecer.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Conga Songo: ritmo híbrido en timbales",
+    "autor": "Pepe Espinosa",
+    "usuario": "@pepe_espinosamusic",
+    "url": "https://www.instagram.com/reel/ChXsYwtLFro/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "entretenimiento",
+    "descripcion": "Mezcla experimental de elementos de conga y songo sobre clave 2-3, tocada en timbales y cencerros.",
+    "herramientas": [
+      "Timbales"
+    ],
+    "portada": "Manos tocando timbales bajo luces roja y azul.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Duyan: hamaca colgante de macramé para bebé",
+    "autor": "Micha Urquico",
+    "usuario": "@mikeepatrixia",
+    "url": "https://www.instagram.com/reel/CgXNh-cJoVU/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "crianza",
+    "descripcion": "Columpio-cuna tradicional filipino de macramé donde el bebé duerme mecido suavemente junto a la ventana.",
+    "herramientas": [],
+    "portada": "Hamaca de macramé colgando en cuarto soleado.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Renovar la entrada con alfombra lavable",
+    "autor": "Aminah & Bernard | DIY + Design",
+    "usuario": "@neatly.living",
+    "url": "https://www.instagram.com/reel/CcyTZTaD3Jk/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "hogar",
+    "descripcion": "Una alfombra clara de Ruggable transforma la entrada; es resistente a manchas y se puede lavar.",
+    "herramientas": [
+      "Ruggable"
+    ],
+    "portada": "Entrada moderna con alfombra clara nueva.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Croqueta gigante de salmón empanizada",
+    "autor": "Bayashi_バヤシ",
+    "usuario": "@bayashi_tv",
+    "url": "https://www.instagram.com/reel/Cb1aWCXO0re/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Salmón machacado con cebolla, formado en tortita, empanizado con panko y frito, con interior rosado al cortarla.",
+    "herramientas": [
+      "Mortero"
+    ],
+    "portada": "Croqueta dorada de salmón cortada por la mitad.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Monkey bread de pollo Buffalo en parrilla",
+    "autor": "MEATER",
+    "usuario": "@meatermade",
+    "url": "https://www.instagram.com/reel/ChTK4fJAcrf/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Pollo sazonado Buffalo mezclado con quesos y salsas dentro de masa de biscuit, horneado en molde bundt en la parrilla.",
+    "herramientas": [
+      "MEATER",
+      "Parrilla"
+    ],
+    "portada": "Monkey bread dorado con pollo Buffalo.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Margarita de sandía para el verano",
+    "autor": "Alina Prokuda",
+    "usuario": "@alina_prokuda",
+    "url": "https://www.instagram.com/reel/CgP-19RAeNj/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Margarita licuada con sandía congelada, tequila, lima, china y licor de china, con sal y jalapeño de adorno.",
+    "herramientas": [
+      "Licuadora NutriBullet"
+    ],
+    "portada": "Margarita rosada de sandía en vaso escarchado.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Postre de plátano, leche y huevos sin horno",
+    "autor": "Recetas Sanas y Ricas",
+    "usuario": "@_recetas_sanasyricas",
+    "url": "https://www.instagram.com/tv/CgHTLPYrHjv/",
+    "plataforma": "Instagram",
+    "formato": "Video",
+    "categoria": "comidas",
+    "descripcion": "Receta dulce con solo plátanos, leche y huevos, sin horno y sin harina.",
+    "herramientas": [],
+    "portada": "Postre de plátano servido en plato.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Carne a la Toscana estilo steak",
+    "autor": "Steak Channel",
+    "usuario": "@steakchannel",
+    "url": "https://www.instagram.com/reel/Cf1lmhTpM_r/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Steak a la toscana presentado por Andres Cooking en formato de carne jugosa a la parrilla.",
+    "herramientas": [],
+    "portada": "Carne a la toscana cortada en tabla.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Filtro AR para caminar dentro de tu dibujo",
+    "autor": "Karen X Cheng",
+    "usuario": "@karenxcheng",
+    "url": "https://www.instagram.com/reel/CeKE_DvDF-_/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "ai",
+    "descripcion": "Filtro de Instagram que te deja caminar a través de una animación dibujada a mano generada con DALL-E.",
+    "herramientas": [
+      "DALL-E",
+      "Instagram"
+    ],
+    "portada": "Creadora entrando a su dibujo animado en un parque.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Notificación en el título de la pestaña con CSS",
+    "autor": "Frontend Channels",
+    "usuario": "@frontendchannels",
+    "url": "https://www.instagram.com/tv/CdOc2rPPRh1/",
+    "plataforma": "Instagram",
+    "formato": "Video",
+    "categoria": "programacion",
+    "descripcion": "Truco de CSS para hacer parpadear el título de la pestaña del navegador como notificación.",
+    "herramientas": [
+      "CSS"
+    ],
+    "portada": "Código frontend en pantalla.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Cuatro webs para diseñar tu app",
+    "autor": "Flutter Guide",
+    "usuario": "@flutterguide",
+    "url": "https://www.instagram.com/reel/Cc9f5e2jdPr/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Mobbin para inspiración, Muzil Colors para paletas, Fonts in Use para tipografía y Checklist Design para UX.",
+    "herramientas": [
+      "Mobbin",
+      "VS Code",
+      "Flutter"
+    ],
+    "portada": "Teléfono y laptop mostrando webs de diseño.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Pérgola de cedro con techo de policarbonato",
+    "autor": "Cover Your Pergola",
+    "usuario": "@cover_your_pergola",
+    "url": "https://www.instagram.com/reel/Cc59R2iJnId/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "construccion",
+    "descripcion": "Instalación de paneles SkyPoly con sistema Hercules sobre pérgola de cedro de 14 por 20 pies.",
+    "herramientas": [
+      "SkyPoly"
+    ],
+    "portada": "Pérgola de cedro con techo translúcido.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Sargento Hope y su pata prostética",
+    "autor": "Wholesome Memes",
+    "usuario": "@goodnewsfeeds",
+    "url": "https://www.instagram.com/reel/Cc4AuIJq45T/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "amor-fe",
+    "descripcion": "Pit bull rescatada tras abuso recibe una pata prostética de los alguaciles y la luce con cariño en un evento.",
+    "herramientas": [],
+    "portada": "Perra gris con pata prostética junto a alguacil.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Cursos gratis de Udemy para programadores",
+    "autor": "Angelo Cammaroto",
+    "usuario": "@angelo.cammaroto",
+    "url": "https://www.instagram.com/reel/Ccf76CnDciL/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "El centro de recursos gratuitos de Udemy y una selección de cinco cursos gratis para desarrolladores.",
+    "herramientas": [
+      "Udemy"
+    ],
+    "portada": "Desarrollador mostrando cursos en su teléfono.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Sándwich de desayuno para compartir",
+    "autor": "Miguel Raya| Food, bbq, recipes",
+    "usuario": "@cooking_with_fire___",
+    "url": "https://www.instagram.com/reel/CcQl5F-ppsQ/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Sándwich de desayuno casero presentado como idea rápida para empezar el día.",
+    "herramientas": [],
+    "portada": "Sándwich de desayuno en cocina casera.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Build Your Own X: construye tu propia tecnología",
+    "autor": "Linda Y",
+    "usuario": "@lindavivah",
+    "url": "https://www.instagram.com/reel/CcNg_laDiJa/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Colección de tutoriales en GitHub para construir tu propio renderizador 3D, blockchain, juego, red neuronal y más.",
+    "herramientas": [
+      "GitHub"
+    ],
+    "portada": "Desarrolladora en oficina casera con dos monitores.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Learn Anything: rutas para aprender cualquier tema",
+    "autor": "Shubham",
+    "usuario": "@shubhs.dev",
+    "url": "https://www.instagram.com/reel/CcMWOrblNBP/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Web que organiza recursos curados para aprender un tema, demostrado buscando recursos de Python.",
+    "herramientas": [
+      "Learn Anything",
+      "Python"
+    ],
+    "portada": "Laptop mostrando la web Learn Anything.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Un tiburoncito pasando por debajo en Puerto Rico",
+    "autor": "Tírate Puerto Rico",
+    "usuario": "@tiratepr",
+    "url": "https://www.instagram.com/tv/Cbm5niSg8rL/",
+    "plataforma": "Instagram",
+    "formato": "Video",
+    "categoria": "viajes",
+    "descripcion": "Encuentro en bote privado en Puerto Rico con un tiburón pequeño nadando bajo los bañistas.",
+    "herramientas": [],
+    "portada": "Agua turquesa con tiburón pequeño debajo.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "21 canales de YouTube de DevOps y nube",
+    "autor": "Linda Y",
+    "usuario": "@lindavivah",
+    "url": "https://www.instagram.com/reel/CaCzVIuFTvt/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Lista curada de canales de DevOps y cloud como TechWorld with Nana, NetworkChuck y freeCodeCamp.",
+    "herramientas": [
+      "YouTube"
+    ],
+    "portada": "Creadora frente a escritorio con canales en pantalla.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Top 10 tecnologías frontend de 2022",
+    "autor": "Htmlcoding",
+    "usuario": "@htmlcoding_",
+    "url": "https://www.instagram.com/reel/CaCkMSyFeyf/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Tailwind CSS, Remix, Svelte, Vercel, Chakra UI y más en una lista rápida de tecnologías frontend.",
+    "herramientas": [
+      "Tailwind CSS",
+      "Svelte"
+    ],
+    "portada": "Joven con audífonos frente a teclado con luz violeta.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "CKay canta Love Nwantiti en vivo",
+    "autor": "Ñk",
+    "usuario": "@lyrics_n7",
+    "url": "https://www.instagram.com/reel/CZ3bv0pFfFV/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "entretenimiento",
+    "descripcion": "Presentación en vivo de CKay con guitarra y la letra de su éxito Love Nwantiti en pantalla.",
+    "herramientas": [],
+    "portada": "Cantante con guitarra bajo luz cálida de escenario.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Dip ahumado de camarones y salchicha de Luisiana",
+    "autor": "James Llorens III",
+    "usuario": "@certified.creole.bbq",
+    "url": "https://www.instagram.com/reel/CXoLgbhF2KC/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Dip cremoso ahumado con camarones, andouille, queso crema y mantequilla, hecho en ahumador a 350°F.",
+    "herramientas": [
+      "Ahumador Yoder"
+    ],
+    "portada": "Dip burbujeante con camarones en patio.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Sándwich de desayuno en tortilla doblada",
+    "autor": "FOODE SEARCH",
+    "usuario": "@foodesearch",
+    "url": "https://www.instagram.com/reel/CXEIqk3IgZ8/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Queso, huevo y tortilla en sartén, doblada con jamón, tomate, queso brie y arúgula.",
+    "herramientas": [
+      "Sartén"
+    ],
+    "portada": "Wrap de desayuno doblado con huevo y queso.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Cuatro cursos gratis de AWS Cloud Practitioner",
+    "autor": "Linda Y",
+    "usuario": "@lindavivah",
+    "url": "https://www.instagram.com/reel/CWgVD2aD6fN/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Cursos gratuitos para la certificación AWS Certified Cloud Practitioner, incluido el de freeCodeCamp.",
+    "herramientas": [
+      "AWS",
+      "freeCodeCamp"
+    ],
+    "portada": "Creadora en oficina mostrando cursos de AWS.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Steak estilo Salt Bae al fuego",
+    "autor": "Derek Wolf",
+    "usuario": "@overthefirecooking",
+    "url": "https://www.instagram.com/reel/CVLnGBYjcTo/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Filete de res sellado sobre carbón, cortado en medallones y terminado con mantequilla clarificada, ajo y tomate.",
+    "herramientas": [
+      "Parrilla de carbón"
+    ],
+    "portada": "Filete sellándose sobre brasas al atardecer.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "AWS re/Start: programa gratis de nube de 12 semanas",
+    "autor": "Linda Y",
+    "usuario": "@lindavivah",
+    "url": "https://www.instagram.com/reel/CUQLSvegVhm/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "programacion",
+    "descripcion": "Programa gratuito a tiempo completo que prepara para carreras entry-level en la nube con mentoría e entrevistas.",
+    "herramientas": [
+      "AWS re/Start"
+    ],
+    "portada": "Creadora escribiendo frente a la web de AWS re/Start.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Pollo relleno mediterráneo",
+    "autor": "Yumna",
+    "usuario": "@feelgoodfoodie",
+    "url": "https://www.instagram.com/reel/CTlShW3gG5b/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Pechugas rellenas de espinaca, feta, pimientos asados, aceitunas y ajo, selladas y terminadas al horno.",
+    "herramientas": [],
+    "portada": "Pollo relleno cortado mostrando espinaca y feta.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
+  },
+  {
+    "titulo": "Trucos de freidora de aire: maíz, huevos y más",
+    "autor": "Yanis Arvanitaris",
+    "usuario": "@arvanitaris",
+    "url": "https://www.instagram.com/reel/CSMpLZeHem-/",
+    "plataforma": "Instagram",
+    "formato": "Reel",
+    "categoria": "comidas",
+    "descripcion": "Tiempos y temperaturas en freidora de aire para maíz, huevos, chuleta ahumada, popcorn, pan tostado y ajo.",
+    "herramientas": [
+      "Freidora de aire Gourmia"
+    ],
+    "portada": "Freidora de aire negra en cocina luminosa.",
+    "estado": "publicado",
+    "guardado": "2026-12-29"
   }
 ]
