@@ -101,7 +101,7 @@ const categoriasHerramientas = [
 ]
 // La búsqueda de arriba filtra todas las secciones (coincide, definido arriba).
 const herramientasFiltradas = computed(() =>
-  herramientas.filter((h) => coincide([h.nombre, h.autor, h.descripcion, h.tipo, h.categoria, h.ejemplo_uso])),
+  herramientas.filter((h) => coincide([h.nombre, h.autor, h.descripcion, h.tipo, h.categoria, h.ejemplo_uso, ...(h.tags || [])])),
 )
 const gruposHerramientas = computed(() =>
   [
@@ -119,6 +119,8 @@ const gruposHerramientas = computed(() =>
     .filter((g) => g.subgrupos.length > 0),
 )
 const nombreHerramienta = (id) => herramientaById[id]?.nombre ?? id
+// Tocar un tag busca por ese tag en Skills y plugins.
+const buscarTag = (tag) => { busqueda.value = tag; seccionActiva.value = 'herramientas' }
 const tipoHerramienta = (tipo) => (tipo === 'skill' ? 'Skill' : tipo === 'plugin' ? 'Plugin' : 'MCP')
 
 // ComfyUI: workflows gratis y dónde bajarlos, separados por tipo.
@@ -299,7 +301,7 @@ function setPlataforma(nombre) {
         <div class="vt-sec-head">
           <div>
             <h2 id="tools-title" class="vt-sec-title">Skills y plugins de Claude Code</h2>
-            <p class="vt-result-line">Herramientas descubiertas en GitHub, separadas por tipo y por lo que hacen: video, imágenes, diseño, programación y más. Si una está ligada a otra, lo ves debajo de su tarjeta. Los tags de color dicen en qué agente corre cada una: verde corre completo, amarillo parcial, rojo no corre.</p>
+            <p class="vt-result-line">Herramientas descubiertas en GitHub, separadas por tipo y por lo que hacen: video, imágenes, diseño, programación y más. Si una está ligada a otra, lo ves debajo de su tarjeta. Los tags de color dicen en qué agente corre cada una: verde corre completo, amarillo parcial, rojo no corre. Debajo de cada tarjeta van sus tags de búsqueda según lo que hace: toca uno o escríbelo en el buscador (ej. «edicion de video», «seguridad», «opencode»).</p>
           </div>
         </div>
         <div class="vt-groups">
@@ -320,6 +322,9 @@ function setPlataforma(nombre) {
                 <span class="vt-tool-stars">★ {{ h.estrellas.toLocaleString('en-US') }}</span>
               </div>
               <p class="vt-tool-desc">{{ h.descripcion }}</p>
+              <p v-if="h.tags?.length" class="vt-tags">
+                <button v-for="tag in h.tags" :key="tag" type="button" class="vt-tag-chip" @click="buscarTag(tag)">#{{ tag }}</button>
+              </p>
               <p v-if="h.compatibilidad" class="vt-compat">
                 <span :class="['vt-tag', 'vt-tag--' + h.compatibilidad.claude]">Claude Code</span>
                 <span :class="['vt-tag', 'vt-tag--' + h.compatibilidad.opencode]">OpenCode</span>
