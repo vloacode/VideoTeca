@@ -514,5 +514,65 @@
     "nombre": "H3 MultiTrack Studio v2.0: películas y videos musicales multi-toma sin lavado de color",
     "tipo": "workflow",
     "url": "https://github.com/ein95charly/ComfyUI-H3-MultiTrack-ContinuumEZ-Pack/releases/tag/v2.0.0"
+  },
+  {
+    "agregado": "2026-12-29",
+    "autor": "Bravikron",
+    "descripcion": "Workflow con nodo propio (MIT, gratis) que pone MiniMax H3 en una sola ventana dentro de ComfyUI: describes la toma, aprietas Make y sale el clip con sonido, sin conectar cables. La propia ventana descarga y verifica los modelos que faltan. Publicado el 27 de diciembre de 2026; la versión 0.9.1 salió el 29. Es beta: el autor lo probó en su PC y en dos RTX 5090, y avisa que algunas configuraciones pueden sorprenderlo. La licencia de MiniMax H3 excluye EE. UU., la UE, Reino Unido y Corea del Sur: revísala antes de uso comercial.",
+    "id": "bravikron-h3-director",
+    "logra": "Video corto con sonido desde texto o foto, primer y último frame, diálogo ubicado en el momento exacto, varias LoRAs con su fuerza, 1/2/4 variaciones de la misma toma de una vez y upscale a 1080p, todo sin tocar el grafo de nodos.",
+    "modelos": "MiniMax H3 (los archivos ocupan unos 39 GB en disco; la descarga la hace la propia ventana). Probado por el autor en una RTX 5060 Ti de 16 GB con 32 GB de RAM: un clip de 5 segundos en modo Pika tardó 155 s. Los tiempos de 8 y 12 GB son simulados limitando su tarjeta de 16 GB, no tarjetas reales.",
+    "nodos": "Solo el nodo gratuito Bravikron H3 Director (se baja de GitHub y va en custom_nodes). Para el upscale con detalle AI hace falta además la extensión gratuita SeedVR2; el upscale rápido no necesita nada más.",
+    "nombre": "Bravikron H3 Director 0.9.1: MiniMax H3 en una ventana, sin cablear nodos",
+    "tipo": "workflow",
+    "url": "https://civitai.com/models/3096020/bravikron-h3-director"
+  },
+  {
+    "agregado": "2026-12-29",
+    "autor": "mesmerlord",
+    "descripcion": "Wrapper experimental publicado el 28 de diciembre de 2026, el mismo día que Sand AI liberó los pesos de MAGI-2, un modelo de video con sonido que oficialmente pide 8 GPUs de unos 240 GB. Este pack lo lee por partes desde un SSD NVMe y lo corre en una sola tarjeta, con workflows T2V, I2V y R2V (referencias de imagen, video y audio) a 480p y 720p. Caveats fuertes: unos 290 GB de disco para la versión NVFP4, unos 64 GB de RAM recomendados, un clip de 5 s a 480p tardó 21–31 minutos en RTX 4090/5090 según el autor, y la licencia MAGI es solo no comercial (uso comercial requiere autorización de Sand AI).",
+    "id": "magi2-wrapper-comfyui",
+    "logra": "Probar en casa un modelo de video+audio de 482B que normalmente vive en un clúster: texto a video, imagen a video y referencias múltiples con sonido estéreo, sin créditos ni nube.",
+    "modelos": "MAGI-2 cuantizado: INT4 (244.85 GB), NVFP4 (272.25 GB), W4A8 o INT8, más el encoder Qwen3.5-27B Q4_K_M y los VAE de video/audio. El pico de VRAM reportado ronda 12–13 GB porque el modelo se transmite desde el SSD; lo que manda es el disco y la RAM, no la VRAM. En tu GPU de 32 GB cabe de sobra en VRAM, si tienes los ~290 GB libres.",
+    "nodos": "El propio pack ComfyUI-MAGI2Wrapper (nodos de carga por streaming, sampler y referencias). Requiere GPU NVIDIA Ampere o más nueva, PyTorch CUDA 2.8+ y un ComfyUI reciente con Create Video / Save Video.",
+    "nombre": "ComfyUI-MAGI2Wrapper: MAGI-2 (482B) en una sola GPU, desde el SSD",
+    "tipo": "workflow",
+    "url": "https://github.com/mesmerlord/ComfyUI-MAGI2Wrapper"
+  },
+  {
+    "agregado": "2026-12-29",
+    "autor": "jtydhr88",
+    "descripcion": "Pack de nodos GPL-3.0 creado el 26 de diciembre de 2026 (v1.0 el 28) que convierte una película en nodos de ComfyUI: el clip que generó tu sampler, la voz de un nodo TTS o un mapa de profundidad entran como capas, y en la misma corrida se montan títulos, captions, gráficas y 3D y se renderiza el video final. Trae workflows de ejemplo (lower thirds, títulos, captions, transiciones, películas completas) en el navegador de templates y en example_workflows/. También sirve un endpoint MCP de 9 herramientas dentro de ComfyUI para que un agente como Claude Code arme y cambie las películas.",
+    "id": "comfyui-code2video",
+    "logra": "Terminar el video dentro de ComfyUI: títulos y lower thirds con texto exacto, captions karaoke, gráficas desde datos, partículas, Lottie, shaders, escenas 3D y audio que sigue el beat, exportado a MP4 con sonido o WebM transparente para montar sobre otro video.",
+    "modelos": "Ningún modelo de difusión propio: renderiza en Python (Skia, HarfBuzz, pygfx para 3D, ThorVG para Lottie) o con Chrome headless para capas three.js. No declara VRAM mínima; el gasto de GPU es el de los modelos que conectes. Con Blender instalado puede usar Cycles para el 3D.",
+    "nodos": "El propio pack ComfyUI-Code2Video y sus dependencias de requirements.txt. Los nodos se llaman como lo que son en la película (Headline, Photo 3) y se editan con formularios.",
+    "nombre": "ComfyUI-Code2Video: títulos, captions y motion graphics como nodos",
+    "tipo": "workflow",
+    "url": "https://github.com/jtydhr88/ComfyUI-Code2Video"
+  },
+  {
+    "agregado": "2026-12-29",
+    "autor": "Model Chief",
+    "descripcion": "Workflow gratis con nodos propios (GPL-3.0) y guía publicada el 28 de diciembre de 2026: reemplaza hasta 4 personas de un video por las de tus fotos, manteniendo movimiento, cámara, fondo y el sonido original. La clave es que corta el video por sus cortes detectados y genera cada pedazo por separado, para que la persona original no reaparezca. Probado por el autor en una RTX 4090 de 24 GB (un clip de 15 s tardó unos 10 minutos) y también, según su video, con 12 GB de VRAM. Los modelos de cara InsightFace son solo no comerciales y la licencia de MiniMax H3 excluye EE. UU. y la UE, entre otros.",
+    "id": "model-jutsu-character-swap",
+    "logra": "Character swap tipo Higgsfield Genjutsu pero local y sin créditos: una o varias personas a la vez, con la ropa de tu foto o la del video, consistente a través de los cortes.",
+    "modelos": "MiniMax H3 Ref2VA INT8 (20.97 GB) + encoder Qwen3-VL NVFP4 (15.69 GB) + Qwen3.8 27B que escribe el prompt (14.62 GB) + VAE de video/audio + LoRA Turbo de 8 pasos + LoRA Character Swap v1.5 + BiRefNet para recortar personas. Unos 60 GB de descarga en total, una sola vez.",
+    "nodos": "El pack ComfyUI-ModelJutsu: Characters (hasta 4 fotos, quita fondos), Prompt Maker (una frase simple a prompt completo), Swap (genera por pedazos con el sonido original) y Small Faces opcional para caras pequeñas. El workflow viene en example_workflows con la nota de modelos y enlaces.",
+    "nombre": "Model Jutsu: cambiar las personas de un video por tus fotos, por cortes",
+    "tipo": "workflow",
+    "url": "https://github.com/ModelChief/ComfyUI-ModelJutsu"
+  },
+  {
+    "agregado": "2026-12-29",
+    "autor": "ukr8b3g-cmyk",
+    "descripcion": "Versión 4.0.0 publicada el 28 de diciembre de 2026 de este pack para construir video MiniMax H3 por secciones (chunks) de unos 5 segundos: revisas una sección, guardas el Take que te gusta y continúas el movimiento y el audio desde ahí, sin rehacer lo anterior. La 4.0 protege los Takes guardados si falla la lectura del historial y añade soporte opcional del MiniMax H3 Accelerator. Trae 3 workflows: Standard (FL2VA oficial, 20 pasos, sin LoRA), Singularity + Pika (Ref2VA, 6 pasos) y Accelerator (Singularity + LightX2V, 8 pasos, dos referencias). Caveat: las uniones hay que mirarlas; el README avisa que los chunks tardíos pueden oscurecerse o perder detalle.",
+    "id": "h3-continuum-v4",
+    "logra": "Videos H3 más largos que un clip, sección por sección, quedándote con la mejor toma de cada pedazo y continuando desde ella con audio continuo, en vez de regenerar todo cuando una parte sale mal.",
+    "modelos": "MiniMax H3 según el workflow: FL2VA oficial en Standard, Singularity Ref2VA con LoRA Pika en el segundo y Singularity + LightX2V en Accelerator. El soporte Accelerator está verificado por el autor en una RTX 5060 Ti de 16 GB; no publica mínimo de VRAM general.",
+    "nodos": "El pack ComfyUI-H3-Continuum (sampler por chunks, referencias y finalize). El workflow Accelerator requiere además KJNodes y el propio Accelerator; Spectrum y Kitchen son rutas opcionales.",
+    "nombre": "H3 Continuum 4.0: video largo por pedazos de 5 s, con takes guardados",
+    "tipo": "workflow",
+    "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum"
   }
 ]
