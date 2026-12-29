@@ -59,7 +59,8 @@
     "relacionada_con": [
       "document-skills",
       "example-skills",
-      "google-skills"
+      "google-skills",
+      "claude-for-legal"
     ],
     "tipo": "skill",
     "url": "https://github.com/anthropics/skills"
@@ -263,7 +264,8 @@
     "instalacion": "/plugin install document-skills@anthropic-agent-skills",
     "nombre": "Document Skills",
     "relacionada_con": [
-      "anthropic-skills"
+      "anthropic-skills",
+      "claude-for-legal"
     ],
     "tipo": "plugin",
     "url": "https://github.com/anthropics/skills"
@@ -346,7 +348,8 @@
       "hexstrike-ai",
       "claude-red",
       "cve-mcp-server",
-      "claude-code-hooks"
+      "claude-code-hooks",
+      "trail-of-bits-skills"
     ],
     "tipo": "plugin",
     "url": "https://github.com/elementalsouls/Claude-BugHunter"
@@ -1300,7 +1303,8 @@
       "claude-red",
       "gkpacker-skills",
       "cve-mcp-server",
-      "claude-code-hooks"
+      "claude-code-hooks",
+      "trail-of-bits-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/cloudflare/security-audit-skill"
@@ -1569,7 +1573,8 @@
       "security-audit-skill",
       "rea",
       "openosint",
-      "hexstrike-ai"
+      "hexstrike-ai",
+      "trail-of-bits-skills"
     ],
     "tipo": "mcp",
     "url": "https://github.com/SREsAreHumanToo/ARTEX-CC"
@@ -1910,7 +1915,8 @@
     "nombre": "Context7",
     "relacionada_con": [
       "modern-web-guidance",
-      "pg-aiguide"
+      "pg-aiguide",
+      "microsoft-learn-mcp"
     ],
     "tipo": "mcp",
     "url": "https://github.com/upstash/context7"
@@ -3357,7 +3363,8 @@
     "relacionada_con": [
       "pixelfx",
       "opengame",
-      "claude-code-game-development"
+      "claude-code-game-development",
+      "nb3-pixel-craft"
     ],
     "tipo": "plugin",
     "url": "https://github.com/0x0funky/agent-sprite-forge"
@@ -3549,7 +3556,8 @@
     "ejemplo_uso": "Instala web-game-development y pide \"hazme un Pong jugable en el navegador con Phaser\".",
     "relacionada_con": [
       "opengame",
-      "agent-sprite-forge"
+      "agent-sprite-forge",
+      "nb3-pixel-craft"
     ],
     "agregado": "2026-12-26",
     "compatibilidad": {
@@ -3754,7 +3762,8 @@
       "claude-mem",
       "hindsight",
       "mirabase",
-      "claude-obsidian"
+      "claude-obsidian",
+      "cloudflare-skills"
     ],
     "agregado": "2026-12-28",
     "compatibilidad": {
@@ -3776,12 +3785,125 @@
     "ejemplo_uso": "\"Prepara esta app para desplegarla en Azure y dime qué servicio conviene y cuánto costaría\" o \"Busca recursos huérfanos en mi suscripción\".",
     "relacionada_con": [
       "google-skills",
-      "sf-skills"
+      "sf-skills",
+      "cloudflare-skills",
+      "microsoft-learn-mcp"
     ],
     "agregado": "2026-12-28",
     "compatibilidad": {
       "claude": "si",
       "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "trail-of-bits-skills",
+    "nombre": "Trail of Bits Skills",
+    "tipo": "plugin",
+    "autor": "trailofbits",
+    "url": "https://github.com/trailofbits/skills",
+    "estrellas": 9216,
+    "categoria": "seguridad",
+    "descripcion": "Marketplace oficial de Trail of Bits con decenas de plugins de auditoría de seguridad: revisión de código C/C++ y Rust, análisis estático con CodeQL/Semgrep, variantes de vulnerabilidades, cadena de suministro, contratos inteligentes, YARA y verificación de falsos positivos. Ojo: instala solo los plugins que necesites (varios corren código y herramientas externas), la licencia es CC-BY-SA-4.0 y parte del catálogo es muy especializado.",
+    "instalacion": "/plugin marketplace add trailofbits/skills  y luego  /plugin menu  para escoger e instalar plugins",
+    "ejemplo_uso": "\"Audita este repo en busca de defaults inseguros y verifica cada hallazgo antes de reportarlo\" o \"Crea una regla Semgrep para este patrón\".",
+    "relacionada_con": [
+      "claude-bughunter",
+      "security-audit-skill",
+      "artex-cc"
+    ],
+    "agregado": "2026-12-29",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "claude-for-legal",
+    "nombre": "Claude for Legal",
+    "tipo": "plugin",
+    "autor": "anthropics",
+    "url": "https://github.com/anthropics/claude-for-legal",
+    "estrellas": 10361,
+    "categoria": "productividad",
+    "descripcion": "Suite oficial de Anthropic con 13 plugins legales: comercial, privacidad, empleo, litigios, propiedad intelectual, gobierno de IA y producto, con agentes como revisor de contratos de proveedores, triaje de NDA, DSAR y revisión de lanzamiento. Útil como borrador para términos, privacidad y cumplimiento de una app. Ojo: todo es borrador para revisión de un abogado, no asesoría legal, y varios conectores MCP piden cuentas de servicios externos.",
+    "instalacion": "/plugin marketplace add anthropics/claude-for-legal  y luego instala el plugin del área que necesites, por ejemplo commercial-legal",
+    "ejemplo_uso": "\"Revisa este borrador de términos de suscripción y marca los riesgos de renovación automática\" o \"Haz el triaje de este NDA\".",
+    "relacionada_con": [
+      "document-skills",
+      "anthropic-skills"
+    ],
+    "agregado": "2026-12-29",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "cloudflare-skills",
+    "nombre": "Cloudflare Skills",
+    "tipo": "plugin",
+    "autor": "cloudflare",
+    "url": "https://github.com/cloudflare/skills",
+    "estrellas": 3816,
+    "categoria": "programacion",
+    "descripcion": "Plugin oficial de Cloudflare: skills para Workers, Agents SDK, Durable Objects, Wrangler/cf, Tunnel y Access, Turnstile, correo y rendimiento web, más el servidor MCP remoto principal de Cloudflare. Directo para sitios en Pages/Workers y acceso remoto sin abrir puertos. Ojo: el MCP da acceso a tu cuenta de Cloudflare, así que revisa qué token o sesión usa antes de pedir cambios.",
+    "instalacion": "/plugin marketplace add cloudflare/skills  y luego  /plugin install cloudflare@cloudflare",
+    "ejemplo_uso": "\"Revisa este Worker y dime si el wrangler.toml está bien para producción\" o \"Configura un Tunnel para este servicio local\".",
+    "relacionada_con": [
+      "second-brain-cloudflare",
+      "azure-skills"
+    ],
+    "agregado": "2026-12-29",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "microsoft-learn-mcp",
+    "nombre": "Microsoft Learn MCP",
+    "tipo": "mcp",
+    "autor": "MicrosoftDocs",
+    "url": "https://github.com/MicrosoftDocs/mcp",
+    "estrellas": 2073,
+    "categoria": "programacion",
+    "descripcion": "Servidor MCP oficial y gratuito de Microsoft Learn, sin llave ni login: busca en la documentación oficial, trae páginas completas y encuentra ejemplos de código de Azure, .NET y Windows, con 3 skills que enseñan cuándo usarlo. Ideal para estudiar la ruta MCP de Microsoft con fuentes al día. Ojo: es remoto y hospedado por Microsoft, así que tus consultas salen a learn.microsoft.com.",
+    "instalacion": "claude mcp add --transport http microsoft-learn https://learn.microsoft.com/api/mcp  (o el plugin: /plugin install microsoft-docs@claude-plugins-official)",
+    "ejemplo_uso": "\"Busca en Microsoft Learn cómo conectar un agente de Foundry a un servidor MCP y dame el ejemplo oficial\".",
+    "relacionada_con": [
+      "azure-skills",
+      "context7"
+    ],
+    "agregado": "2026-12-29",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    }
+  },
+  {
+    "id": "nb3-pixel-craft",
+    "nombre": "NB3 Pixel Craft",
+    "tipo": "skill",
+    "autor": "cayden970207",
+    "url": "https://github.com/cayden970207/nb3-pixel-craft",
+    "estrellas": 2111,
+    "categoria": "imagenes",
+    "descripcion": "Skill de pixel art para juegos 2D: personajes que caminan en 8 direcciones, mascotas, escenarios con mañana/tarde/noche, muebles y ropa intercambiable, con maniquíes CC0, extractor de rejilla sin pérdida y hojas de sprites listas para el motor. Ojo: las imágenes pintadas usan Nano Banana 3 y cuestan por imagen (centavos según el autor); los escenarios completos piden Blender 5.2 y parte del arte de las capturas no viene en el repo.",
+    "instalacion": "npx skills add cayden970207/nb3-pixel-craft",
+    "ejemplo_uso": "\"Usa nb3-pixel-character-craft: haz una barista con delantal verde que camine en 8 direcciones; dime el precio y prueba una dirección primero\".",
+    "relacionada_con": [
+      "agent-sprite-forge",
+      "claude-code-game-development"
+    ],
+    "agregado": "2026-12-29",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
       "hermes": "parcial"
     }
   }
