@@ -20,5 +20,56 @@
       "Extra: la revisión final"
     ],
     "agregado": "2026-12-29"
+  },
+  {
+    "id": "subida-archivos-grandes-s3",
+    "nombre": "Subida de archivos grandes a S3/R2 sin saturar tu servidor",
+    "autor": "Dev Sin Humo (@sinhumodev), mejorado con docs y skills",
+    "url": "https://www.instagram.com/reel/DhjZm-HA4Jk/",
+    "descripcion": "Prompt para implementar en tu app la subida de archivos de hasta 4 GB directo a S3 o Cloudflare R2: presigned URLs que vencen en 15 minutos, Content-Length firmado, multipart en partes de 16 MB con 4 en paralelo, reanudable tras cerrar la pestaña, lifecycle que borra partes huérfanas a los 7 días y cuarentena con magic bytes y escaneo antes de publicar. Mejorado con documentación de AWS/Cloudflare, el protocolo tus/Uppy y skills de tu Videoteca: cuota e idempotencia, checksum final, CORS con ETag expuesto, rate limit, observabilidad y pruebas de caída al 90%.",
+    "categoria": "Backend de apps",
+    "uso": "Pégalo en Claude Code dentro del repo de tu app y deja que primero revise tu stack. Sirve igual para la app de novelas si algún día sube portadas o audios grandes, cambiando el tamaño máximo.",
+    "pasos": [
+      "Presigned URLs: el archivo no pasa por tu servidor",
+      "Content-Length firmado: nadie sube 500 GB",
+      "Multipart: partes de 16 MB, se reintenta solo la que falla",
+      "Concurrencia limitada: 4 partes en paralelo",
+      "Reanudable: continúa donde quedó",
+      "Lifecycle rule: no pagas partes huérfanas",
+      "Cuarentena + magic bytes + escaneo: solo se publica lo limpio",
+      "Extra: cuota, idempotencia, checksum y pruebas de fallo"
+    ],
+    "prompt": "Implementa en mi app la subida de archivos grandes (hasta 4 GB) a object storage compatible con S3 (AWS S3 o Cloudflare R2), sin que los bytes pasen por mi servidor. Antes de escribir código, revisa mi stack actual y dime qué archivos vas a crear o tocar; no cambies la arquitectura sin mi OK.\n\nREQUISITOS\n1. Control, no bytes: mi backend solo autentica, autoriza y firma. El cliente sube directo al storage. Nunca expongas credenciales del storage en el cliente.\n2. Sesión de subida: endpoint para iniciar que valida usuario, cuota/plan, tamaño declarado, tipo permitido y nombre; crea la fila en base de datos con estado (iniciada/subiendo/completada/en cuarentena/rechazada/abortada), uploadId, key única por usuario (nunca uses el nombre original como key), tamaño, tipo y fecha de expiración. Idempotencia: reintentar el inicio no debe crear sesiones duplicadas.\n3. Archivos pequeños: una sola presigned URL (o presigned POST con content-length-range) de corta duración. Archivos grandes (desde ~100 MB): multipart upload.\n4. Multipart: partes de 16 MB (ajusta el tamaño para no pasar de 10,000 partes), una presigned URL por parte que vence en ~15 minutos, Content-Length firmado por parte para que nadie suba más de lo declarado, y el backend solo firma números de parte dentro del rango esperado.\n5. Cliente: sube 4 partes en paralelo como máximo, reintenta solo la parte que falla con backoff exponencial y jitter, muestra progreso real, permite pausar/cancelar y guarda la sesión localmente para reanudar tras cerrar la pestaña.\n6. Reanudable: al volver, el backend consulta qué partes ya llegaron (ListParts) y el cliente sube solo las que faltan. Si la sesión expiró, se aborta y se empieza una nueva.\n7. Cierre seguro: el backend completa el multipart solo si llegaron todas las partes con sus ETags; verifica tamaño final y checksum (SHA-256 o CRC) contra lo declarado antes de marcar el archivo como listo. Endpoint de abortar que limpia las partes.\n8. Limpieza y costo: lifecycle rule que aborta multipart incompletos a los 7 días, más un job que expira sesiones abandonadas en la base de datos.\n9. Seguridad: todo entra primero a un bucket/prefijo de cuarentena privado. Valida los magic bytes (no confíes en la extensión ni en el Content-Type), escanea antivirus/malware (GuardDuty Malware Protection en AWS o equivalente) y solo entonces mueve el archivo al bucket final. Descargas siempre con URL firmada de corta duración. CORS del bucket solo para mis orígenes, exponiendo el header ETag.\n10. Límites y abuso: rate limit por usuario en los endpoints de firma, cuota de almacenamiento por plan, tamaño máximo por tipo de archivo y registro de auditoría de cada sesión.\n11. Observabilidad: logs estructurados y métricas de subidas iniciadas/completadas/abortadas, bytes, fallos por parte y tiempo total; alertas si suben los abortos o el costo de partes huérfanas.\n12. Pruebas: simula caída de internet al 90%, cierre de pestaña, parte corrupta, URL vencida, archivo más grande de lo declarado y virus disfrazado; demuestra que se reanuda, se rechaza o se limpia según el caso.\n\nENTREGA\n- Diagrama breve del flujo, endpoints con request/response, esquema de la tabla de sesiones, configuración del bucket (CORS, lifecycle, cuarentena) y variables de entorno necesarias, sin valores reales.\n- Código por capas (rutas, servicio de storage, cliente) siguiendo las convenciones que ya usa mi proyecto.\n- Si mi stack no usa S3/R2, adapta el mismo patrón al storage que tenga (tus/Uppy si necesito protocolo reanudable estándar) y explica qué cambia.\n- Al final, una lista de verificación de seguridad y costo que yo pueda revisar antes de producción.",
+    "fuentes": [
+      {
+        "nombre": "Reel original — Dev Sin Humo",
+        "url": "https://www.instagram.com/reel/DhjZm-HA4Jk/"
+      },
+      {
+        "nombre": "Cloudflare R2: subir objetos y multipart",
+        "url": "https://developers.cloudflare.com/r2/objects/upload-objects"
+      },
+      {
+        "nombre": "tus/Uppy: subidas reanudables",
+        "url": "https://neon.com/docs/storage/uploads/uppy-tus"
+      },
+      {
+        "nombre": "Skill en tu Videoteca: Cloudflare Skills",
+        "url": "https://github.com/cloudflare/skills"
+      },
+      {
+        "nombre": "Skill en tu Videoteca: Security Audit Skill",
+        "url": "https://github.com/cloudflare/security-audit-skill"
+      },
+      {
+        "nombre": "Skill en tu Videoteca: Trail of Bits Skills",
+        "url": "https://github.com/trailofbits/skills"
+      },
+      {
+        "nombre": "MCP en tu Videoteca: Context7 (docs al día)",
+        "url": "https://github.com/upstash/context7"
+      }
+    ],
+    "agregado": "2026-12-30"
   }
 ]
