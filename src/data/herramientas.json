@@ -159,7 +159,8 @@
       "frontend-stack",
       "mengto-skills",
       "transitions-dev",
-      "open-design"
+      "open-design",
+      "cinematic-scroll"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
@@ -756,7 +757,8 @@
       "brag",
       "blender-anything",
       "cinetic",
-      "rea-video"
+      "rea-video",
+      "viral-hook-launch"
     ],
     "tipo": "skill",
     "url": "https://github.com/remotion-dev/skills",
@@ -2793,7 +2795,8 @@
       "remotion-skills",
       "ffmpeg-skill",
       "explainer-video",
-      "cinetic"
+      "cinetic",
+      "viral-hook-launch"
     ],
     "tipo": "skill",
     "url": "https://github.com/latent-spaces/brag",
@@ -3162,7 +3165,8 @@
       "scenario-agent-skills",
       "davinci-resolve-mcp",
       "opentv",
-      "popost"
+      "popost",
+      "cinematic-scroll"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/cinetic",
@@ -4424,7 +4428,8 @@
     "nombre": "Walk-In Skill",
     "relacionada_con": [
       "immersive-section",
-      "transitions-dev"
+      "transitions-dev",
+      "cinematic-scroll"
     ],
     "tipo": "plugin",
     "url": "https://github.com/Motionsites-AI/walk-in-skill",
@@ -4454,7 +4459,9 @@
       "pixelfx",
       "opengame",
       "claude-code-game-development",
-      "nb3-pixel-craft"
+      "nb3-pixel-craft",
+      "dotta-experiments",
+      "game-assets"
     ],
     "tipo": "plugin",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
@@ -4729,7 +4736,9 @@
     "relacionada_con": [
       "opengame",
       "agent-sprite-forge",
-      "nb3-pixel-craft"
+      "nb3-pixel-craft",
+      "game-assets",
+      "gamedev-skill"
     ],
     "agregado": "2026-12-26",
     "compatibilidad": {
@@ -5211,7 +5220,9 @@
     "ejemplo_uso": "\"Usa nb3-pixel-character-craft: haz una barista con delantal verde que camine en 8 direcciones; dime el precio y prueba una dirección primero\".",
     "relacionada_con": [
       "agent-sprite-forge",
-      "claude-code-game-development"
+      "claude-code-game-development",
+      "dotta-experiments",
+      "game-assets"
     ],
     "agregado": "2026-12-29",
     "compatibilidad": {
@@ -5227,6 +5238,166 @@
       "pago",
       "skill",
       "opencode"
+    ]
+  },
+  {
+    "id": "cinematic-scroll",
+    "nombre": "Cinematic Scroll Websites",
+    "tipo": "plugin",
+    "autor": "Motionsites-AI",
+    "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+    "estrellas": 555,
+    "categoria": "diseno",
+    "descripcion": "Plugin gratuito de MotionSites con 10 diseños de sitios cinematográficos que se reproducen al hacer scroll (y en reversa al subir): escoge el diseño más cercano a tu negocio, adapta historia, imágenes, colores y fuentes, y revisa en escritorio y móvil. Ojo: la película necesita una herramienta de imagen/video que el agente pueda usar o tus propios clips; sin eso construye escenas por código y te deja la lista de material por crear. Es la vitrina de un catálogo pago de 1,000+ prompts.",
+    "instalacion": "/plugin marketplace add Motionsites-AI/cinematic-scroll  y luego  /plugin install cinematic-scroll-websites@cinematic-scroll-websites-skill",
+    "ejemplo_uso": "\"Haz un sitio cinematográfico con scroll para mi cafetería\" o \"Muestra de qué está hecho este tenis mientras se hace scroll\".",
+    "relacionada_con": [
+      "walk-in-skill",
+      "taste-skill",
+      "cinetic"
+    ],
+    "agregado": "2026-12-30",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "diseno ui",
+      "animacion",
+      "video",
+      "landing page",
+      "scroll",
+      "plugin",
+      "gratis"
+    ]
+  },
+  {
+    "id": "viral-hook-launch",
+    "nombre": "Viral Hook Launch",
+    "tipo": "skill",
+    "autor": "atharvamhaske",
+    "url": "https://github.com/atharvamhaske/viral-hook-launch",
+    "estrellas": 434,
+    "categoria": "video",
+    "descripcion": "Skill que convierte el enlace de un sitio en un video de lanzamiento de 7 segundos (1920x1080, 60 fps): lee logo, color de marca, fuentes, titular y capturas del sitio y corta unas 30 escenas alrededor del logo con Remotion. Directo para anunciar una app. Ojo: sale sin sonido (hay que poner uno con derechos), el primer segundo destella rápido (avisar a personas sensibles), solo para productos propios y Remotion es gratis para individuos y empresas pequeñas.",
+    "instalacion": "npx skills add atharvamhaske/viral-hook-launch",
+    "ejemplo_uso": "\"Haz un video viral hook de lanzamiento para https://mi-app.com\" y revisa src/brand.json si leyó mal el logo o el color.",
+    "relacionada_con": [
+      "remotion-skills",
+      "brag"
+    ],
+    "agregado": "2026-12-30",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "video",
+      "edicion de video",
+      "marketing",
+      "animacion",
+      "lanzamiento",
+      "skill",
+      "opencode",
+      "gratis"
+    ]
+  },
+  {
+    "id": "dotta-experiments",
+    "nombre": "Dotta Experiments",
+    "tipo": "plugin",
+    "autor": "aimrdy",
+    "url": "https://github.com/aimrdy/dotta-experiments",
+    "estrellas": 441,
+    "categoria": "imagenes",
+    "descripcion": "Skill/plugin de estilo hi-bit: objetos 3D reales dibujados como pixel art nítido en el navegador con WebGPU y Three.js; trae tres piezas terminadas (katana, pistola que se desarma en 80 piezas y un F-35) para jugar y usar de base, y Claude revisa el modelo por todos lados y corrige lo que se ve mal. Ojo: pide Node 20.19+ y Chrome/Edge con WebGPU, probado en Windows; solo 3 commits, proyecto nuevo.",
+    "instalacion": "/plugin marketplace add aimrdy/dotta-experiments  y luego  /plugin install dotta-experiments@dotta-experiments",
+    "ejemplo_uso": "\"Hazme una espada de hielo como la katana\" o \"Un helicóptero pixel art que vuele como el jet\".",
+    "relacionada_con": [
+      "nb3-pixel-craft",
+      "agent-sprite-forge"
+    ],
+    "agregado": "2026-12-30",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "imagenes",
+      "3d",
+      "pixel art",
+      "juegos",
+      "animacion",
+      "plugin",
+      "gratis"
+    ]
+  },
+  {
+    "id": "game-assets",
+    "nombre": "Game Assets MCP",
+    "tipo": "mcp",
+    "autor": "Rare-Works",
+    "url": "https://github.com/Rare-Works/game-assets",
+    "estrellas": 83,
+    "categoria": "imagenes",
+    "descripcion": "Servidor MCP (también plugin) que busca arte gratis para juegos —modelos 3D, sprites, tilesets, texturas, iconos, sonidos y música CC0, y CC-BY escribiéndote los créditos—, lo muestra, verifica la licencia de cada archivo y lo coloca en el proyecto o directo en la escena abierta de Unity, Godot, Unreal o Blender. Ojo: pide uv y Python 3.12+, descarga archivos de fuentes en línea (Poly Haven, Kenney, Sketchfab y más; Poly Pizza y Sketchfab piden tu propia llave gratis) y es proyecto nuevo con pocas estrellas, aunque muy activo.",
+    "instalacion": "claude mcp add game-assets -- uvx game-assets@latest  (o el plugin: /plugin marketplace add Rare-Works/game-assets y /plugin install game-assets@rare-works)",
+    "ejemplo_uso": "\"Busca un tileset y props low-poly para este juego, sin nada realista, y dime la licencia de cada uno antes de colocarlo\".",
+    "relacionada_con": [
+      "claude-code-game-development",
+      "agent-sprite-forge",
+      "nb3-pixel-craft",
+      "gamedev-skill"
+    ],
+    "agregado": "2026-12-30",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    },
+    "tags": [
+      "juegos",
+      "3d",
+      "imagenes",
+      "audio",
+      "mcp",
+      "gratis",
+      "opencode",
+      "hermes"
+    ]
+  },
+  {
+    "id": "gamedev-skill",
+    "nombre": "Gamedev (Serion89)",
+    "tipo": "skill",
+    "autor": "Serion89",
+    "url": "https://github.com/Serion89/gamedev",
+    "estrellas": 254,
+    "categoria": "programacion",
+    "descripcion": "Skill para mejorar cómo se ve, se mueve, suena y corre un juego: Claude corre el juego, toma fotos desde cámaras fijas, nombra lo que se ve mal, cambia una cosa a la vez y muestra antes/después con tiempos de cuadro y conteo de triángulos, con niveles gráficos y pase de optimización. Escrita para Unity, Godot, Unreal y motores propios; probada en Godot y Unity. Ojo: el autor es claro en que mejora, no llega a lo mejor posible; Claude no oye ni siente, así que sonido y controles los juzga una persona.",
+    "instalacion": "Copia la carpeta skills/gamedev a ~/.claude/skills/",
+    "ejemplo_uso": "\"Mi bosque se ve barato, arréglalo\" o \"Gráficos altos pero a 60 fps\" en tu proyecto de Godot o Unity.",
+    "relacionada_con": [
+      "claude-code-game-development",
+      "game-assets"
+    ],
+    "agregado": "2026-12-30",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "juegos",
+      "programacion",
+      "3d",
+      "animacion",
+      "skill",
+      "opencode",
+      "gratis"
     ]
   }
 ]
