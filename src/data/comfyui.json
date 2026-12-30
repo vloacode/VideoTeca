@@ -574,5 +574,65 @@
     "nombre": "H3 Continuum 4.0: video largo por pedazos de 5 s, con takes guardados",
     "tipo": "workflow",
     "url": "https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum"
+  },
+  {
+    "agregado": "2026-12-30",
+    "autor": "Alissonerdx / Learn AI Labs",
+    "descripcion": "Le das un video corto de una persona actuando y una foto de tu personaje, y el personaje repite la misma actuación: boca, ojos, sonrisas y movimientos de cabeza. Google GNM convierte la cara del video en una cabeza 3D azul que sirve de guía y MiniMax H3 genera el video nuevo siguiendo esa guía; la voz sale del audio del video de actuación. El JSON se descarga gratis de la página (155 KB, con los ajustes del tutorial en video) y el workflow original está en Hugging Face (Alissonerdx/Minimax-H3-ComfyUI). Caveats: es nuevo (diciembre 2026) y a veces el resultado no es perfecto; copia solo la cara, el cuerpo y la ropa salen de tu foto y el prompt; caras de caricatura pueden salir raras. La licencia regional de MiniMax H3 excluye EE. UU., UE, Reino Unido y Corea del Sur: revisar antes de uso comercial.",
+    "id": "face-motion-h3-alissonerdx",
+    "logra": "Que un personaje de una foto actúe igual que la persona de un video de referencia, con sus expresiones y su voz, sin grabar al personaje: útil para lip-sync expresivo y doblaje visual de clips cortos (5–10 s).",
+    "modelos": "MiniMax H3 Ref2VA INT8 (minimax_h3_ref2va_pruned_int8_convrot, ~21 GB), text encoder Qwen3-VL 32B INT8, VAEs de video y audio de H3, LoRA Pika H3 Flex Ref2VA (~2 GB), LoRA Face Motion v1.0 (44 MB) y BiRefNet v2 para quitar fondo; Google GNM y SAM 3.1 se descargan solos en la primera corrida. La página pide unos 24 GB de VRAM y 64 GB de RAM, así que cabe en tu GPU de 32 GB.",
+    "nodos": "ComfyUI-MFM (Mesh Face Motion, de alisson-anjos; no está claro que esté en el Manager, la página da el git clone), KJNodes y VideoHelperSuite. ComfyUI actualizado a la última versión.",
+    "nombre": "Face Motion: copiar la actuación de un video a tu personaje",
+    "tipo": "workflow",
+    "url": "https://learn.gitsolu.com/tutorials/face-motion/"
+  },
+  {
+    "agregado": "2026-12-30",
+    "autor": "RunComfy / equipo Ming Image",
+    "descripcion": "Publicado el 28 de diciembre de 2026 en RunComfy. Toma un póster o diseño ya aplanado (un solo JPEG) y lo separa en 4 capas transparentes con nombre —titular, producto, pie y fondo— describiéndolas en orden en el prompt; guarda un PSD por capas para abrir en Photoshop más los PNG individuales. El texto original queda como arte rasterizado: para tipografía exacta conviene reescribir el titular con la fuente original. Cada modelo y el código tienen sus propias licencias.",
+    "id": "ming-image-design-layer-psd",
+    "logra": "Editar un diseño que solo tienes como imagen plana: mover el producto, cambiar el titular o reutilizar el fondo sin rehacer el póster desde cero.",
+    "modelos": "Ming Image 0.2 Design Layer INT8 (ming_image_0.2_design_layer_int8_convrot), encoder Ling Mini 2.0 INT8 y VAE de Ming Image en BF16. La página no declara VRAM mínima; son archivos INT8 pensados para correr local. Sampler euler, 12 pasos, CFG 2.",
+    "nodos": "Ninguno custom: todos los nodos vienen en ComfyUI (TextEncodeMingImageEdit, Ming Layer Decode and Save PSD, etc.).",
+    "nombre": "Ming Image 0.2 Design Layer: separar un póster en capas PSD",
+    "tipo": "workflow",
+    "url": "https://www.runcomfy.com/comfyui-workflows/ming-image-0-2-design-layer-psd-comfyui"
+  },
+  {
+    "agregado": "2026-12-30",
+    "autor": "Hearmeman24",
+    "descripcion": "Repo creado el 29 de diciembre de 2026. Guarda las fotos de un personaje una sola vez como un archivo RefMod ya codificado (completo o comprimido, sin entrenar nada: no es un LoRA) y después lo eliges por nombre en cualquier clip de MAGI-2, hasta 8 personajes por clip escribiendo <zara> e <iris> en el prompt, cada uno con su fuerza de 0 a 1. Trae 2 workflows de ejemplo (crear el RefMod y generar con prompt). Caveats fuertes: muy experimental, con bugs y cambios que pueden romper archivos guardados; solo referencias de imagen (video/sonido va por el nodo References del pack); los RefMod de MiniMax H3 no cargan aquí; los archivos contienen las fotos, compartir con cuidado. Código MIT, pero MAGI-2 y Magi2-ComfyUI-HmAI son solo para uso no comercial.",
+    "id": "magi2-refmods",
+    "logra": "Consistencia de personaje en MAGI-2 sin volver a adjuntar ni recodificar las mismas fotos en cada workflow y cada clip: el mismo personaje, con los mismos ajustes, en toda una serie.",
+    "modelos": "MAGI-2 a través de Magi2-ComfyUI-HmAI (pesos INT4 con streaming de expertos desde RAM; los autores reportan 1.8–2.3x más rápido que el mejor código anterior, medido en RTX PRO 6000). No declara VRAM mínima; como referencia, el wrapper MAGI-2 ya agregado pide ~290 GB de disco y minutos por clip de 5 s.",
+    "nodos": "Este pack (5 nodos: crear, cargar, aplicar e inspeccionar RefMods) sobre Magi2-ComfyUI-HmAI, que hay que instalar primero con sus modelos.",
+    "nombre": "MAGI-2 RefMods: guardar un personaje y reusarlo en cada clip",
+    "tipo": "workflow",
+    "url": "https://github.com/Hearmeman24/MAGI-2-RefMods"
+  },
+  {
+    "agregado": "2026-12-30",
+    "autor": "alisson-anjos",
+    "descripcion": "Dos nodos que aceleran MiniMax H3 sin entrenar ni modelo extra: Token Hourglass fusiona tokens en los bloques del medio (las caras pequeñas se detectan y quedan a resolución completa) y Grow Sampler empieza el muestreo en pequeño y agranda una vez hasta el tamaño final. En las pruebas del autor (RTX 5090, 2048x1152, 124 frames, 6 pasos) el muestreo baja de 151 s a 82 s con Hourglass solo (1.85x) y a 75 s combinado con Grow; no acelera codificación de texto, carga ni decodificación VAE. Trae 2 workflows de ejemplo listos para arrastrar. Caveats: experimental, es un intercambio y no una ganancia gratis — el detalle fino sale más suave que H3 nativo a ese tamaño y sufre con caras muy pequeñas (~30 px), movimiento rápido y texto pequeño; ancho y alto deben ser múltiplos de 64. Licencia GPL-3.0; la licencia regional de MiniMax H3 excluye EE. UU., UE, Reino Unido y Corea del Sur.",
+    "id": "h3-hourglass-grow",
+    "logra": "Generar clips H3 a 2048x1152 en casi la mitad del tiempo de muestreo, protegiendo las caras, para iterar más tomas en la misma sesión.",
+    "modelos": "MiniMax H3 Ref2VA INT8 (minimax_h3_ref2va_pruned_int8_convrot), text encoder Qwen3-VL 32B NVFP4 AWQ, VAEs de video y audio de H3 y LoRA turbo Pika H3 Flex, todo de Comfy-Org/MiniMax-H3. Probado por el autor en RTX 5090 (32 GB, como tu GPU) con ComfyUI 0.49.0; no publica VRAM mínima.",
+    "nodos": "Solo este pack (Token Hourglass y Grow Sampler), sin nada más que instalar. Va después de los LoRAs y justo antes del guider; si usas Block Sparse Attention, ese va antes del Hourglass.",
+    "nombre": "H3 Hourglass + Grow: MiniMax H3 a 2K casi el doble de rápido",
+    "tipo": "workflow",
+    "url": "https://github.com/alisson-anjos/ComfyUI-H3-Hourglass"
+  },
+  {
+    "agregado": "2026-12-30",
+    "autor": "Pixaroma (Civitai)",
+    "descripcion": "Publicado el 27 de diciembre de 2026 en Civitai (v3.0, descarga gratis en ZIP con versión en inglés y ruso). Un solo workflow con 5 modos por interruptor: imagen nueva con hasta 2 referencias y cajas de layout para ubicar texto y objetos, edición con Snapback (restaura las zonas no tocadas para que editar varias veces no degrade la imagen), edición rápida de una pasada, inpainting por cajas rectangulares (titulares y logos nítidos sin regenerar el resto) y outpaint para extender el lienzo a cualquier proporción. Los enlaces de descarga de modelos vienen en una nota dentro del workflow.",
+    "id": "ideogram46-pixaroma-allinone",
+    "logra": "Todo el ciclo de imagen con texto en un grafo: crear con layout controlado, corregir titulares y logos por cajas, editar sin perder calidad y extender encuadres, sin cambiar de workflow.",
+    "modelos": "Ideogram 4.6 Dev (12 pasos, CFG 1) con soporte INT8 ConvRot optimizado para GPUs de 16–24 GB de VRAM, más el LoRA de outpaint de Ideogram 4.6 para el modo de extender. Cabe en tu GPU de 32 GB.",
+    "nodos": "ComfyUI-Pixaroma y ComfyUI_FearnworksNodes (ambos por ComfyUI Manager). Requiere ComfyUI con comfy-core 0.48.0–0.49.0 o más nuevo.",
+    "nombre": "Ideogram 4.6 Pixaroma: generar, editar, inpaint y outpaint en un grafo",
+    "tipo": "workflow",
+    "url": "https://civitai.com/models/3096295/ideogram-46-pixaroma-edition-all-in-one-generate-edit-snapback-inpaint-bbox-outpaint"
   }
 ]
