@@ -143,8 +143,12 @@ const tipoComfyui = (tipo) => (tipo === 'mcp' ? 'MCP' : tipo === 'sitio' ? 'Siti
 
 // Prompts guardados por Wil, filtrados por la misma búsqueda.
 const promptsFiltrados = computed(() =>
-  prompts.filter((p) => coincide([p.nombre, p.autor, p.descripcion, p.categoria, p.uso, ...(p.pasos || [])])),
+  prompts.filter((p) => coincide([p.nombre, p.autor, p.descripcion, p.categoria, p.uso, p.prompt, ...(p.pasos || [])])),
 )
+const promptCopiado = ref('')
+async function copiarPrompt(p) {
+  try { await navigator.clipboard.writeText(p.prompt); promptCopiado.value = p.id } catch { promptCopiado.value = '' }
+}
 const enlaceComfyui = (tipo) => (tipo === 'workflow' ? 'Ver el workflow' : 'Ir al sitio')
 
 const publicados = computed(() => videos.filter((v) => v.estado === 'publicado').length)
@@ -526,7 +530,13 @@ function setPlataforma(nombre) {
                 <li v-for="paso in p.pasos" :key="paso">{{ paso }}</li>
               </ol>
               <p class="vt-tool-ejemplo"><b>Cómo usarlo:</b> {{ p.uso }}</p>
-              <a class="vt-btn vt-btn-line vt-tool-link" :href="p.url" target="_blank" rel="noopener">Ver los prompts <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
+              <details v-if="p.prompt" class="vt-prompt-texto">
+                <summary>Ver el prompt para copiar</summary>
+                <button type="button" class="vt-tag-chip" @click="copiarPrompt(p)">{{ promptCopiado === p.id ? 'Copiado' : 'Copiar prompt' }}</button>
+                <pre>{{ p.prompt }}</pre>
+              </details>
+              <p v-if="p.fuentes?.length" class="vt-tool-meta">Fuentes: <span v-for="(f, i) in p.fuentes" :key="f.url"><a :href="f.url" target="_blank" rel="noopener">{{ f.nombre }}</a><span v-if="i < p.fuentes.length - 1"> · </span></span></p>
+              <a class="vt-btn vt-btn-line vt-tool-link" :href="p.url" target="_blank" rel="noopener">Ver la fuente <i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
             </article>
           </div>
         </div>
