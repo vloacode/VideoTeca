@@ -5399,5 +5399,63 @@
       "opencode",
       "gratis"
     ]
+  },
+  {
+    "id": "open-ui",
+    "nombre": "Open UI",
+    "tipo": "skill",
+    "autor": "21ar",
+    "url": "https://github.com/21ar/open-ui",
+    "descripcion": "Biblioteca de mas de 2,400 interacciones UI grabadas de 500+ apps (Spotify, Duolingo, ChatGPT, Instagram) con guia DESIGN.md por interaccion: gesto, patron, efecto y chequeos de implementacion. Se usa pegando el prompt del README en Claude Code; no es un skill instalable en si, es la referencia que el agente estudia. Ojo: las grabaciones son de las apps originales, adapta el patron, no copies assets ni marca.",
+    "estrellas": 6825,
+    "relacionada_con": [
+      "open-ui-mcp"
+    ],
+    "instalacion": "Sin instalacion: pega en Claude Code el prompt 'Try it with your AI agent' del README",
+    "ejemplo_uso": "Usa 21ar/open-ui: busca como Duolingo celebra una respuesta correcta y adapta ese mecanismo a terminar un capitulo en mi app de novelas.",
+    "agregado": "2026-12-31",
+    "categoria": "diseno",
+    "tags": [
+      "diseno ui",
+      "animacion",
+      "interacciones",
+      "referencias",
+      "apps",
+      "skill"
+    ],
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
+  },
+  {
+    "id": "open-ui-mcp",
+    "nombre": "Open UI MCP (no oficial)",
+    "tipo": "plugin",
+    "autor": "khodossss",
+    "url": "https://github.com/khodossss/open-ui-mcp",
+    "descripcion": "Plugin no oficial que instala el servidor MCP y el skill open-ui juntos: el agente busca en la biblioteca Open UI, lee las guias DESIGN.md y adapta el patron a tus componentes y tokens. Requiere Node 20+. No afiliado a Open UI ni a las apps de la biblioteca.",
+    "estrellas": 0,
+    "relacionada_con": [
+      "open-ui"
+    ],
+    "instalacion": "claude plugin marketplace add khodossss/open-ui-mcp && claude plugin install open-ui@open-ui",
+    "ejemplo_uso": "Busca en Open UI una celebracion tipo Duolingo y adaptala a mi pantalla de fin de capitulo.",
+    "agregado": "2026-12-31",
+    "categoria": "diseno",
+    "tags": [
+      "diseno ui",
+      "animacion",
+      "interacciones",
+      "mcp",
+      "plugin",
+      "referencias"
+    ],
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    }
   }
 ]
