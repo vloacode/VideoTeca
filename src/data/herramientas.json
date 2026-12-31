@@ -36,7 +36,8 @@
       "project-blueprint",
       "jeffallan-claude-skills",
       "pdd-kit",
-      "claude-code-workflows"
+      "claude-code-workflows",
+      "elemental-agent-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers",
@@ -198,7 +199,8 @@
       "claude-obsidian",
       "mirabase",
       "context-attachment-manager",
-      "second-brain-cloudflare"
+      "second-brain-cloudflare",
+      "cpersona"
     ],
     "tipo": "plugin",
     "url": "https://github.com/thedotmack/claude-mem",
@@ -287,7 +289,8 @@
       "reverse-api-engineer",
       "deskdive",
       "obscura",
-      "blood-browser"
+      "blood-browser",
+      "phone-cli"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp",
@@ -1486,7 +1489,8 @@
       "claude-bughunter",
       "security-audit-skill",
       "artex-cc",
-      "claude-code-hooks"
+      "claude-code-hooks",
+      "skillblock"
     ],
     "tipo": "mcp",
     "url": "https://github.com/NVIDIA/SkillSpector",
@@ -1659,7 +1663,8 @@
       "gkpacker-skills",
       "cve-mcp-server",
       "claude-code-hooks",
-      "trail-of-bits-skills"
+      "trail-of-bits-skills",
+      "skillblock"
     ],
     "tipo": "skill",
     "url": "https://github.com/cloudflare/security-audit-skill",
@@ -2590,7 +2595,8 @@
     "relacionada_con": [
       "playwright-mcp",
       "chrome-devtools-mcp",
-      "deskdive"
+      "deskdive",
+      "phone-cli"
     ],
     "tipo": "mcp",
     "url": "https://github.com/mobile-next/mobile-mcp",
@@ -3130,7 +3136,8 @@
       "remotion-skills",
       "explainer-video",
       "sculta",
-      "baku"
+      "baku",
+      "outprinted"
     ],
     "tipo": "plugin",
     "url": "https://github.com/TiElixir/blender-anything",
@@ -4106,7 +4113,8 @@
     "instalacion": "npx skills add https://github.com/avdlee/swiftui-agent-skill --skill swiftui-expert-skill",
     "nombre": "SwiftUI Expert",
     "relacionada_con": [
-      "apple-design"
+      "apple-design",
+      "phone-cli"
     ],
     "tipo": "skill",
     "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
@@ -4137,7 +4145,8 @@
     "nombre": "Sculta",
     "relacionada_con": [
       "baku",
-      "blender-anything"
+      "blender-anything",
+      "outprinted"
     ],
     "tipo": "mcp",
     "url": "https://github.com/wrong-nebula/sculta",
@@ -4268,7 +4277,8 @@
       "context-mode",
       "notebooklm-py",
       "context-attachment-manager",
-      "second-brain-cloudflare"
+      "second-brain-cloudflare",
+      "cpersona"
     ],
     "tipo": "mcp",
     "url": "https://github.com/mirabase/mirabase",
@@ -4998,7 +5008,8 @@
     "relacionada_con": [
       "superpowers",
       "compound-engineering",
-      "planning-with-files"
+      "planning-with-files",
+      "elemental-agent-skills"
     ],
     "agregado": "2026-12-28",
     "compatibilidad": {
@@ -5031,7 +5042,8 @@
       "hindsight",
       "mirabase",
       "claude-obsidian",
-      "cloudflare-skills"
+      "cloudflare-skills",
+      "cpersona"
     ],
     "agregado": "2026-12-28",
     "compatibilidad": {
@@ -5098,7 +5110,8 @@
     "relacionada_con": [
       "claude-bughunter",
       "security-audit-skill",
-      "artex-cc"
+      "artex-cc",
+      "skillblock"
     ],
     "agregado": "2026-12-29",
     "compatibilidad": {
@@ -5457,5 +5470,165 @@
       "opencode": "parcial",
       "hermes": "parcial"
     }
+  },
+  {
+    "id": "elemental-agent-skills",
+    "nombre": "Elemental Agent Skills",
+    "tipo": "plugin",
+    "autor": "frankchu91",
+    "url": "https://github.com/frankchu91/elemental-agent-skills",
+    "estrellas": 288,
+    "categoria": "productividad",
+    "descripcion": "Plugin nuevo (29 dic) con solo 3 skills en un ciclo cerrado: principios de diseño que deciden cuando hay conflicto (PRINCIPLES.md), metas medibles con línea base y guardarraíl (GOALS.md) e investigación empírica que prueba cada pedido nuevo con la prueba más barata y deja veredicto escrito (adoptar/adaptar/rechazar/preguntar). Trae un verificador en Python sin dependencias. Ojo: proyecto de 2 días; su evaluación es propia, en un solo proyecto de prueba, y los principios/metas los apruebas tú.",
+    "instalacion": "/plugin marketplace add frankchu91/elemental-agent-skills  y luego  /plugin install elemental@elemental-agent-skills",
+    "ejemplo_uso": "En tu proyecto: /elemental:design-principles para redactar los principios, /elemental:project-goals para las metas, y luego pide un cambio y deja que /elemental:empirical-research lo juzgue.",
+    "relacionada_con": [
+      "superpowers",
+      "claude-code-workflows"
+    ],
+    "agregado": "2026-12-31",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "productividad",
+      "planificacion",
+      "metas",
+      "investigacion",
+      "plugin",
+      "gratis"
+    ]
+  },
+  {
+    "id": "skillblock",
+    "nombre": "SkillBlock",
+    "tipo": "skill",
+    "autor": "chen9965",
+    "url": "https://github.com/chen9965/skillblock",
+    "estrellas": 256,
+    "categoria": "seguridad",
+    "descripcion": "Skill que usa tu propio agente para rastrear anuncios ocultos, recomendaciones forzadas y enlaces de referido dentro de skills de terceros, con evidencia de archivo y línea: revisa primero sin cambiar nada y solo limpia si se lo pides, sin llave API extra. Útil antes de instalar una skill nueva. Ojo: solo 4 commits; es revisión a pedido (no intercepta respuestas) y los archivos revisados entran al contexto del agente.",
+    "instalacion": "npx skills add chen9965/skillblock --skill skillblock",
+    "ejemplo_uso": "\"Usa SkillBlock para revisar esta skill antes de instalarla. Muestra archivo, línea e impacto de cada promoción forzada; no la corras ni cambies archivos\".",
+    "relacionada_con": [
+      "trail-of-bits-skills",
+      "security-audit-skill",
+      "skillspector"
+    ],
+    "agregado": "2026-12-31",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "seguridad",
+      "auditoria",
+      "skills",
+      "publicidad",
+      "skill",
+      "opencode",
+      "gratis"
+    ]
+  },
+  {
+    "id": "outprinted",
+    "nombre": "outprinted",
+    "tipo": "mcp",
+    "autor": "outprinted",
+    "url": "https://github.com/outprinted/outprinted",
+    "estrellas": 87,
+    "categoria": "diseno",
+    "descripcion": "Servidor MCP (también plugin) local y abierto para diseñar piezas CAD paramétricas que encajan y dejarlas listas para imprimir en 3D: el agente escribe Python editable (build123d), con deslizadores de medidas, chequeos de impresión y corte con OrcaSlicer en tu computadora. Ojo: creado el 23 dic; la instalación descarga la app una vez (250 a 450 MB, Node 22.18+), el Python del agente corre como tú, sin sandbox, el conteo de uso viene encendido por defecto y la licencia es AGPL-3.0.",
+    "instalacion": "npx outprinted install  (Node 22.18+; conecta Claude Code, Codex, Cursor, Antigravity y opencode)",
+    "ejemplo_uso": "\"Haz un soporte de audífonos que encaje en el borde de mi escritorio de 27.8 mm\" y ajusta las medidas con los deslizadores antes de imprimir.",
+    "relacionada_con": [
+      "sculta",
+      "blender-anything"
+    ],
+    "agregado": "2026-12-31",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    },
+    "tags": [
+      "3d",
+      "cad",
+      "impresion 3d",
+      "diseno",
+      "local",
+      "mcp",
+      "opencode",
+      "hermes"
+    ]
+  },
+  {
+    "id": "cpersona",
+    "nombre": "CPersona",
+    "tipo": "mcp",
+    "autor": "Cloto-dev",
+    "url": "https://github.com/Cloto-dev/CPersona",
+    "estrellas": 167,
+    "categoria": "memoria",
+    "descripcion": "Servidor MCP de memoria local para agentes: todo vive en un solo archivo SQLite tuyo, sin cuenta ni nube, y nunca llama un modelo generativo para guardar o recordar; al responder cita los registros guardados detrás de cada dato, con búsqueda vectorial + texto completo. Ojo: para la búsqueda vectorial recomienda un servidor de embeddings local aparte; el plugin trae hooks que recuerdan guardar/recuperar, y sus benchmarks son corrida propia del proyecto.",
+    "instalacion": "/plugin install cpersona --marketplace Cloto-dev/cpersona  y luego di \"Set up CPersona\" (Claude Code 2.1.275+)",
+    "ejemplo_uso": "En una sesión: \"Guarda que decidimos usar R2 para las subidas y por qué\"; en otra sesión nueva: \"¿Qué decidimos sobre las subidas? Cita el registro\".",
+    "relacionada_con": [
+      "claude-mem",
+      "second-brain-cloudflare",
+      "mirabase"
+    ],
+    "agregado": "2026-12-31",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    },
+    "tags": [
+      "memoria",
+      "local",
+      "sqlite",
+      "contexto",
+      "mcp",
+      "opencode",
+      "hermes",
+      "gratis"
+    ]
+  },
+  {
+    "id": "phone-cli",
+    "nombre": "phone-cli",
+    "tipo": "mcp",
+    "autor": "lusor-ai",
+    "url": "https://github.com/lusor-ai/phone-cli",
+    "estrellas": 436,
+    "categoria": "programacion",
+    "descripcion": "CLI + servidor MCP para que el agente controle teléfonos reales: iPhone con iOS 27+ sin Xcode (USB, Wi-Fi o Tailscale) y Android por adb, además de emuladores/simuladores; en local es gratis, sin cuenta, sin llave de modelo y sin telemetría. Directo para probar tus apps en el teléfono. Ojo: creado el 25 dic, proyecto muy nuevo y cambiante; el camino sin Xcode pide iOS 27+, en Windows/Linux arm64 hay que compilar con Rust, y le das control de un teléfono real: úsalo con cuidado.",
+    "instalacion": "npm install -g phone-cli  y luego  phone doctor  y  phone devices  (el MCP se registra con phone mcp add)",
+    "ejemplo_uso": "\"Conecta mi iPhone, abre la app, toma una captura y dime si el botón de entrar se ve cortado\".",
+    "relacionada_con": [
+      "mobile-mcp",
+      "playwright-mcp",
+      "swiftui-expert"
+    ],
+    "agregado": "2026-12-31",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    },
+    "tags": [
+      "programacion",
+      "movil",
+      "iphone",
+      "android",
+      "pruebas",
+      "mcp",
+      "opencode",
+      "hermes"
+    ]
   }
 ]
