@@ -634,5 +634,53 @@
     "nombre": "Ideogram 4.6 Pixaroma: generar, editar, inpaint y outpaint en un grafo",
     "tipo": "workflow",
     "url": "https://civitai.com/models/3096295/ideogram-46-pixaroma-edition-all-in-one-generate-edit-snapback-inpaint-bbox-outpaint"
+  },
+  {
+    "agregado": "2026-12-31",
+    "autor": "Geekatplay Studio (Vladimir Chopine)",
+    "descripcion": "Suite gratis y open source (GPL-3.0) presentada en YouTube el 27-28 de diciembre de 2026 (tutorial: https://www.youtube.com/watch?v=p86Knurcxks); en corridas anteriores quedó fuera porque la URL de GitHub salía truncada en la descripción y hoy se verificó el repo. Trae 40 nodos propios, 37 workflows, un catálogo en Templates filtrable por VRAM/modelo, un editor de timeline multi-toma (primer/último frame, transiciones, música por pistas con beat markers, caché por toma) y nodos editoriales sin AI (recortar, revertir, loop, speed ramps, picture-in-picture, crossfades, texto animado, exportar MP4/MOV/WebM/GIF). Caveats: solo algunos modos fueron render-probados por el autor (LTX-2.5, MiniMax H3, Wan 2.2, Kandinsky 5 Lite, entre otros); LTX-2.5 es gated en Hugging Face (aceptar licencia); el media de ejemplo no es para uso comercial y cada modelo tiene su licencia.",
+    "id": "geekatplay-video-editor-suite",
+    "logra": "Editar y producir video AI local en un solo sitio: timeline multi-toma con primer/último frame, lip-sync (add-on), actor swap, motion transfer, videos musicales al beat y acabado editorial sin modelo, eligiendo el workflow según tu VRAM.",
+    "modelos": "MiniMax H3, LTX-2.5/2.3, Wan 2.2/2.1, HunyuanVideo, CogVideoX, Mochi, Cosmos Predict2, Kandinsky 5 y SVD según el workflow; los de AI piden de 6 a 24 GB de VRAM (hay workflows de 6-8 GB y un H3 de 8 GB), así que cabe en tu GPU de 32 GB. Cada workflow trae una nota con los modelos que necesita; algunos modelos no los baja el instalador y hay que ponerlos a mano.",
+    "nodos": "El propio pack Geekatplay (40 nodos GAP/Geekatplay) dentro de custom_nodes; ComfyUI-KJNodes solo para 9 de los 37 workflows (los otros 28 no lo necesitan). Probado con ComfyUI 0.49.0 y 0.50.0. Lip-sync es un add-on aparte (ComfyUI-LipSync-GAP + LatentSync 1.6).",
+    "nombre": "Geekatplay Video Editor Suite: 37 workflows de edición de video en ComfyUI",
+    "tipo": "workflow",
+    "url": "https://github.com/GeekatplayStudio/video-editor-suite"
+  },
+  {
+    "agregado": "2026-12-31",
+    "autor": "Altruistic_Tax1317 (adaptado por RunComfy)",
+    "descripcion": "Publicado el 29 de diciembre de 2026 en RunComfy/ComfyWorkflows, adaptando el grafo de Altruistic_Tax1317 (con discusión en Reddit y video en YouTube enlazados en la ficha). Con una foto de escena y una referencia de personaje reemplaza cara, pelo y ropa en una sola imagen, sin entrenar un LoRA por persona. SAM 3.1 selecciona al sujeto, DWPose guía las extremidades y Qwen describe la expresión. Caveats de la ficha: iguala el encuadre de ambas fotos (una referencia de cuerpo entero puede convertir un selfie recortado en toma completa) y revisa manos, objetos y bordes del fondo.",
+    "id": "ideogram46-character-swap-runcomfy",
+    "logra": "Probar casting o vestuario distinto en la misma toma fija: misma pose, encuadre y expresión, otra persona con su cara y su outfit, sin LoRA.",
+    "modelos": "Ideogram 4.6 Dev INT8 (ideogram_4.6_int8_convrot) + LoRA Magic Prompt, SAM 3.1, DWPose (yolox_l + dw-ll_ucoco_384), Qwen 3.5 9B, Qwen3-VL 8B INT8 y FLUX.2 VAE. La ficha no declara VRAM mínima; es la misma familia INT8 del Ideogram 4.6 Pixaroma ya guardado (16-24 GB), así que debería caber en tu GPU de 32 GB, sin confirmar por la ficha.",
+    "nodos": "KJNodes, ComfyUI ControlNet Auxiliary Preprocessors, ComfyUI Essentials y rgthree; el resto son nodos nativos de ComfyUI. Sampler euler, 12 pasos.",
+    "nombre": "Ideogram 4.6 Character Swap: cambiar la persona de una foto manteniendo pose y escena",
+    "tipo": "workflow",
+    "url": "https://www.runcomfy.com/comfyui-workflows/ideogram-4-6-character-swap-comfyui-workflow"
+  },
+  {
+    "agregado": "2026-12-31",
+    "autor": "supermind (modelo de ByteDance)",
+    "descripcion": "Publicado el 30 de diciembre de 2026 en Hugging Face. Empaqueta DreamLite2 de ByteDance (modelo compacto de imagen pensado para móvil) listo para ComfyUI: un solo checkpoint DreamLite2-base.safetensors con el DiT, el encoder Qwen3.5 y el VAE TAEF2 adentro, más 3 workflows de ejemplo (texto a imagen, edición con instrucción y composición de varias referencias). Caveat de licencia: los pesos de DreamLite2 son CC BY-NC 4.0, no comercial; no sirve para trabajo de clientes ni app de pago.",
+    "id": "dreamlite2-comfyui-supermind",
+    "logra": "Generar una imagen, editarla con una instrucción en texto o combinar varias imágenes de referencia en una, con un modelo tan ligero que en origen corre en un teléfono.",
+    "modelos": "DreamLite2 Base en un solo archivo (DiT de 0.39B + Qwen3.5 + TAEF2 VAE); pesos BF16 de unos 2.9 GB. La ficha no declara VRAM mínima; por tamaño de pesos es ligero y cabe de sobra en tu GPU de 32 GB.",
+    "nodos": "Pack propio ComfyUI-DreamLite2 (Load DreamLite2 Model, DreamLite2 Generate, DreamLite2 Edit), copiado a custom_nodes; workflows en example_workflows/ (dreamlite2_t2i.json, dreamlite2_edit.json, dreamlite2_compose.json).",
+    "nombre": "DreamLite2 en ComfyUI: generar, editar y componer imágenes con un modelo mini",
+    "tipo": "workflow",
+    "url": "https://huggingface.co/supermind/DreamLite2-comfyui"
+  },
+  {
+    "agregado": "2026-12-31",
+    "autor": "T8mars / t8star",
+    "descripcion": "Repo creado el 26 de diciembre de 2026 y actualizado hasta el 30 (nodos 1.3.2, Studio 1.3.6), Apache-2.0. Convierte la idea code-to-video en 31 nodos nativos de ComfyUI con 16 workflows listos (más un Studio standalone solo Windows). No es fotorealista: renderiza 3D procedural con Blender y FFmpeg, así que una toma se revisa moviendo cámara y luces en vez de regenerarla. Exporta MP4, proyecto .blend, pases de profundidad/normales/máscara y subtítulos SRT. Caveats: el render local necesita Blender 4.5 LTS + FFmpeg (el workflow 16 exporta proyecto y subtítulos sin ellos); en el Registry de Comfy la versión 1.3.2 estaba pendiente y 1.3.0/1.3.1 marcadas por el escáner, así que conviene instalar desde Git y leer el código; la nube viene apagada por defecto y generar en ella puede costar.",
+    "id": "nano-code2video-t8",
+    "logra": "Planificar un corto como storyboard 3D editable: ajustar órbita de cámara y luces por toma, cortar al ritmo de la música, reemplazar solo una toma y sacar también los pases de control (depth/normal/máscara) para alimentar otros workflows.",
+    "modelos": "Sin modelo de difusión para lo básico (preview en CPU, sin API key). Opcional: Qwen3-1.7B-Q8_0 GGUF (1.83 GB) como director local. VRAM según el render de Blender, no declarada; no es un workflow pesado de GPU.",
+    "nodos": "Pack propio Nano-Code2video T8 (31 nodos, en Manager como t8star / nanolize-t8); requiere Python 3.11+ y ComfyUI con soporte V3 y VIDEO nativo (probado en 0.48.0), más Blender 4.5 LTS y FFmpeg/ffprobe para renderizar.",
+    "nombre": "Nano-Code2video T8: storyboard 3D editable y cortos sin modelo de difusión",
+    "tipo": "workflow",
+    "url": "https://github.com/T8mars/Comfyui-Nano-Code2video-T8"
   }
 ]
