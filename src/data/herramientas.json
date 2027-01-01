@@ -37,7 +37,8 @@
       "jeffallan-claude-skills",
       "pdd-kit",
       "claude-code-workflows",
-      "elemental-agent-skills"
+      "elemental-agent-skills",
+      "wondelai-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/obra/superpowers",
@@ -113,7 +114,8 @@
       "21st-claude-code-plugin",
       "frontend-stack",
       "mengto-skills",
-      "open-design"
+      "open-design",
+      "unslop-dashboard"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
@@ -161,7 +163,8 @@
       "mengto-skills",
       "transitions-dev",
       "open-design",
-      "cinematic-scroll"
+      "cinematic-scroll",
+      "website-rebuild"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
@@ -290,7 +293,8 @@
       "deskdive",
       "obscura",
       "blood-browser",
-      "phone-cli"
+      "phone-cli",
+      "website-rebuild"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp",
@@ -898,7 +902,8 @@
       "scrolltide-ai-studio",
       "design-extract",
       "immersive-section",
-      "frontend-stack"
+      "frontend-stack",
+      "unslop-dashboard"
     ],
     "tipo": "skill",
     "url": "https://github.com/pbakaus/impeccable",
@@ -1304,7 +1309,8 @@
     "nombre": "Humanizer",
     "relacionada_con": [
       "academic-research-skills",
-      "linkedin-skills"
+      "linkedin-skills",
+      "not-just-x"
     ],
     "tipo": "plugin",
     "url": "https://github.com/blader/humanizer",
@@ -1972,7 +1978,8 @@
       "playwright-mcp",
       "icon-design",
       "antialgorithm",
-      "design-extract"
+      "design-extract",
+      "unslop-dashboard"
     ],
     "tipo": "plugin",
     "url": "https://github.com/heydamir/unslop",
@@ -4374,7 +4381,8 @@
     "instalacion": "git clone https://github.com/nidhinjs/prompt-master.git ~/.claude/skills/prompt-master",
     "nombre": "Prompt Master",
     "relacionada_con": [
-      "prompt-agent-engineering"
+      "prompt-agent-engineering",
+      "not-just-x"
     ],
     "tipo": "skill",
     "url": "https://github.com/nidhinjs/prompt-master",
@@ -4471,7 +4479,8 @@
       "claude-code-game-development",
       "nb3-pixel-craft",
       "dotta-experiments",
-      "game-assets"
+      "game-assets",
+      "wet-pixels"
     ],
     "tipo": "plugin",
     "url": "https://github.com/0x0funky/agent-sprite-forge",
@@ -4503,7 +4512,8 @@
     "nombre": "GEO-SEO Claude",
     "relacionada_con": [
       "paywall-expert",
-      "linkedin-skills"
+      "linkedin-skills",
+      "wondelai-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/zubair-trabzada/geo-seo-claude",
@@ -5235,7 +5245,8 @@
       "agent-sprite-forge",
       "claude-code-game-development",
       "dotta-experiments",
-      "game-assets"
+      "game-assets",
+      "wet-pixels"
     ],
     "agregado": "2026-12-29",
     "compatibilidad": {
@@ -5395,7 +5406,8 @@
     "ejemplo_uso": "\"Mi bosque se ve barato, arréglalo\" o \"Gráficos altos pero a 60 fps\" en tu proyecto de Godot o Unity.",
     "relacionada_con": [
       "claude-code-game-development",
-      "game-assets"
+      "game-assets",
+      "wet-pixels"
     ],
     "agregado": "2026-12-30",
     "compatibilidad": {
@@ -5422,7 +5434,8 @@
     "descripcion": "Biblioteca de mas de 2,400 interacciones UI grabadas de 500+ apps (Spotify, Duolingo, ChatGPT, Instagram) con guia DESIGN.md por interaccion: gesto, patron, efecto y chequeos de implementacion. Se usa pegando el prompt del README en Claude Code; no es un skill instalable en si, es la referencia que el agente estudia. Ojo: las grabaciones son de las apps originales, adapta el patron, no copies assets ni marca.",
     "estrellas": 6825,
     "relacionada_con": [
-      "open-ui-mcp"
+      "open-ui-mcp",
+      "website-rebuild"
     ],
     "instalacion": "Sin instalacion: pega en Claude Code el prompt 'Try it with your AI agent' del README",
     "ejemplo_uso": "Usa 21ar/open-ui: busca como Duolingo celebra una respuesta correcta y adapta ese mecanismo a terminar un capitulo en mi app de novelas.",
@@ -5484,7 +5497,8 @@
     "ejemplo_uso": "En tu proyecto: /elemental:design-principles para redactar los principios, /elemental:project-goals para las metas, y luego pide un cambio y deja que /elemental:empirical-research lo juzgue.",
     "relacionada_con": [
       "superpowers",
-      "claude-code-workflows"
+      "claude-code-workflows",
+      "wondelai-skills"
     ],
     "agregado": "2026-12-31",
     "compatibilidad": {
@@ -5629,6 +5643,168 @@
       "mcp",
       "opencode",
       "hermes"
+    ]
+  },
+  {
+    "id": "wet-pixels",
+    "nombre": "Wet Pixels",
+    "tipo": "skill",
+    "autor": "DeadInternetStudios",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "estrellas": 4700,
+    "categoria": "imagenes",
+    "descripcion": "Skill nueva (30 dic, 4,700 estrellas en 2 días) + toolkit en Python para pixel art de juegos: importa sprites (ZIP/Aseprite), corrige un píxel en todos los frames, exporta sprite sheets con datos de animación y, en Godot 4.8, aplica iluminación 3D en tiempo real, clima y hora del día sobre el arte 2D. Corre local (Python 3.10+ y Pillow), MIT. Ojo: versión 0.2.0 alpha.1 con solo 5 commits; la parte de luz/clima pide Godot 4.8 y GPU, y el autor recomienda modelos fuertes para orquestarla.",
+    "instalacion": "Dile a tu agente que instale la skill desde el repo (instalador tools/install_skill.py --agent claude) o copia skills/pixel a .claude/skills/ del proyecto",
+    "ejemplo_uso": "En Claude Code: /pixel Muestra el fantasma a 3x, exporta su sprite sheet e incluye los datos de frames. O con tu arte: /pixel Encuentra mi ciclo de correr y corrige los pies que se deslizan.",
+    "relacionada_con": [
+      "agent-sprite-forge",
+      "nb3-pixel-craft",
+      "gamedev-skill"
+    ],
+    "agregado": "2027-01-01",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "pixel art",
+      "videojuegos",
+      "godot",
+      "sprites",
+      "animacion",
+      "local",
+      "skill",
+      "gratis"
+    ]
+  },
+  {
+    "id": "not-just-x",
+    "nombre": "not-just-x",
+    "tipo": "plugin",
+    "autor": "farrashaykar",
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "estrellas": 1194,
+    "categoria": "productividad",
+    "descripcion": "Plugin nuevo (28 dic) anti-slop y humanizador: detecta los hábitos que hacen que un texto suene a máquina, explica por qué y reescribe conservando hechos, cifras y voz, con verificador antes/después que marca huecos [fill in: ...] en vez de inventar. Trae CLI npm y scripts Node sin dependencias, MIT. Ojo: cubre inglés, indonesio y mandarín (beta japonés/coreano/francés) — todavía no tiene paquete en español, así que sirve para tus textos en inglés; sus métricas son del propio autor.",
+    "instalacion": "claude plugin marketplace add farrashaykar/not-just-x  y luego  claude plugin install not-just-x@not-just-x  (o npm install -g not-just-x)",
+    "ejemplo_uso": "\"Revisa este texto de la landing en inglés: quita el slop, conserva cada cifra y nombre, y marca con [fill in: ...] lo que falte\".",
+    "relacionada_con": [
+      "humanizer",
+      "prompt-master"
+    ],
+    "agregado": "2027-01-01",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "escritura",
+      "humanizar",
+      "anti-slop",
+      "ingles",
+      "productividad",
+      "plugin",
+      "gratis"
+    ]
+  },
+  {
+    "id": "unslop-dashboard",
+    "nombre": "Unslop Dashboard",
+    "tipo": "skill",
+    "autor": "yasirnoori",
+    "url": "https://github.com/yasirnoori/unslop-dashboard",
+    "estrellas": 358,
+    "categoria": "diseno",
+    "descripcion": "Skill nueva (31 dic, 358 estrellas en su primer día) para rediseñar dashboards y paneles admin hechos con IA: cinco pasadas en orden (espacio, color, iconos, tipografía, gráficas y detalle) sin tocar el modelo de datos ni las llamadas a la API, solo la vista. Trae hoja de estilos, referencia de componentes y helpers de gráficas sin dependencias, MIT. Ojo: proyecto de 1 día; está pensada para pantallas de producto (dashboards, admin, tableros), no para landing pages.",
+    "instalacion": "Clona el repo y copia la carpeta interna unslop-dashboard a ~/.claude/skills/",
+    "ejemplo_uso": "Comparte el código o una captura de tu panel y di: \"Unslop this dashboard, conserva todos los datos y etiquetas\".",
+    "relacionada_con": [
+      "unslop",
+      "impeccable",
+      "ui-ux-pro-max"
+    ],
+    "agregado": "2027-01-01",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "diseno ui",
+      "dashboard",
+      "panel admin",
+      "anti-slop",
+      "diseno",
+      "skill",
+      "opencode",
+      "gratis"
+    ]
+  },
+  {
+    "id": "website-rebuild",
+    "nombre": "Website Rebuild",
+    "tipo": "skill",
+    "autor": "boyang-hu",
+    "url": "https://github.com/boyang-hu/website-rebuild-skill",
+    "estrellas": 2036,
+    "categoria": "diseno",
+    "descripcion": "Skill que espeja un sitio web en solo lectura, lo reconstruye desde el código minificado (incluye sitios WebGL/scroll) y verifica el resultado con diffs visuales automáticos, por niveles: archivo espejo, port de ingeniería o fuente legible. 75 scripts Node sin dependencias, MIT. Ojo: pide Node 22+ y Chrome/Chromium local; un sitio pesado puede tomar 1 a 3 días de sesiones, y úsala para estudiar o migrar sitios tuyos o con permiso, no para copiar marca ni assets ajenos.",
+    "instalacion": "npx website-rebuild-skill  (instala en ~/.claude/skills/website-rebuild; --project para el proyecto)",
+    "ejemplo_uso": "\"Reconstruye esta página de mi sitio en nivel L2 y verifica con diff visual contra el original antes de darla por buena\".",
+    "relacionada_con": [
+      "open-ui",
+      "taste-skill",
+      "playwright-mcp"
+    ],
+    "agregado": "2027-01-01",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "diseno ui",
+      "web",
+      "reconstruir sitio",
+      "webgl",
+      "verificacion visual",
+      "skill",
+      "opencode",
+      "gratis"
+    ]
+  },
+  {
+    "id": "wondelai-skills",
+    "nombre": "Wondelai Skills",
+    "tipo": "plugin",
+    "autor": "wondelai",
+    "url": "https://github.com/wondelai/skills",
+    "estrellas": 4959,
+    "categoria": "productividad",
+    "descripcion": "Marketplace de 67 skills con métodos de libros conocidos de negocio, diseño y código (Jobs to Be Done, Refactoring UI, Mom Test, etc.) en colecciones instalables por separado (product-strategy, ux-design, marketing-cro, metaskills con 14 recorridos guiados para crear/mejorar una app o sitio). MIT, ganó ~976 estrellas en 7 días. Ojo: instala solo la colección que necesites — las 67 de golpe queman contexto — y son resúmenes de marcos de trabajo, no sustituyen leer el libro ni validar con usuarios.",
+    "instalacion": "/plugin marketplace add wondelai/skills  y luego  /plugin install metaskills@wondelai-skills  (o la colección que quieras)",
+    "ejemplo_uso": "Instala ux-design y pide: \"Revisa la pantalla principal de mi app con Refactoring UI y heurísticas UX, y dime los 5 cambios de más impacto\".",
+    "relacionada_con": [
+      "elemental-agent-skills",
+      "superpowers",
+      "geo-seo-claude"
+    ],
+    "agregado": "2027-01-01",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "productividad",
+      "negocios",
+      "diseno ux",
+      "marketing",
+      "libros",
+      "plugin",
+      "gratis"
     ]
   }
 ]
