@@ -682,5 +682,53 @@
     "nombre": "Nano-Code2video T8: storyboard 3D editable y cortos sin modelo de difusión",
     "tipo": "workflow",
     "url": "https://github.com/T8mars/Comfyui-Nano-Code2video-T8"
+  },
+  {
+    "agregado": "2027-01-01",
+    "autor": "AusBoss",
+    "descripcion": "Publicado el 30 de diciembre de 2026 en Civitai (v1.0), descarga gratis. Pones un clip de una persona y una foto: la cara, el pelo y la piel vienen de la foto, y con un switch también el outfit; el movimiento, el cuarto y el sonido quedan del clip. No hay que escribir prompt: Qwen3-VL lee la foto y la ropa y lo escribe. Los clips largos se hacen en pedazos de ~5 s unidos en un solo video (probado hasta 20 s, con cortes). Caveats: licencia comunitaria MiniMax H3 (revisar países antes de uso comercial), LoRA Character Swap de Alissonerdx con su propia licencia, dos personas en el clip sin probar, AMD sin probar, y un clip largo en High VRAM usó ~40 GB de RAM del sistema.",
+    "id": "ausboss-pika-long-character-swap",
+    "logra": "Editar un video cambiando a la persona por la de tu foto —solo la cabeza o cabeza + outfit— manteniendo movimiento, escena y sonido, también en clips largos con cortes, sin escribir prompts.",
+    "modelos": "MiniMax H3 Ref2VA pruned INT8 ConvRot (21 GB, High VRAM 24 GB+) o W6A8 (16 GB, Low VRAM desde 8 GB); text encoder Qwen3-VL 32B NVFP4 AWQ (15.7 GB) + Qwen3-VL 8B FP8 (10.6 GB); VAEs H3 video INT8 (2.8 GB) y audio FP32 (0.6 GB); LoRAs Pika H3 Flex Ref2VA (2 GB) y Character Swap v1.1 (81 MB); SAM 3.1 (1.75 GB); FlashVSR opcional (3.5 GB). Probado en RTX 5090 (5 s en ~2 min) y laptop 8 GB (5 s en 8 min).",
+    "nodos": "Solo los nodos AusBoss 2.37.2+ y ComfyUI 0.48.0+; ningún otro pack. Con 32 GB de RAM, arrancar ComfyUI con --cache-ram 12.",
+    "nombre": "MiniMax H3 Pika Long Character Swap: cambiar la persona de un video largo desde una foto",
+    "tipo": "workflow",
+    "url": "https://civitai.com/models/3098759/minimax-h3-pika-long-character-swap-or-high-low-vram-8-gb"
+  },
+  {
+    "agregado": "2027-01-01",
+    "autor": "Prompt Mastery (vía RunComfy)",
+    "descripcion": "Publicado en RunComfy el 31 de diciembre de 2026, JSON gratis para tu ComfyUI (correrlo en la nube de RunComfy usa créditos). De una foto con dos personas genera la conversación completa: cada hablante con su grabación de voz de referencia y sus líneas escritas en el prompt, con Realism V2 aplicado en el borrador y otra vez tras el upscale. Admite hasta 6 fotos y 3 referencias de voz. Caveats: VRAM no declarada en la ficha; licencia comunitaria MiniMax H3 para los modelos; si las voces se cruzan, probar una línea corta por persona en una sola toma.",
+    "id": "minimax-h3-goat-realism-dialogue-runcomfy",
+    "logra": "Convertir una foto en una escena hablada entre dos (o tres) personas, cada una con su voz clonada de una grabación corta y sus líneas en orden, con acabado realista y salida al doble del borrador.",
+    "modelos": "MiniMax H3 Singularity V2 Ref2VA INT8; text encoder Qwen3-VL 32B NVFP4 AWQ; VAEs H3 video INT8 ConvRot y audio FP32; LoRAs Pika H3 Flex, DMD 8-step Turbo y MMH3 Realism V2 (0.75 en ambas pasadas); latent upscaler 3D H3 (dobla ancho/alto, ej. borrador 960x544 a 1920x1088). VRAM no declarada.",
+    "nodos": "KJNodes, Goohai MiniMax H3 Integration (sampler por tiles que ahorra VRAM) y ComfyUI-VideoHelperSuite; el resto es ComfyUI nativo (MiniMaxH3ReferenceToVideo).",
+    "nombre": "MiniMax H3 GOAT Realism: una foto, dos voces y un diálogo entre dos personas",
+    "tipo": "workflow",
+    "url": "https://www.runcomfy.com/comfyui-workflows/minimax-h3-goat-workflow-realism-lora-multi-speaker-dialogue"
+  },
+  {
+    "agregado": "2027-01-01",
+    "autor": "The AI Brief",
+    "descripcion": "Guía y workflow gratis (Gumroad, $0) publicados el 1 de enero de 2027, con tutorial en YouTube del 28 de diciembre de 2026. Un solo grafo con tres brazos —normal, EasyCache y Forecast Cache— con el mismo prompt y semilla para comparar en tu máquina. Forecast Cache (nodo experimental de Kijai, en ComfyUI master/nightly desde el 22 de diciembre de 2026) fue 1.4–1.7x más rápido a 20 pasos y se quedó más cerca del render normal en manos y detalle fino; EasyCache fue igual o más rápido pero suaviza. Caveats: no ahorra VRAM, no sirve con LoRAs turbo de 3 pasos, y son corridas únicas en una sola tarjeta (RTX 5070 Ti 16 GB).",
+    "id": "forecast-cache-vs-easycache-h3-theaibrief",
+    "logra": "Acelerar renders H3 de muchos pasos eligiendo con datos propios: EasyCache para borradores y buscar semilla, Forecast Cache para la toma final con manos o detalle fino.",
+    "modelos": "MiniMax H3 Ref2VA pruned INT8 sin LoRA turbo en las pruebas (1088x608, clips de 8 s, 20 y 50 pasos) en una RTX 5070 Ti de 16 GB; el nodo se conecta en la línea del modelo, así que sirve con tu setup H3 habitual.",
+    "nodos": "Forecast Cache (nodo core experimental de Kijai, PR #18626; requiere ComfyUI master/nightly del 22 de diciembre de 2026 o más nuevo) y EasyCache, ya integrado. Sin packs extra declarados.",
+    "nombre": "Forecast Cache vs EasyCache en MiniMax H3: render 1.4–1.7x más rápido sin perder las manos",
+    "tipo": "workflow",
+    "url": "https://theaibriefyt.com/workflows/forecast-cache-vs-easycache-minimax-h3"
+  },
+  {
+    "agregado": "2027-01-01",
+    "autor": "Damkohler / JLC (vía RunComfy)",
+    "descripcion": "Publicado en RunComfy el 29 de diciembre de 2026, JSON gratis para tu ComfyUI (la nube de RunComfy usa créditos). Una foto de composición fija pose y encuadre y cuatro retratos fijan quién es la persona, sin entrenar un LoRA de personaje: DWPose sigue cabeza, brazos y manos y Depth Anything V2 qué va delante de qué, cada guía con su fuerza y corte. Caveats: VRAM no declarada; FLUX.2-dev tiene licencia no comercial de Black Forest Labs, revisar antes de trabajo comercial; el modelo redibuja todo el frame, así que cara y gestos pequeños pueden variar.",
+    "id": "flux2-controlnet-pose-depth-runcomfy",
+    "logra": "Poner a tu personaje en la pose y el encuadre de una foto de referencia cambiando ropa, lugar o luz con el prompt, reusando los mismos cuatro retratos en toda una serie.",
+    "modelos": "FLUX.2-dev FP8 mixed + Mistral 3 Small FP8 + VAE FLUX.2 + Turbo LoRA (8 pasos); ControlNet Union JLC FP8 mixed; DWPose (yolox_l.onnx + dw-ll_ucoco_384). VRAM no declarada en la ficha.",
+    "nodos": "jlc-comfyui-nodes, JLC-Flux2-ControlNet, ComfyUI Impact Pack y ControlNet Auxiliary Preprocessors; el resto es ComfyUI nativo.",
+    "nombre": "FLUX.2 ControlNet: misma persona en la pose de otra foto, con esqueleto y profundidad",
+    "tipo": "workflow",
+    "url": "https://www.runcomfy.com/comfyui-workflows/flux-2-controlnet-pose-depth-character-reference-comfyui"
   }
 ]
