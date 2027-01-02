@@ -730,5 +730,53 @@
     "nombre": "FLUX.2 ControlNet: misma persona en la pose de otra foto, con esqueleto y profundidad",
     "tipo": "workflow",
     "url": "https://www.runcomfy.com/comfyui-workflows/flux-2-controlnet-pose-depth-character-reference-comfyui"
+  },
+  {
+    "agregado": "2027-01-02",
+    "autor": "Rvage",
+    "descripcion": "Publicado el 1 de enero de 2027 en Civitai, JSON gratis (Video Timeline Studio_RvTools.json). Partes de un prompt, una foto, una grabación de voz o un clip, armas las tomas en una línea de tiempo, renderizas solo las partes que necesitas, comparas takes alternos y exportas el corte elegido; si una parte sale mal, la re-renderizas sin rehacer todo. Modos: LTX 2.5, MiniMax H3 (texto, primer frame, primer+último, referencia, audio guía y V2V), Wan 2.1/2.2 14B/5B, lip-sync H3, InfiniteTalk, VACE, SCAIL y LTX Union Control. Caveats: VRAM no declarada en la ficha (depende de la familia que elijas; con tu GPU de 32 GB empieza por H3 INT8 o Wan 5B), hay que instalar RvTools 3.0.3+ y KJNodes, la ficha no muestra video de ejemplo (solo capturas de la interfaz) y la licencia de MiniMax H3 excluye EE. UU. y otros países para uso comercial.",
+    "id": "video-timeline-studio-rvage",
+    "logra": "Editar y producir un video multi-toma completo sin salir de ComfyUI: planificar tomas, lip-sync con tu grabación, re-hacer solo el segmento malo, comparar takes y exportar el corte final, cambiando de modelo (H3/LTX/Wan) en la misma interfaz.",
+    "modelos": "Según el modo: MiniMax H3 FL2VA/Ref2VA pruned INT8 ConvRot (8 pasos, o 4 con Turbo V4 para lip-sync) + text encoder Qwen3-VL 32B INT8 + VAEs H3 video/audio; o LTX 2.5/2.3, o Wan 2.1/2.2 14B (par HIGH/LOW)/5B TI2V, VACE, InfiniteTalk. VRAM no declarada.",
+    "nodos": "ComfyUI-RvTools (nodos Video Timeline Studio Inputs/Pipe/Outputs, 205 nodos en RvTools 3) y ComfyUI-KJNodes (Set/Get); probado con ComfyUI 0.50.0. Parches H3 opcionales: Sol Attention, Fused Modulation, Chunk Feed-Forward y sparse attention nativo.",
+    "nombre": "Video Timeline Studio: H3, LTX y Wan en una sola línea de tiempo con lip-sync",
+    "tipo": "workflow",
+    "url": "https://civitai.com/models/3098702/video-timeline-studio-ltx-minimax-h3-wan-lip-sync"
+  },
+  {
+    "agregado": "2027-01-02",
+    "autor": "Codebreakers Studio",
+    "descripcion": "Kit gratis (£0) publicado esta semana, con video tutorial anunciado para el 7 de enero de 2027. Construyes el cuarto en Blender, pones un stand-in donde va tu personaje, renderizas un still, cambias el stand-in por tu personaje (ellos usaron Qwen Image 2.1) y ese still entra como primer frame junto a la foto del personaje: sale una toma de 5 segundos con sonido y el ángulo de cámara que elegiste en Blender. Medido en RTX 4060 Ti 16 GB: pico de VRAM justo bajo 15 GB, ~60 GB de RAM del sistema, 9–10 min por clip 1344x768 a 6 pasos, 8 de 12 clips pasaron sus chequeos. Caveats: ~52 GB de modelos en disco, licencia comunitaria MiniMax H3 (excluye EE. UU., UE, Reino Unido y Corea del Sur, también para lo generado), el kit no se puede revender, y si el personaje entra caminando a un cuarto vacío puede duplicarse: déjalo ya en el primer frame.",
+    "id": "everworld-blender-room-codebreakers",
+    "logra": "Poner tu propio personaje consistente dentro de un set 3D que controlas en Blender —cuarto, muebles y ángulo de cámara exactos— y sacar tomas de video con sonido en una GPU de 16 GB.",
+    "modelos": "MiniMax H3 EverWorld (4 archivos listados en el README del kit, ~52 GB en total) para el video con sonido; Qwen Image 2.1 para el paso previo de poner tu personaje en el still de Blender. VRAM medida: pico <15 GB en una tarjeta de 16 GB.",
+    "nodos": "Solo nodos core de ComfyUI, sin packs custom. El kit trae el JSON con notas, README de instalación y notas de licencia.",
+    "nombre": "MiniMax H3 EverWorld: tu personaje en un cuarto de Blender, en 16 GB",
+    "tipo": "workflow",
+    "url": "https://codebreakers.site/item/workflow-minimax_h3_everworld_blender_16gb"
+  },
+  {
+    "agregado": "2027-01-02",
+    "autor": "AmaLS367",
+    "descripcion": "Release amafloat-torch 0.4.1 del 1 de enero de 2027, guía y workflow listos gratis en GitHub. En vez de cuantizar, AmaFloat guarda los pesos BF16 comprimidos sin pérdida y lee desde el SSD NVMe las capas que no caben en VRAM/RAM mientras corre: el H3 pruned completo (91.7 GB en BF16 entre modelo de video y text encoder 32B) hizo un clip de 5 segundos 960x544 con sonido en ~11 minutos en una RTX 3050 de 4 GB con 16 GB de RAM, pico de VRAM 3,554 MiB. Caveats fuertes: el modo streaming desde SSD es solo Linux, necesitas ~75 GB libres en disco NVMe y es lento (a 20 pasos sin turbo fueron 50 min; el workflow usa LoRA turbo de 4 pasos), y la licencia MiniMax H3 excluye EE. UU. y otros países. Para tu GPU de 32 GB no hace falta, pero es la ruta si quieres correr modelos BF16 enormes que no caben ni en 32 GB.",
+    "id": "amafloat-h3-4gb-laptop",
+    "logra": "Correr modelos BF16 completos mucho más grandes que tu GPU sin perder calidad por cuantización, leyendo los pesos desde el SSD capa por capa; demostrado con video+sonido H3 en 4 GB de VRAM.",
+    "modelos": "MiniMax H3 FL2VA pruned BF16 en formato .amaf (27.9 GB en disco) + text encoder Qwen3-VL 32B BF16 .amaf (35.6 GB) + VAEs H3 video FP16 (5.2 GB) y audio FP32 (0.6 GB) + LoRA turbo 8-step BF16 (2.0 GB, usada a 4 pasos). Pico medido 3,554 MiB de VRAM y hasta 8.4 GiB de RAM.",
+    "nodos": "Nodos AmaFloat para ComfyUI con amafloat-torch 0.4.1+ (incluye el nodo nuevo AmaFloat Load Compressed CLIP para text encoders comprimidos) y un ComfyUI actualizado; el workflow minimax-h3-4gb-laptop.json viene listo para arrastrar al canvas.",
+    "nombre": "AmaFloat: MiniMax H3 BF16 completo en una GPU de 4 GB, sin cuantizar",
+    "tipo": "workflow",
+    "url": "https://github.com/AmaLS367/AmaFloat/blob/master/docs/big-models-laptop.md#minimax-h3"
+  },
+  {
+    "agregado": "2027-01-02",
+    "autor": "Learn AI Labs (template oficial SDForcer)",
+    "descripcion": "Tutorial con workflow gratis publicado esta semana, con video en YouTube. Le das una foto de un objeto y devuelve un modelo 3D completo con color en GLB para girarlo, abrirlo en Blender o usarlo en Unity/Unreal: primero la forma, después materiales y colores (adivina lados y parte trasera), y limpia y exporta. El JSON es el template oficial SDForcer: Image to Model, con fotos de práctica incluidas; 1.5–3 min por modelo en una RTX 4090. Caveats: pide ~24 GB de VRAM (en tu GPU de 32 GB entra), hay que actualizar ComfyUI a la última versión o salen nodos rojos, y algunas piezas de color son solo para investigación: no vendas lo que hagas sin revisar la licencia de cada modelo en Hugging Face.",
+    "id": "sdforcer-image-to-3d-learn-ai-labs",
+    "logra": "Convertir una sola foto de un objeto en un modelo 3D con textura listo para Blender, Unity o Unreal, sin modelar a mano.",
+    "modelos": "SDForcer INT8 ConvRot (forma) + SDForcer shape VAE FP16 + TRELLIS.2 texture VAE BF16 + LoRA SUPRA-Tex de materiales + Qwen Image 2.1 INT8 ConvRot con su VAE y text encoder Qwen3-VL 8B INT8 (colores de los lados ocultos) + DINOv3-L (visión) + MoGe-2 ViT-L (profundidad/forma) + BiRefNet v2 (quitar fondo). VRAM: ~24 GB.",
+    "nodos": "Nodos nativos recientes de ComfyUI (actualizar a la última versión); el workflow trae 5 grupos de colores: pre-proceso, forma SDForcer, materiales SUPRA-Tex, textura TRELLIS.2 y limpieza/exportación GLB. Sin packs custom declarados.",
+    "nombre": "SDForcer: una foto a modelo 3D con color (GLB) en ComfyUI",
+    "tipo": "workflow",
+    "url": "https://learn.gitsolu.com/tutorials/sdforcer-image-to-3d/"
   }
 ]
