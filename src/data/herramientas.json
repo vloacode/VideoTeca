@@ -115,7 +115,9 @@
       "frontend-stack",
       "mengto-skills",
       "open-design",
-      "unslop-dashboard"
+      "unslop-dashboard",
+      "emil-kowalski-skills",
+      "21st-mcp"
     ],
     "tipo": "skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
@@ -164,7 +166,9 @@
       "transitions-dev",
       "open-design",
       "cinematic-scroll",
-      "website-rebuild"
+      "website-rebuild",
+      "emil-kowalski-skills",
+      "21st-mcp"
     ],
     "tipo": "skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
@@ -294,7 +298,9 @@
       "obscura",
       "blood-browser",
       "phone-cli",
-      "website-rebuild"
+      "website-rebuild",
+      "agent-browser",
+      "playwright-cli"
     ],
     "tipo": "mcp",
     "url": "https://github.com/microsoft/playwright-mcp",
@@ -1004,7 +1010,9 @@
       "mobile-mcp",
       "terminal-browser",
       "reverse-api-engineer",
-      "blood-browser"
+      "blood-browser",
+      "agent-browser",
+      "playwright-cli"
     ],
     "tipo": "mcp",
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
@@ -3678,7 +3686,8 @@
       "ui-ux-pro-max",
       "taste-skill",
       "stitch-skills",
-      "design-extract"
+      "design-extract",
+      "21st-mcp"
     ],
     "tipo": "plugin",
     "url": "https://github.com/21st-dev/claude-code-plugin",
@@ -3991,7 +4000,8 @@
       "hallmark",
       "reanimate",
       "scrolltide-ai-studio",
-      "walk-in-skill"
+      "walk-in-skill",
+      "emil-kowalski-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/Jakubantalik/transitions.dev",
@@ -4089,7 +4099,8 @@
     "instalacion": "npx skills add dickwu/apple-design-skill",
     "nombre": "Apple Design",
     "relacionada_con": [
-      "swiftui-expert"
+      "swiftui-expert",
+      "emil-kowalski-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/dickwu/apple-design-skill",
@@ -4513,7 +4524,8 @@
     "relacionada_con": [
       "paywall-expert",
       "linkedin-skills",
-      "wondelai-skills"
+      "wondelai-skills",
+      "pm-skills"
     ],
     "tipo": "skill",
     "url": "https://github.com/zubair-trabzada/geo-seo-claude",
@@ -4823,7 +4835,8 @@
     "relacionada_con": [
       "playwright-mcp",
       "magic-scraper",
-      "blood-browser"
+      "blood-browser",
+      "agent-browser"
     ],
     "agregado": "2026-12-27",
     "compatibilidad": {
@@ -4952,7 +4965,8 @@
     "relacionada_con": [
       "playwright-mcp",
       "chrome-devtools-mcp",
-      "obscura"
+      "obscura",
+      "agent-browser"
     ],
     "agregado": "2026-12-28",
     "compatibilidad": {
@@ -5435,7 +5449,8 @@
     "estrellas": 6825,
     "relacionada_con": [
       "open-ui-mcp",
-      "website-rebuild"
+      "website-rebuild",
+      "21st-mcp"
     ],
     "instalacion": "Sin instalacion: pega en Claude Code el prompt 'Try it with your AI agent' del README",
     "ejemplo_uso": "Usa 21ar/open-ui: busca como Duolingo celebra una respuesta correcta y adapta ese mecanismo a terminar un capitulo en mi app de novelas.",
@@ -5498,7 +5513,8 @@
     "relacionada_con": [
       "superpowers",
       "claude-code-workflows",
-      "wondelai-skills"
+      "wondelai-skills",
+      "pm-skills"
     ],
     "agregado": "2026-12-31",
     "compatibilidad": {
@@ -5789,7 +5805,8 @@
     "relacionada_con": [
       "elemental-agent-skills",
       "superpowers",
-      "geo-seo-claude"
+      "geo-seo-claude",
+      "pm-skills"
     ],
     "agregado": "2027-01-01",
     "compatibilidad": {
@@ -5803,6 +5820,170 @@
       "diseno ux",
       "marketing",
       "libros",
+      "plugin",
+      "gratis"
+    ]
+  },
+  {
+    "id": "emil-kowalski-skills",
+    "nombre": "Emil Kowalski Skills",
+    "tipo": "skill",
+    "autor": "emilkowalski",
+    "url": "https://github.com/emilkowalski/skills",
+    "estrellas": 70062,
+    "categoria": "diseno",
+    "descripcion": "Skills de diseño e ingeniería de interfaz de Emil Kowalski (ex-Vercel/Linear, creador de Sonner): la principal construye y pule una pieza de UI decidiendo si debe animarse, con qué curva y duración; otras revisan/arreglan animaciones existentes, gestos tipo swipe, vocabulario de animación, diseño Apple para web, prototipos con switcher y romper la UI con datos extremos. MIT. Ojo: varias skills de golpe queman contexto; instala solo las que uses, y su apple-design se solapa con la que ya tienes.",
+    "instalacion": "npx skills@latest add emilkowalski/skills  (o como plugin: /plugin marketplace add emilkowalski/skills y luego /plugin install emil@emilkowalski)",
+    "ejemplo_uso": "\"/emil:improve-animations review — revisa las animaciones de este diff y dime Block o Approve con el porqué\". O: \"Usa emil-design-eng para pulir este modal: ¿debe animarse y con qué curva?\"",
+    "relacionada_con": [
+      "taste-skill",
+      "ui-ux-pro-max",
+      "apple-design",
+      "transitions-dev"
+    ],
+    "agregado": "2027-01-02",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "diseno ui",
+      "animaciones",
+      "diseno",
+      "frontend",
+      "skill",
+      "opencode",
+      "gratis"
+    ]
+  },
+  {
+    "id": "agent-browser",
+    "nombre": "agent-browser (Vercel Labs)",
+    "tipo": "skill",
+    "autor": "vercel-labs",
+    "url": "https://github.com/vercel-labs/agent-browser",
+    "estrellas": 57248,
+    "categoria": "programacion",
+    "descripcion": "CLI nativo en Rust de Vercel Labs para que el agente maneje un navegador real comando a comando: snapshot de la página como árbol de accesibilidad compacto con refs tipo @e1, click/fill/scroll sobre la ref y relectura para verificar. Trae skill que se actualiza con la versión del CLI y también servidor MCP (agent-browser mcp). Apache-2.0. Ojo: descarga Chrome for Testing la primera vez; las refs caducan tras navegar o cambiar el DOM, hay que tomar snapshot nuevo; cuidado con sesiones con login guardado.",
+    "instalacion": "npm install -g agent-browser && agent-browser install  y la skill con  npx skills add vercel-labs/agent-browser",
+    "ejemplo_uso": "\"Abre mi app local con agent-browser, haz snapshot, entra al flujo de registro y dime en qué paso se rompe, con captura\".",
+    "relacionada_con": [
+      "playwright-mcp",
+      "chrome-devtools-mcp",
+      "obscura",
+      "blood-browser",
+      "playwright-cli"
+    ],
+    "agregado": "2027-01-02",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "navegador",
+      "automatizacion",
+      "pruebas",
+      "web",
+      "skill",
+      "opencode",
+      "gratis"
+    ]
+  },
+  {
+    "id": "playwright-cli",
+    "nombre": "Playwright CLI",
+    "tipo": "skill",
+    "autor": "microsoft",
+    "url": "https://github.com/microsoft/playwright-cli",
+    "estrellas": 16320,
+    "categoria": "programacion",
+    "descripcion": "CLI oficial de Microsoft para Playwright pensado para agentes de código: en vez de cargar el esquema MCP completo, el agente usa comandos cortos con una skill (open, snapshot, click por ref, screenshot, grabar y generar código Playwright). Microsoft lo recomienda sobre Playwright MCP para agentes por gastar menos contexto; el MCP queda para loops exploratorios con estado persistente. Apache-2.0, pide Node 20+. Ojo: el perfil vive en memoria salvo --persistent, y una sesión headless se apaga sola tras 1 hora sin comandos.",
+    "instalacion": "npm install -g @playwright/cli@latest  y luego  playwright-cli install --skills=claude",
+    "ejemplo_uso": "\"Usa playwright-cli para probar el flujo de añadir tarea en mi app, toma capturas de los casos que pasen y fallen, y genera el test en código\".",
+    "relacionada_con": [
+      "playwright-mcp",
+      "chrome-devtools-mcp",
+      "agent-browser"
+    ],
+    "agregado": "2027-01-02",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "navegador",
+      "pruebas",
+      "automatizacion",
+      "playwright",
+      "skill",
+      "opencode",
+      "gratis"
+    ]
+  },
+  {
+    "id": "21st-mcp",
+    "nombre": "21st MCP (antes Magic MCP)",
+    "tipo": "mcp",
+    "autor": "21st-dev",
+    "url": "https://github.com/21st-dev/magic-mcp",
+    "estrellas": 7367,
+    "categoria": "diseno",
+    "descripcion": "Servidor MCP de 21st.dev (antes Magic MCP) para dar gusto de diseño al agente: busca interfaces reales con su código (React/shadcn/Tailwind), muestra opciones, revisa la UI que el agente escribió y lee el Taste guardado en tu cuenta. ISC, el repo también es plugin con 4 skills. Ojo: es servicio externo — pide cuenta de 21st.dev (OAuth o API key nueva; las llaves viejas de Magic fueron reseteadas) y parte de las funciones dependen de tu plan; tu código de UI viaja a su servidor.",
+    "instalacion": "npx -y @21st-dev/cli@latest setup  (conecta Claude Code y otros editores; o /plugin install 21st --marketplace 21st-dev/magic-mcp)",
+    "ejemplo_uso": "\"Busca en 21st tres opciones reales de pantalla de precios con su código, muéstramelas y adapta la que elija a mi app sin copiar marca ajena\".",
+    "relacionada_con": [
+      "21st-claude-code-plugin",
+      "open-ui",
+      "taste-skill",
+      "ui-ux-pro-max"
+    ],
+    "agregado": "2027-01-02",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "si",
+      "hermes": "si"
+    },
+    "tags": [
+      "diseno ui",
+      "componentes",
+      "mcp",
+      "react",
+      "diseno",
+      "pago",
+      "gratis"
+    ]
+  },
+  {
+    "id": "pm-skills",
+    "nombre": "PM Skills Marketplace",
+    "tipo": "plugin",
+    "autor": "phuryn",
+    "url": "https://github.com/phuryn/pm-skills",
+    "estrellas": 29177,
+    "categoria": "productividad",
+    "descripcion": "Marketplace de gestión de producto: 72 skills y 42 flujos encadenados en 9 plugins (descubrimiento, estrategia, ejecución, lanzamiento, crecimiento, analítica) con marcos conocidos — Jobs to Be Done, opportunity solution tree, PRD, North Star, pricing. MIT. Ojo: instala solo el plugin que necesites (los 9 de golpe queman contexto), los comandos /discover, /write-prd, etc. son de Claude; y son marcos de decisión, no sustituyen hablar con usuarios reales.",
+    "instalacion": "claude plugin marketplace add phuryn/pm-skills  y luego solo uno, ej.  claude plugin install pm-product-discovery@pm-skills",
+    "ejemplo_uso": "\"/discover app de novelas con IA — dime las suposiciones más riesgosas y el experimento más barato para probar cada una\".",
+    "relacionada_con": [
+      "wondelai-skills",
+      "elemental-agent-skills",
+      "geo-seo-claude"
+    ],
+    "agregado": "2027-01-02",
+    "compatibilidad": {
+      "claude": "si",
+      "opencode": "parcial",
+      "hermes": "parcial"
+    },
+    "tags": [
+      "productividad",
+      "producto",
+      "negocios",
+      "estrategia",
+      "marketing",
       "plugin",
       "gratis"
     ]
